@@ -47,9 +47,5 @@ header nav{display:flex;align-items:center;gap:4px}
 header nav a{padding:7px 12px;border-radius:20px;font-size:15px;line-height:1.55;border:1px solid #24483d38;font-weight:550}
 header nav a[aria-current="page"],header nav a:hover{background:#24483d;color:#fff}
 header nav:before{content:'Квартира';margin-right:8px;font-size:14px}
-@media(max-width:550px){header nav:before{display:none}header nav a{padding:6px 9px;font-size:14px}.brand{font-size:16px;gap:6px}}
-@media(max-width:380px){header nav{gap:3px}header nav a{padding:6px 7px}.brand svg{width:24px}header{gap:5px}}
-@media(max-width:340px){.brand svg{display:none}}
-@media(max-width:440px){header nav{gap:3px}header nav a{padding:5px 7px}.brand{gap:4px}header{gap:4px}}
-@media(max-width:387px){header .brand svg{display:none}header nav a{padding:5px 6px}}
-@media(max-width:346px){header .brand{font-size:14px}header nav a{padding:5px 4px}}
+@media(max-width:625px){header nav:before{display:none}header nav a{padding:6px 9px;font-size:14px}.brand{font-size:16px;gap:6px}}
+@media(max-width:466px){header:has(nav){flex-direction:column;gap:10px;padding:12px 0}header nav{width:100%;gap:5px}header nav a{flex:1;text-align:center;padding:6px 0}.brand svg{width:24px;height:24px}}
