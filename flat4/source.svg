@@ -1,0 +1,3004 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_Слой_1" data-name="Слой_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 586.1 1083.2">
+  <!-- Generator: Adobe Illustrator 29.0.0, SVG Export Plug-In . SVG Version: 2.1.0 Build 186)  -->
+  <defs>
+    <style>
+      .st0, .st1 {
+        fill: #d0ccc8;
+      }
+
+      .st0, .st2 {
+        fill-rule: evenodd;
+      }
+
+      .st3 {
+        stroke: #efeeec;
+      }
+
+      .st3, .st4, .st5, .st6, .st7, .st8, .st9 {
+        fill: none;
+      }
+
+      .st3, .st4, .st5, .st7, .st8, .st9 {
+        stroke-miterlimit: 10;
+        stroke-width: .5px;
+      }
+
+      .st4 {
+        stroke: #d9d7d4;
+      }
+
+      .st5 {
+        stroke: #d0ccc8;
+      }
+
+      .st2, .st10 {
+        fill: #efeeec;
+      }
+
+      .st7 {
+        stroke: #8f8880;
+      }
+
+      .st11 {
+        fill: #484848;
+      }
+
+      .st8 {
+        stroke: #aaa;
+      }
+
+      .st9 {
+        stroke: #d4d4d4;
+        stroke-dasharray: .1 0;
+      }
+
+      .st12 {
+        fill: #feffff;
+      }
+
+      .st13 {
+        fill: #8f8880;
+      }
+    </style>
+  </defs>
+  <g id="_Стены_внутренние">
+    <g id="HATCH">
+      <rect class="st1" x="50.7" y="628" width="1" height="8"/>
+    </g>
+    <g id="HATCH1">
+      <path class="st0" d="M249.7,507.9h8v-8h-71.9v8h63.9M134.7,507.9v-8h-67.1v8h67.1Z"/>
+    </g>
+    <g id="HATCH2">
+      <path class="st0" d="M249.7,500h8v-29.4h-8v29.4M257.6,413.1v-191.6h-8v191.6h8Z"/>
+    </g>
+    <g id="HATCH3">
+      <rect class="st1" x="249.7" y="507.9" width="8" height="92"/>
+    </g>
+    <g id="HATCH4">
+      <polygon class="st0" points="257.6 758 257.6 750 67.6 750 67.6 758 183.1 758 257.6 758"/>
+    </g>
+    <g id="HATCH5">
+      <path class="st0" d="M257.6,750v-15.7h-8v15.7h8M257.6,683.3v-48.2h-8v48.2h8Z"/>
+    </g>
+    <g id="HATCH6">
+      <path class="st0" d="M257.6,1010.3v-188.4h-8v188.4h8M257.6,764.4v-6.4h-8v6.4h8Z"/>
+    </g>
+    <g id="HATCH7">
+      <rect class="st1" x="334.3" y="480.8" width="85.6" height="8"/>
+    </g>
+    <g id="HATCH8">
+      <rect class="st1" x="334.3" y="793.1" width="8" height="39.3"/>
+    </g>
+    <g id="HATCH9">
+      <polygon class="st0" points="491.4 793.1 491.4 785.2 334.3 785.2 334.3 793.1 447.9 793.1 491.4 793.1"/>
+    </g>
+    <g id="HATCH10">
+      <path class="st0" d="M491.4,599.3v-8h-52.4v8h52.4M388,599.3v-8h-45.7v8h45.7Z"/>
+    </g>
+    <g id="HATCH11">
+      <path class="st0" d="M334.3,832.4v-8h-9.6v8h9.6M257.6,832.4h9.6v-8h-9.6v8Z"/>
+    </g>
+    <g id="HATCH12">
+      <rect class="st1" x="334.3" y="591.3" width="8" height="104.8"/>
+    </g>
+    <g id="HATCH13">
+      <path class="st0" d="M342.3,785.2v-15.3h-8v15.3h8M334.3,718.7h8v-14.7h-8v14.7Z"/>
+    </g>
+    <g id="HATCH14">
+      <polygon class="st0" points="522.7 512.1 522.8 512.1 522.7 507.3 522.7 512.1"/>
+    </g>
+    <g id="HATCH15">
+      <rect class="st1" x="67.6" y="635" width="4.8" height="115"/>
+    </g>
+    <g id="HATCH16">
+      <polygon class="st0" points="334.3 704 471 704 471 696 334.3 696 334.3 704"/>
+    </g>
+    <g id="HATCH17">
+      <path class="st0" d="M491.4,222.4v-1h-35.8v1h35.8M310.7,222.4v-1h-53v1h53Z"/>
+    </g>
+    <g id="HATCH18">
+      <rect class="st1" x="67.6" y="222.4" width="1" height="3"/>
+    </g>
+    <g id="HATCH19">
+      <rect class="st1" x="67.6" y="758" width="1" height="27.5"/>
+    </g>
+    <g id="HATCH20">
+      <path class="st0" d="M249.7,1010.3v-1h-45.3v1h45.4M120,1010.3v-1h-51.4v1h51.4Z"/>
+    </g>
+    <g id="HATCH21">
+      <path class="st0" d="M249.7,222.4v-1h-9.3v1h9.3M95.4,222.4v-1h-27.8v1h27.8Z"/>
+    </g>
+    <g id="HATCH23">
+      <path class="st0" d="M491.4,1010.3v-1h-41.5v1h41.5M304.9,1010.3v-1h-47.3v1h47.3Z"/>
+    </g>
+    <g id="HATCH24">
+      <polygon class="st0" points="67.6 599.9 68.6 599.9 68.6 507.9 67.6 507.9 67.6 537.3 67.6 599.9"/>
+    </g>
+    <g id="HATCH25">
+      <polygon class="st0" points="67.6 302.1 68.6 302.1 68.6 225.4 67.6 225.4 67.6 301.9 67.6 302.1"/>
+    </g>
+    <g id="HATCH26">
+      <rect class="st1" x="67.6" y="302.1" width="1" height="197.9"/>
+    </g>
+    <g id="HATCH27">
+      <rect class="st1" x="67.6" y="933.2" width="1" height="77.1"/>
+    </g>
+    <g id="HATCH28">
+      <rect class="st1" x="67.6" y="785.5" width="1" height="147.7"/>
+    </g>
+    <g id="HATCH29">
+      <rect class="st1" x="482.8" y="49.6" width="6.4" height="9.3"/>
+    </g>
+    <g id="LINE">
+      <line class="st5" x1="50.7" y1="636" x2="51.7" y2="636"/>
+    </g>
+    <g id="LINE1">
+      <line class="st5" x1="51.7" y1="628" x2="50.7" y2="628"/>
+    </g>
+    <g id="LINE2">
+      <line class="st5" x1="134.7" y1="507.9" x2="134.7" y2="500"/>
+    </g>
+    <g id="LINE3">
+      <line class="st5" x1="67.6" y1="500" x2="67.6" y2="507.9"/>
+    </g>
+    <g id="LINE4">
+      <line class="st5" x1="185.8" y1="507.9" x2="249.7" y2="507.9"/>
+    </g>
+    <g id="LINE5">
+      <line class="st5" x1="249.7" y1="500" x2="185.8" y2="500"/>
+    </g>
+    <g id="LINE6">
+      <line class="st5" x1="185.8" y1="500" x2="185.8" y2="507.9"/>
+    </g>
+    <g id="LINE7">
+      <line class="st5" x1="257.6" y1="470.6" x2="249.7" y2="470.6"/>
+    </g>
+    <g id="LINE8">
+      <line class="st5" x1="249.7" y1="470.6" x2="249.7" y2="500"/>
+    </g>
+    <g id="LINE9">
+      <line class="st5" x1="249.7" y1="413.1" x2="257.6" y2="413.1"/>
+    </g>
+    <g id="LINE10">
+      <line class="st5" x1="249.7" y1="507.9" x2="249.7" y2="599.9"/>
+    </g>
+    <g id="LINE11">
+      <line class="st5" x1="257.6" y1="599.9" x2="257.6" y2="470.6"/>
+    </g>
+    <g id="LINE12">
+      <line class="st5" x1="67.6" y1="758" x2="257.6" y2="758"/>
+    </g>
+    <g id="LINE13">
+      <line class="st5" x1="249.7" y1="750" x2="72.4" y2="750"/>
+    </g>
+    <g id="LINE14">
+      <line class="st5" x1="257.6" y1="758" x2="257.6" y2="734.4"/>
+    </g>
+    <g id="LINE15">
+      <line class="st5" x1="257.6" y1="734.4" x2="249.7" y2="734.4"/>
+    </g>
+    <g id="LINE16">
+      <line class="st5" x1="249.7" y1="734.4" x2="249.7" y2="750"/>
+    </g>
+    <g id="LINE17">
+      <line class="st5" x1="257.6" y1="683.3" x2="257.6" y2="635"/>
+    </g>
+    <g id="LINE18">
+      <line class="st5" x1="249.7" y1="635" x2="249.7" y2="683.3"/>
+    </g>
+    <g id="LINE19">
+      <line class="st5" x1="249.7" y1="683.3" x2="257.6" y2="683.3"/>
+    </g>
+    <g id="LINE20">
+      <line class="st5" x1="257.6" y1="824.4" x2="257.6" y2="821.9"/>
+    </g>
+    <g id="LINE21">
+      <line class="st5" x1="257.6" y1="821.9" x2="249.7" y2="821.9"/>
+    </g>
+    <g id="LINE22">
+      <line class="st5" x1="249.7" y1="1010.3" x2="257.6" y2="1010.3"/>
+    </g>
+    <g id="LINE23">
+      <line class="st5" x1="257.6" y1="764.4" x2="257.6" y2="758"/>
+    </g>
+    <g id="LINE24">
+      <line class="st5" x1="257.6" y1="758" x2="249.7" y2="758"/>
+    </g>
+    <g id="LINE25">
+      <line class="st5" x1="249.7" y1="758" x2="249.7" y2="764.4"/>
+    </g>
+    <g id="LINE26">
+      <line class="st5" x1="249.7" y1="764.4" x2="257.6" y2="764.4"/>
+    </g>
+    <g id="LINE27">
+      <line class="st5" x1="334.3" y1="488.8" x2="419.9" y2="488.8"/>
+    </g>
+    <g id="LINE28">
+      <line class="st5" x1="419.9" y1="480.8" x2="334.3" y2="480.8"/>
+    </g>
+    <g id="LINE29">
+      <line class="st5" x1="334.3" y1="480.8" x2="334.3" y2="488.8"/>
+    </g>
+    <g id="LINE30">
+      <line class="st5" x1="342.3" y1="832.4" x2="342.3" y2="793.1"/>
+    </g>
+    <g id="LINE31">
+      <line class="st5" x1="334.3" y1="769.8" x2="334.3" y2="824.4"/>
+    </g>
+    <g id="LINE32">
+      <line class="st5" x1="342.3" y1="793.1" x2="491.4" y2="793.1"/>
+    </g>
+    <g id="LINE33">
+      <line class="st5" x1="491.4" y1="785.2" x2="342.3" y2="785.2"/>
+    </g>
+    <g id="LINE34">
+      <line class="st5" x1="342.3" y1="599.3" x2="388" y2="599.3"/>
+    </g>
+    <g id="LINE35">
+      <line class="st5" x1="388" y1="599.3" x2="388" y2="591.3"/>
+    </g>
+    <g id="LINE36">
+      <line class="st5" x1="388" y1="591.3" x2="334.3" y2="591.3"/>
+    </g>
+    <g id="LINE37">
+      <line class="st5" x1="439.1" y1="599.3" x2="491.4" y2="599.3"/>
+    </g>
+    <g id="LINE38">
+      <line class="st5" x1="491.4" y1="591.3" x2="439.1" y2="591.3"/>
+    </g>
+    <g id="LINE39">
+      <line class="st5" x1="439.1" y1="591.3" x2="439.1" y2="599.3"/>
+    </g>
+    <g id="LINE40">
+      <line class="st5" x1="257.6" y1="832.4" x2="267.2" y2="832.4"/>
+    </g>
+    <g id="LINE41">
+      <line class="st5" x1="267.2" y1="832.4" x2="267.2" y2="824.4"/>
+    </g>
+    <g id="LINE42">
+      <line class="st5" x1="267.2" y1="824.4" x2="257.6" y2="824.4"/>
+    </g>
+    <g id="LINE43">
+      <line class="st5" x1="324.7" y1="832.4" x2="342.3" y2="832.4"/>
+    </g>
+    <g id="LINE44">
+      <line class="st5" x1="334.3" y1="824.4" x2="324.7" y2="824.4"/>
+    </g>
+    <g id="LINE45">
+      <line class="st5" x1="324.7" y1="824.4" x2="324.7" y2="832.4"/>
+    </g>
+    <g id="LINE46">
+      <line class="st5" x1="342.3" y1="696" x2="342.3" y2="599.3"/>
+    </g>
+    <g id="LINE47">
+      <line class="st5" x1="334.3" y1="591.3" x2="334.3" y2="718.7"/>
+    </g>
+    <g id="LINE48">
+      <line class="st5" x1="342.3" y1="785.2" x2="342.3" y2="769.8"/>
+    </g>
+    <g id="LINE49">
+      <line class="st5" x1="342.3" y1="769.8" x2="334.3" y2="769.8"/>
+    </g>
+    <g id="LINE50">
+      <line class="st5" x1="342.3" y1="718.7" x2="342.3" y2="704"/>
+    </g>
+    <g id="LINE51">
+      <line class="st5" x1="334.3" y1="718.7" x2="342.3" y2="718.7"/>
+    </g>
+    <g id="LINE52">
+      <line class="st5" x1="67.6" y1="635" x2="67.6" y2="708.8"/>
+    </g>
+    <g id="LINE53">
+      <line class="st5" x1="72.4" y1="750" x2="72.4" y2="635"/>
+    </g>
+    <g id="LINE54">
+      <line class="st5" x1="334.3" y1="704" x2="471" y2="704"/>
+    </g>
+    <g id="LINE55">
+      <line class="st5" x1="471" y1="696" x2="342.3" y2="696"/>
+    </g>
+    <g id="LINE56">
+      <line class="st5" x1="497.4" y1="49.6" x2="496.5" y2="49.6"/>
+    </g>
+    <g id="LINE57">
+      <line class="st5" x1="494.6" y1="49.6" x2="489.2" y2="49.6"/>
+    </g>
+    <g id="LINE58">
+      <line class="st5" x1="482.8" y1="49.6" x2="65.4" y2="49.6"/>
+    </g>
+    <g id="LINE59">
+      <line class="st5" x1="63.5" y1="49.6" x2="63" y2="49.6"/>
+    </g>
+    <g id="LINE60">
+      <line class="st5" x1="455.7" y1="221.4" x2="455.7" y2="222.4"/>
+    </g>
+    <g id="LINE61">
+      <line class="st5" x1="455.7" y1="222.4" x2="491.4" y2="222.4"/>
+    </g>
+    <g id="LINE62">
+      <line class="st5" x1="257.6" y1="221.4" x2="257.6" y2="413.1"/>
+    </g>
+    <g id="LINE63">
+      <line class="st5" x1="257.6" y1="222.4" x2="310.7" y2="222.4"/>
+    </g>
+    <g id="LINE64">
+      <line class="st5" x1="310.7" y1="222.4" x2="310.7" y2="221.4"/>
+    </g>
+    <g id="LINE65">
+      <line class="st5" x1="455.7" y1="222.4" x2="310.7" y2="222.4"/>
+    </g>
+    <g id="LINE66">
+      <line class="st5" x1="67.6" y1="221.4" x2="67.6" y2="225.3"/>
+    </g>
+    <g id="LINE67">
+      <line class="st5" x1="68.6" y1="758" x2="67.6" y2="758"/>
+    </g>
+    <g id="LINE68">
+      <line class="st5" x1="120" y1="1010.3" x2="120" y2="1009.4"/>
+    </g>
+    <g id="LINE69">
+      <line class="st5" x1="120" y1="1009.4" x2="68.6" y2="1009.4"/>
+    </g>
+    <g id="LINE70">
+      <line class="st5" x1="249.7" y1="1010.3" x2="249.7" y2="821.9"/>
+    </g>
+    <g id="LINE71">
+      <line class="st5" x1="249.7" y1="1009.4" x2="204.3" y2="1009.4"/>
+    </g>
+    <g id="LINE72">
+      <line class="st5" x1="204.3" y1="1009.4" x2="204.3" y2="1010.3"/>
+    </g>
+    <g id="LINE73">
+      <line class="st5" x1="240.4" y1="221.4" x2="240.4" y2="222.4"/>
+    </g>
+    <g id="LINE74">
+      <line class="st5" x1="240.4" y1="222.4" x2="249.7" y2="222.4"/>
+    </g>
+    <g id="LINE75">
+      <line class="st5" x1="249.7" y1="413.1" x2="249.7" y2="221.4"/>
+    </g>
+    <g id="LINE76">
+      <line class="st5" x1="68.6" y1="222.4" x2="95.4" y2="222.4"/>
+    </g>
+    <g id="LINE77">
+      <line class="st5" x1="95.4" y1="222.4" x2="95.4" y2="221.4"/>
+    </g>
+    <g id="LINE78">
+      <line class="st5" x1="240.4" y1="222.4" x2="95.4" y2="222.4"/>
+    </g>
+    <g id="LINE79">
+      <line class="st5" x1="508.4" y1="84.8" x2="508.4" y2="85.7"/>
+    </g>
+    <g id="LINE80">
+      <line class="st5" x1="304.9" y1="1010.3" x2="304.9" y2="1009.4"/>
+    </g>
+    <g id="LINE81">
+      <line class="st5" x1="304.9" y1="1009.4" x2="257.6" y2="1009.4"/>
+    </g>
+    <g id="LINE82">
+      <line class="st5" x1="257.6" y1="832.4" x2="257.6" y2="1010.3"/>
+    </g>
+    <g id="LINE83">
+      <line class="st5" x1="491.4" y1="1009.4" x2="449.9" y2="1009.4"/>
+    </g>
+    <g id="LINE84">
+      <line class="st5" x1="449.9" y1="1009.4" x2="449.9" y2="1010.3"/>
+    </g>
+    <g id="LINE85">
+      <line class="st5" x1="67.6" y1="507.9" x2="67.6" y2="599.9"/>
+    </g>
+    <g id="LINE86">
+      <line class="st5" x1="68.6" y1="599.9" x2="68.6" y2="507.9"/>
+    </g>
+    <g id="LINE87">
+      <line class="st5" x1="134.7" y1="507.9" x2="67.6" y2="507.9"/>
+    </g>
+    <g id="LINE88">
+      <line class="st5" x1="67.6" y1="301.9" x2="67.6" y2="500"/>
+    </g>
+    <g id="LINE89">
+      <line class="st5" x1="67.6" y1="500" x2="134.7" y2="500"/>
+    </g>
+    <g id="LINE90">
+      <line class="st5" x1="68.6" y1="500" x2="68.6" y2="222.4"/>
+    </g>
+    <g id="LINE91">
+      <line class="st5" x1="67.6" y1="785.5" x2="67.6" y2="933"/>
+    </g>
+    <g id="LINE92">
+      <line class="st5" x1="68.6" y1="1009.4" x2="68.6" y2="758"/>
+    </g>
+    <g id="LINE93">
+      <line class="st5" x1="489.2" y1="58.9" x2="489.2" y2="49.6"/>
+    </g>
+    <g id="LINE94">
+      <line class="st5" x1="489.2" y1="49.6" x2="482.8" y2="49.6"/>
+    </g>
+    <g id="LINE95">
+      <line class="st5" x1="482.8" y1="49.6" x2="482.8" y2="58.9"/>
+    </g>
+    <g id="LINE96">
+      <line class="st5" x1="482.8" y1="58.9" x2="489.2" y2="58.9"/>
+    </g>
+  </g>
+  <g id="_Стены_наружные">
+    <g id="HATCH30">
+      <rect class="st1" x="51.7" y="68.8" width="16" height="19.2"/>
+    </g>
+    <g id="HATCH31">
+      <polygon class="st0" points="51.7 708.8 67.6 708.8 67.6 635 63.3 635 63.3 599.9 67.6 599.9 67.6 301.9 51.7 301.9 51.7 635 51.7 708.8"/>
+    </g>
+    <g id="HATCH32">
+      <rect class="st1" x="51.7" y="785.5" width="16" height="147.5"/>
+    </g>
+    <g id="HATCH33">
+      <rect class="st1" x="492.4" y="84.8" width="16" height="3.2"/>
+    </g>
+    <g id="HATCH34">
+      <polygon class="st0" points="508.8 471.2 508.8 301.9 491.4 301.9 491.4 471.2 493.2 471.2 508.8 471.2"/>
+    </g>
+    <g id="HATCH35">
+      <rect class="st1" x="50.7" y="1010.3" width="8.9" height="16"/>
+    </g>
+    <g id="HATCH36">
+      <path class="st0" d="M491.4,1026.3v-16h-41.5v10.9h.6v5.1h40.9M304.3,1026.3v-5.1h.6v-10.9h-100.6v16h100M120,1026.3v-16h-60.4v16h60.4Z"/>
+    </g>
+    <g id="HATCH37">
+      <polygon class="st0" points="50.7 84.8 51.7 84.8 51.7 68.8 50.7 68.8 50.7 69.3 50.7 84.8"/>
+    </g>
+    <g id="HATCH38">
+      <path class="st0" d="M492.4,221.4v-16h-36.7v16h36.7M310.7,221.4v-16h-70.3v16h70.3M95.4,221.4v-16h-27.8v16h27.8Z"/>
+    </g>
+    <g id="HATCH39">
+      <polygon class="st0" points="507.7 84.8 508.6 84.8 508.6 68.8 492.4 68.8 492.4 84.8 507.7 84.8"/>
+    </g>
+    <g id="HATCH40">
+      <path class="st0" d="M491.4,1035.9v-9.6h-40.9v7h-.6v-7h-2.6v9.6h44.1M304.9,1035.9h2.6v-9.6h-2.6v7h-.6v-7h-100v1h-.6v-1h-1.9v9.6h103.2M120.6,1035.9h1.9v-9.6h-1.9v1h-.6v-1h-60.4v9.6h61Z"/>
+    </g>
+    <g id="HATCH41">
+      <rect class="st1" x="50.7" y="59.2" width="16.9" height="9.6"/>
+    </g>
+    <g id="HATCH42">
+      <polygon class="st0" points="67.6 205.5 72.4 205.5 72.4 195.9 77.2 195.9 77.2 59.2 67.6 59.2 67.6 160.2 67.6 205.5"/>
+    </g>
+    <g id="HATCH43">
+      <path class="st0" d="M492.4,205.5v-9.6h-39.3v9.6h39.3M310.7,205.5h2.6v-9.6h-75.4v9.6h72.8M98,205.5v-9.6h-25.5v9.6s25.6,0,25.5,0Z"/>
+    </g>
+    <g id="HATCH44">
+      <polygon class="st0" points="482.8 195.9 492.4 195.9 492.4 59.2 482.8 59.2 482.8 160.2 482.8 195.9"/>
+    </g>
+    <g id="HATCH45">
+      <rect class="st1" x="492.4" y="59.2" width="16.2" height="9.6"/>
+    </g>
+    <g id="HATCH46">
+      <rect class="st1" x="482.8" y="1035.9" width="8.6" height=".6"/>
+    </g>
+    <g id="HATCH47">
+      <rect class="st1" x="50.7" y="1026.3" width="8.9" height="9.6"/>
+    </g>
+    <g id="HATCH48">
+      <rect class="st1" x="482.2" y="1035.9" width=".6" height=".6"/>
+    </g>
+    <g id="HATCH49">
+      <path class="st0" d="M472.3,1036.5h9.9v-.6h-34.8v.6h.5c0,0,24.4,0,24.4,0M308.1,1036.5h0c0,0-.6,0-.6,0v-.6h-105.7v.6h105.7c0,0,.6,0,.6,0M123.2,1036.5h0c0,0-.6,0-.6,0v-.6h-62.9v.6h63.6Z"/>
+    </g>
+    <g id="HATCH50">
+      <rect class="st1" x="50.7" y="1035.9" width="8.9" height=".6"/>
+    </g>
+    <g id="HATCH51">
+      <polygon class="st0" points="508.6 59.2 508.6 58.6 482.2 58.6 482.2 59.2 482.8 59.2 508.6 59.2"/>
+    </g>
+    <g id="HATCH52">
+      <path class="st0" d="M482.8,195.9v-.6h-29.7v.6h29.7M313.2,195.9v-.6h-75.4v.6h75.4M98,195.9v-.6h-20.8v.6h20.8Z"/>
+    </g>
+    <g id="HATCH53">
+      <polygon class="st0" points="77.2 59.2 77.8 59.2 77.8 58.6 50.7 58.6 50.7 59.2 77.2 59.2"/>
+    </g>
+    <g id="HATCH54">
+      <rect class="st1" x="482.2" y="59.2" width=".6" height="136.1"/>
+    </g>
+    <g id="HATCH55">
+      <rect class="st1" x="77.2" y="59.2" width=".6" height="136.1"/>
+    </g>
+    <g id="HATCH56">
+      <polygon class="st0" points="51.7 225.3 67.6 225.3 67.6 126.3 51.7 126.3 51.7 160.2 51.7 225.3"/>
+    </g>
+    <g id="HATCH57">
+      <polygon class="st0" points="492.4 225.3 508.4 225.3 508.4 126.3 492.4 126.3 492.4 221.4 492.4 225.3"/>
+    </g>
+    <g id="LINE97">
+      <line class="st5" x1="51.7" y1="84.8" x2="51.7" y2="87.9"/>
+    </g>
+    <g id="LINE98">
+      <line class="st5" x1="67.6" y1="87.9" x2="67.6" y2="68.8"/>
+    </g>
+    <g id="LINE99">
+      <line class="st5" x1="67.6" y1="68.8" x2="51.7" y2="68.8"/>
+    </g>
+    <g id="LINE100">
+      <line class="st5" x1="51.7" y1="301.9" x2="51.7" y2="708.8"/>
+    </g>
+    <g id="LINE101">
+      <line class="st5" x1="67.6" y1="599.9" x2="67.6" y2="500"/>
+    </g>
+    <g id="LINE102">
+      <line class="st5" x1="67.6" y1="785.5" x2="67.6" y2="785.5"/>
+    </g>
+    <g id="LINE103">
+      <line class="st5" x1="51.7" y1="785.5" x2="51.7" y2="933"/>
+    </g>
+    <g id="LINE104">
+      <line class="st5" x1="508.4" y1="87.9" x2="508.4" y2="84.8"/>
+    </g>
+    <g id="LINE105">
+      <line class="st5" x1="492.4" y1="301.9" x2="492.4" y2="471.2"/>
+    </g>
+    <g id="LINE106">
+      <line class="st5" x1="508.4" y1="471.2" x2="508.4" y2="375.4"/>
+    </g>
+    <g id="LINE107">
+      <line class="st5" x1="508.4" y1="367.4" x2="508.4" y2="301.9"/>
+    </g>
+    <g id="LINE108">
+      <line class="st5" x1="59.6" y1="1026.3" x2="59.6" y2="1010.3"/>
+    </g>
+    <g id="LINE109">
+      <line class="st5" x1="120" y1="1015.1" x2="120" y2="1010.3"/>
+    </g>
+    <g id="LINE110">
+      <line class="st5" x1="68.6" y1="1010.3" x2="67.6" y2="1010.3"/>
+    </g>
+    <g id="LINE111">
+      <line class="st5" x1="304.9" y1="1021.2" x2="304.9" y2="1010.3"/>
+    </g>
+    <g id="LINE112">
+      <line class="st5" x1="204.3" y1="1010.3" x2="204.3" y2="1015.1"/>
+    </g>
+    <g id="LINE113">
+      <line class="st5" x1="449.9" y1="1010.3" x2="449.9" y2="1021.2"/>
+    </g>
+    <g id="LINE114">
+      <line class="st5" x1="50.7" y1="84.8" x2="51.7" y2="84.8"/>
+    </g>
+    <g id="LINE115">
+      <line class="st5" x1="95.4" y1="221.4" x2="95.4" y2="210.6"/>
+    </g>
+    <g id="LINE116">
+      <line class="st5" x1="72.4" y1="205.5" x2="67.6" y2="205.5"/>
+    </g>
+    <g id="LINE117">
+      <line class="st5" x1="310.7" y1="221.4" x2="310.7" y2="210.6"/>
+    </g>
+    <g id="LINE118">
+      <line class="st5" x1="240.4" y1="210.6" x2="240.4" y2="221.4"/>
+    </g>
+    <g id="LINE119">
+      <line class="st5" x1="491.4" y1="221.4" x2="492.4" y2="221.4"/>
+    </g>
+    <g id="LINE120">
+      <line class="st5" x1="455.7" y1="210.6" x2="455.7" y2="221.4"/>
+    </g>
+    <g id="LINE121">
+      <line class="st5" x1="492.4" y1="68.8" x2="492.4" y2="87.9"/>
+    </g>
+    <g id="LINE122">
+      <line class="st5" x1="497.4" y1="43.2" x2="496.5" y2="43.2"/>
+    </g>
+    <g id="LINE123">
+      <line class="st5" x1="494.6" y1="43.2" x2="65.4" y2="43.2"/>
+    </g>
+    <g id="LINE124">
+      <line class="st5" x1="63.5" y1="43.2" x2="63" y2="43.2"/>
+    </g>
+    <g id="LINE125">
+      <line class="st5" x1="449.9" y1="1026.3" x2="447.4" y2="1026.3"/>
+    </g>
+    <g id="LINE126">
+      <line class="st5" x1="482.2" y1="1035.9" x2="482.8" y2="1035.9"/>
+    </g>
+    <g id="LINE127">
+      <line class="st5" x1="307.5" y1="1026.3" x2="304.9" y2="1026.3"/>
+    </g>
+    <g id="LINE128">
+      <line class="st5" x1="203.7" y1="1026.3" x2="201.8" y2="1026.3"/>
+    </g>
+    <g id="LINE129">
+      <line class="st5" x1="122.6" y1="1026.3" x2="120.6" y2="1026.3"/>
+    </g>
+    <g id="LINE130">
+      <line class="st5" x1="67.6" y1="126.3" x2="67.6" y2="205.5"/>
+    </g>
+    <g id="LINE131">
+      <line class="st5" x1="77.2" y1="195.9" x2="77.2" y2="59.2"/>
+    </g>
+    <g id="LINE132">
+      <line class="st5" x1="77.2" y1="59.2" x2="67.6" y2="59.2"/>
+    </g>
+    <g id="LINE133">
+      <line class="st5" x1="451.5" y1="205.5" x2="383.2" y2="205.5"/>
+    </g>
+    <g id="LINE134">
+      <line class="st5" x1="167.9" y1="205.5" x2="99.6" y2="205.5"/>
+    </g>
+    <g id="LINE135">
+      <line class="st5" x1="492.4" y1="205.5" x2="492.4" y2="126.3"/>
+    </g>
+    <g id="LINE136">
+      <line class="st5" x1="492.4" y1="59.2" x2="482.8" y2="59.2"/>
+    </g>
+    <g id="LINE137">
+      <line class="st5" x1="482.8" y1="59.2" x2="482.8" y2="195.9"/>
+    </g>
+    <g id="LINE138">
+      <line class="st5" x1="446.7" y1="1036.4" x2="446.7" y2="1036.5"/>
+    </g>
+    <g id="LINE139">
+      <line class="st5" x1="446.7" y1="1036.5" x2="472.3" y2="1036.5"/>
+    </g>
+    <g id="LINE140">
+      <line class="st5" x1="201.1" y1="1036.4" x2="201.1" y2="1036.5"/>
+    </g>
+    <g id="LINE141">
+      <line class="st5" x1="201.1" y1="1036.5" x2="308.1" y2="1036.5"/>
+    </g>
+    <g id="LINE142">
+      <line class="st5" x1="308.1" y1="1036.5" x2="308.1" y2="1036.4"/>
+    </g>
+    <g id="LINE143">
+      <line class="st5" x1="50.7" y1="1036.5" x2="123.2" y2="1036.5"/>
+    </g>
+    <g id="LINE144">
+      <line class="st5" x1="123.2" y1="1036.5" x2="123.2" y2="1036.4"/>
+    </g>
+    <g id="LINE145">
+      <line class="st5" x1="497.4" y1="58.6" x2="482.2" y2="58.6"/>
+    </g>
+    <g id="LINE146">
+      <line class="st5" x1="98" y1="195.3" x2="77.8" y2="195.3"/>
+    </g>
+    <g id="LINE147">
+      <line class="st5" x1="313.2" y1="195.3" x2="237.9" y2="195.3"/>
+    </g>
+    <g id="LINE148">
+      <line class="st5" x1="482.2" y1="195.3" x2="453.1" y2="195.3"/>
+    </g>
+    <g id="LINE149">
+      <line class="st5" x1="98.6" y1="195.3" x2="237.2" y2="195.3"/>
+    </g>
+    <g id="LINE150">
+      <line class="st5" x1="313.9" y1="195.3" x2="452.5" y2="195.3"/>
+    </g>
+    <g id="LINE151">
+      <line class="st5" x1="77.8" y1="58.6" x2="65.4" y2="58.6"/>
+    </g>
+    <g id="LINE152">
+      <line class="st5" x1="63.5" y1="58.6" x2="63" y2="58.6"/>
+    </g>
+    <g id="LINE153">
+      <line class="st5" x1="482.2" y1="58.6" x2="482.2" y2="195.3"/>
+    </g>
+    <g id="LINE154">
+      <line class="st5" x1="77.8" y1="195.3" x2="77.8" y2="58.6"/>
+    </g>
+    <g id="LINE155">
+      <line class="st5" x1="51.7" y1="126.3" x2="51.7" y2="225.3"/>
+    </g>
+    <g id="LINE156">
+      <line class="st5" x1="492.4" y1="221.4" x2="492.4" y2="225.3"/>
+    </g>
+    <g id="LINE157">
+      <line class="st5" x1="508.4" y1="225.3" x2="508.4" y2="126.3"/>
+    </g>
+  </g>
+  <g id="_Узлы">
+    <g id="HATCH58">
+      <path class="st0" d="M491.4,704v-30.7h-20.4v30.7h20.4M257.6,635v-35.1H63.3v35.1h194.3M522.7,608.2v-16.9h-13.4v16.9h13.4M509.3,526.1h13.4v-18.8h-13.4v-36.1h-17.9v9.6h14.5v35.1h-14.5v10.2h17.9Z"/>
+    </g>
+    <g id="HATCH59">
+      <path class="st0" d="M509.3,1036.5v-445.2h-17.9v445.2h17.9M419.9,515.9h86v-35.1h-86v35.1Z"/>
+    </g>
+    <g id="LINE158">
+      <line class="st8" x1="204.3" y1="1026.3" x2="120" y2="1026.3"/>
+    </g>
+    <g id="LINE159">
+      <line class="st8" x1="120" y1="1026.3" x2="120" y2="1021.2"/>
+    </g>
+    <g id="LINE160">
+      <line class="st8" x1="120" y1="1021.2" x2="204.3" y2="1021.2"/>
+    </g>
+    <g id="LINE161">
+      <line class="st8" x1="204.3" y1="1021.2" x2="204.3" y2="1026.3"/>
+    </g>
+    <g id="LINE162">
+      <line class="st8" x1="449.9" y1="1026.3" x2="304.9" y2="1026.3"/>
+    </g>
+    <g id="LINE163">
+      <line class="st8" x1="304.9" y1="1026.3" x2="304.9" y2="1021.2"/>
+    </g>
+    <g id="LINE164">
+      <line class="st8" x1="304.9" y1="1021.2" x2="449.9" y2="1021.2"/>
+    </g>
+    <g id="LINE165">
+      <line class="st8" x1="449.9" y1="1021.2" x2="449.9" y2="1026.3"/>
+    </g>
+    <g id="LINE166">
+      <line class="st8" x1="455.7" y1="205.5" x2="451.5" y2="205.5"/>
+    </g>
+    <g id="LINE167">
+      <line class="st8" x1="451.5" y1="205.5" x2="451.5" y2="210.6"/>
+    </g>
+    <g id="LINE168">
+      <line class="st8" x1="451.5" y1="210.6" x2="455.7" y2="210.6"/>
+    </g>
+    <g id="LINE169">
+      <line class="st8" x1="455.7" y1="210.6" x2="455.7" y2="205.5"/>
+    </g>
+    <g id="LINE170">
+      <line class="st8" x1="383.2" y1="205.5" x2="310.7" y2="205.5"/>
+    </g>
+    <g id="LINE171">
+      <line class="st8" x1="310.7" y1="205.5" x2="310.7" y2="210.6"/>
+    </g>
+    <g id="LINE172">
+      <line class="st8" x1="310.7" y1="210.6" x2="383.2" y2="210.6"/>
+    </g>
+    <g id="LINE173">
+      <line class="st8" x1="383.2" y1="210.6" x2="383.2" y2="205.5"/>
+    </g>
+    <g id="LINE174">
+      <line class="st8" x1="451.5" y1="205.5" x2="392.3" y2="239.7"/>
+    </g>
+    <g id="LINE175">
+      <line class="st8" x1="99.6" y1="205.5" x2="95.4" y2="205.5"/>
+    </g>
+    <g id="LINE176">
+      <line class="st8" x1="95.4" y1="205.5" x2="95.4" y2="210.6"/>
+    </g>
+    <g id="LINE177">
+      <line class="st8" x1="95.4" y1="210.6" x2="99.6" y2="210.6"/>
+    </g>
+    <g id="LINE178">
+      <line class="st8" x1="99.6" y1="210.6" x2="99.6" y2="205.5"/>
+    </g>
+    <g id="LINE179">
+      <line class="st8" x1="97.3" y1="205.5" x2="95.4" y2="205.5"/>
+    </g>
+    <g id="LINE180">
+      <line class="st8" x1="95.4" y1="205.5" x2="95.4" y2="210.6"/>
+    </g>
+    <g id="LINE181">
+      <line class="st8" x1="95.4" y1="210.6" x2="97.3" y2="210.6"/>
+    </g>
+    <g id="LINE182">
+      <line class="st8" x1="97.3" y1="210.6" x2="97.3" y2="205.5"/>
+    </g>
+    <g id="LINE183">
+      <line class="st8" x1="240.4" y1="205.5" x2="236.2" y2="205.5"/>
+    </g>
+    <g id="LINE184">
+      <line class="st8" x1="236.2" y1="205.5" x2="236.2" y2="210.6"/>
+    </g>
+    <g id="LINE185">
+      <line class="st8" x1="236.2" y1="210.6" x2="240.4" y2="210.6"/>
+    </g>
+    <g id="LINE186">
+      <line class="st8" x1="240.4" y1="210.6" x2="240.4" y2="205.5"/>
+    </g>
+    <g id="LINE187">
+      <line class="st8" x1="167.9" y1="205.5" x2="167.9" y2="210.6"/>
+    </g>
+    <g id="LINE188">
+      <line class="st8" x1="167.9" y1="210.6" x2="240.4" y2="210.6"/>
+    </g>
+    <g id="LINE189">
+      <line class="st8" x1="240.4" y1="210.6" x2="240.4" y2="205.5"/>
+    </g>
+    <g id="LINE190">
+      <line class="st8" x1="240.4" y1="205.5" x2="167.9" y2="205.5"/>
+    </g>
+    <g id="LINE191">
+      <line class="st8" x1="99.6" y1="205.5" x2="158.8" y2="239.7"/>
+    </g>
+    <g id="LINE192">
+      <line class="st3" x1="522.8" y1="526.8" x2="515.7" y2="526.8"/>
+    </g>
+    <g id="LINE193">
+      <line class="st3" x1="522.7" y1="590.7" x2="515.7" y2="590.7"/>
+    </g>
+    <g id="LINE194">
+      <line class="st9" x1="522.7" y1="584.6" x2="522.7" y2="587.1"/>
+    </g>
+    <g id="LINE195">
+      <line class="st4" x1="515.7" y1="526.1" x2="515.7" y2="530.9"/>
+    </g>
+    <g id="LINE196">
+      <line class="st4" x1="515.7" y1="530.9" x2="519.5" y2="530.9"/>
+    </g>
+    <g id="LINE197">
+      <line class="st4" x1="519.5" y1="530.9" x2="519.5" y2="530.3"/>
+    </g>
+    <g id="LINE198">
+      <line class="st4" x1="519.5" y1="530.3" x2="522.7" y2="530.3"/>
+    </g>
+    <g id="LINE199">
+      <line class="st4" x1="522.7" y1="530.3" x2="522.7" y2="526.1"/>
+    </g>
+    <g id="LINE200">
+      <line class="st4" x1="522.7" y1="591.3" x2="522.7" y2="587.1"/>
+    </g>
+    <g id="LINE201">
+      <line class="st4" x1="522.7" y1="587.1" x2="519.5" y2="587.1"/>
+    </g>
+    <g id="LINE202">
+      <line class="st4" x1="519.5" y1="587.1" x2="519.5" y2="586.5"/>
+    </g>
+    <g id="LINE203">
+      <line class="st4" x1="519.5" y1="586.5" x2="515.7" y2="586.5"/>
+    </g>
+    <g id="LINE204">
+      <line class="st4" x1="515.7" y1="586.5" x2="515.7" y2="591.3"/>
+    </g>
+    <g id="LINE205">
+      <line class="st8" x1="551.2" y1="537.9" x2="548.4" y2="536.3"/>
+    </g>
+    <g id="LINE206">
+      <line class="st8" x1="548.4" y1="536.3" x2="520" y2="585.5"/>
+    </g>
+    <g id="LINE207">
+      <line class="st8" x1="520" y1="585.5" x2="522.7" y2="587.1"/>
+    </g>
+    <g id="LINE208">
+      <line class="st8" x1="522.7" y1="587.1" x2="551.2" y2="537.9"/>
+    </g>
+  </g>
+  <g id="_Стены_штриховка">
+    <g id="LINE209">
+      <line class="st5" x1="508.4" y1="375.4" x2="508.4" y2="367.4"/>
+    </g>
+  </g>
+  <g id="_Несущие_колонны">
+    <g id="HATCH60">
+      <polygon class="st0" points="51.7 301.9 67.6 301.9 67.6 225.3 51.7 225.3 51.7 285.9 51.7 301.9"/>
+    </g>
+    <g id="LINE210">
+      <line class="st5" x1="51.7" y1="225.3" x2="51.7" y2="301.9"/>
+    </g>
+    <g id="LINE211">
+      <line class="st5" x1="51.7" y1="301.9" x2="67.6" y2="301.9"/>
+    </g>
+    <g id="LINE212">
+      <line class="st5" x1="67.6" y1="301.9" x2="67.6" y2="225.3"/>
+    </g>
+    <g id="LINE213">
+      <line class="st5" x1="67.6" y1="225.3" x2="51.7" y2="225.3"/>
+    </g>
+    <g id="HATCH61">
+      <rect class="st1" x="51.7" y="933" width="16" height="77.3"/>
+    </g>
+    <g id="LINE214">
+      <line class="st5" x1="51.7" y1="933" x2="51.7" y2="1010.3"/>
+    </g>
+    <g id="LINE215">
+      <line class="st5" x1="51.7" y1="1010.3" x2="67.6" y2="1010.3"/>
+    </g>
+    <g id="LINE216">
+      <line class="st5" x1="67.6" y1="1010.3" x2="67.6" y2="933"/>
+    </g>
+    <g id="LINE217">
+      <line class="st5" x1="67.6" y1="933" x2="51.7" y2="933"/>
+    </g>
+    <g id="HATCH62">
+      <polygon class="st0" points="51.7 785.5 67.6 785.5 67.6 708.8 51.7 708.8 51.7 769.5 51.7 785.5"/>
+    </g>
+    <g id="LINE218">
+      <line class="st5" x1="51.7" y1="708.8" x2="51.7" y2="785.5"/>
+    </g>
+    <g id="LINE219">
+      <line class="st5" x1="51.7" y1="785.5" x2="67.6" y2="785.5"/>
+    </g>
+    <g id="LINE220">
+      <line class="st5" x1="67.6" y1="785.5" x2="67.6" y2="708.8"/>
+    </g>
+    <g id="LINE221">
+      <line class="st5" x1="67.6" y1="708.8" x2="51.7" y2="708.8"/>
+    </g>
+    <g id="HATCH63">
+      <polygon class="st0" points="491.4 301.9 508.8 301.9 508.8 218.7 491.4 218.7 491.4 284.6 491.4 301.9"/>
+    </g>
+    <g id="LINE222">
+      <line class="st5" x1="492.4" y1="225.3" x2="492.4" y2="301.9"/>
+    </g>
+    <g id="LINE223">
+      <line class="st5" x1="492.4" y1="301.9" x2="508.4" y2="301.9"/>
+    </g>
+    <g id="LINE224">
+      <line class="st5" x1="508.4" y1="301.9" x2="508.4" y2="225.3"/>
+    </g>
+    <g id="LINE225">
+      <line class="st5" x1="508.4" y1="225.3" x2="492.4" y2="225.3"/>
+    </g>
+    <g id="HATCH64">
+      <polygon class="st0" points="51.7 126.3 67.6 126.3 67.6 87.9 51.7 87.9 51.7 97.4 51.7 126.3"/>
+    </g>
+    <g id="LINE226">
+      <line class="st5" x1="51.7" y1="87.9" x2="51.7" y2="126.3"/>
+    </g>
+    <g id="LINE227">
+      <line class="st5" x1="51.7" y1="126.3" x2="67.6" y2="126.3"/>
+    </g>
+    <g id="LINE228">
+      <line class="st5" x1="67.6" y1="126.3" x2="67.6" y2="87.9"/>
+    </g>
+    <g id="LINE229">
+      <line class="st5" x1="67.6" y1="87.9" x2="51.7" y2="87.9"/>
+    </g>
+    <g id="HATCH65">
+      <polygon class="st0" points="492.4 126.3 508.4 126.3 508.4 87.9 492.4 87.9 492.4 97.4 492.4 126.3"/>
+    </g>
+    <g id="LINE230">
+      <line class="st5" x1="492.4" y1="87.9" x2="492.4" y2="126.3"/>
+    </g>
+    <g id="LINE231">
+      <line class="st5" x1="492.4" y1="126.3" x2="508.4" y2="126.3"/>
+    </g>
+    <g id="LINE232">
+      <line class="st5" x1="508.4" y1="126.3" x2="508.4" y2="87.9"/>
+    </g>
+    <g id="LINE233">
+      <line class="st5" x1="508.4" y1="87.9" x2="492.4" y2="87.9"/>
+    </g>
+  </g>
+  <g id="_Окна">
+    <g id="HATCH66">
+      <path class="st2" d="M204.3,1027.2v-12.1h-.6v12.1h.6M120,1027.2h.6v-12.1h-.6v12.1Z"/>
+    </g>
+    <g id="LINE234">
+      <line class="st8" x1="304.9" y1="1007.1" x2="304.9" y2="1009.4"/>
+    </g>
+    <g id="LINE235">
+      <line class="st8" x1="449.9" y1="1007.1" x2="304.9" y2="1007.1"/>
+    </g>
+    <g id="LINE236">
+      <line class="st8" x1="449.9" y1="1009.4" x2="449.9" y2="1007.1"/>
+    </g>
+    <g id="LINE237">
+      <line class="st8" x1="120" y1="1007.1" x2="120" y2="1009.4"/>
+    </g>
+    <g id="LINE238">
+      <line class="st8" x1="204.3" y1="1007.1" x2="120" y2="1007.1"/>
+    </g>
+    <g id="LINE239">
+      <line class="st8" x1="204.3" y1="1009.4" x2="204.3" y2="1007.1"/>
+    </g>
+    <g id="HATCH67">
+      <rect class="st10" x="449.9" y="1021.2" width=".6" height="12.1"/>
+    </g>
+    <g id="HATCH68">
+      <rect class="st10" x="304.3" y="1021.2" width=".6" height="12.1"/>
+    </g>
+    <g id="LINE240">
+      <line class="st8" x1="447.4" y1="1026.3" x2="447.4" y2="1036.4"/>
+    </g>
+    <g id="LINE241">
+      <line class="st8" x1="446.7" y1="1036.4" x2="446.7" y2="1026.3"/>
+    </g>
+    <g id="LINE242">
+      <line class="st8" x1="447.4" y1="1026.3" x2="446.7" y2="1026.3"/>
+    </g>
+    <g id="LINE243">
+      <line class="st8" x1="446.7" y1="1036.4" x2="447.4" y2="1036.4"/>
+    </g>
+    <g id="LINE244">
+      <line class="st8" x1="308.1" y1="1026.3" x2="308.1" y2="1036.4"/>
+    </g>
+    <g id="LINE245">
+      <line class="st8" x1="307.5" y1="1036.4" x2="307.5" y2="1026.3"/>
+    </g>
+    <g id="LINE246">
+      <line class="st8" x1="308.1" y1="1026.3" x2="307.5" y2="1026.3"/>
+    </g>
+    <g id="LINE247">
+      <line class="st8" x1="307.5" y1="1036.4" x2="308.1" y2="1036.4"/>
+    </g>
+    <g id="LINE248">
+      <line class="st8" x1="201.8" y1="1026.3" x2="201.8" y2="1036.4"/>
+    </g>
+    <g id="LINE249">
+      <line class="st8" x1="201.1" y1="1036.4" x2="201.1" y2="1026.3"/>
+    </g>
+    <g id="LINE250">
+      <line class="st8" x1="201.8" y1="1026.3" x2="201.1" y2="1026.3"/>
+    </g>
+    <g id="LINE251">
+      <line class="st8" x1="201.1" y1="1036.4" x2="201.8" y2="1036.4"/>
+    </g>
+    <g id="LINE252">
+      <line class="st8" x1="123.2" y1="1026.3" x2="123.2" y2="1036.4"/>
+    </g>
+    <g id="LINE253">
+      <line class="st8" x1="122.6" y1="1036.4" x2="122.6" y2="1026.3"/>
+    </g>
+    <g id="LINE254">
+      <line class="st8" x1="123.2" y1="1026.3" x2="122.6" y2="1026.3"/>
+    </g>
+    <g id="LINE255">
+      <line class="st8" x1="122.6" y1="1036.4" x2="123.2" y2="1036.4"/>
+    </g>
+    <g id="LINE256">
+      <line class="st8" x1="98" y1="205.5" x2="98" y2="194.7"/>
+    </g>
+    <g id="LINE257">
+      <line class="st8" x1="98.6" y1="194.7" x2="98.6" y2="205.5"/>
+    </g>
+    <g id="LINE258">
+      <line class="st8" x1="98.6" y1="194.7" x2="98" y2="194.7"/>
+    </g>
+    <g id="LINE259">
+      <line class="st8" x1="237.2" y1="205.5" x2="237.2" y2="194.7"/>
+    </g>
+    <g id="LINE260">
+      <line class="st8" x1="237.9" y1="194.7" x2="237.9" y2="205.5"/>
+    </g>
+    <g id="LINE261">
+      <line class="st8" x1="237.9" y1="194.7" x2="237.2" y2="194.7"/>
+    </g>
+    <g id="LINE262">
+      <line class="st8" x1="313.2" y1="205.5" x2="313.2" y2="194.7"/>
+    </g>
+    <g id="LINE263">
+      <line class="st8" x1="313.9" y1="194.7" x2="313.9" y2="205.5"/>
+    </g>
+    <g id="LINE264">
+      <line class="st8" x1="313.9" y1="194.7" x2="313.2" y2="194.7"/>
+    </g>
+    <g id="LINE265">
+      <line class="st8" x1="452.5" y1="205.5" x2="452.5" y2="194.7"/>
+    </g>
+    <g id="LINE266">
+      <line class="st8" x1="453.1" y1="194.7" x2="453.1" y2="205.5"/>
+    </g>
+    <g id="LINE267">
+      <line class="st8" x1="453.1" y1="194.7" x2="452.5" y2="194.7"/>
+    </g>
+  </g>
+  <g id="_x5F__Окна">
+    <g id="LINE268">
+      <line class="st8" x1="120" y1="1027.2" x2="120.6" y2="1027.2"/>
+    </g>
+    <g id="LINE269">
+      <line class="st8" x1="120.6" y1="1027.2" x2="120.6" y2="1015.1"/>
+    </g>
+    <g id="LINE270">
+      <line class="st8" x1="120.6" y1="1015.1" x2="120" y2="1015.1"/>
+    </g>
+    <g id="LINE271">
+      <line class="st8" x1="120" y1="1015.1" x2="120" y2="1027.2"/>
+    </g>
+    <g id="LINE272">
+      <line class="st8" x1="203.7" y1="1027.2" x2="204.3" y2="1027.2"/>
+    </g>
+    <g id="LINE273">
+      <line class="st8" x1="204.3" y1="1027.2" x2="204.3" y2="1015.1"/>
+    </g>
+    <g id="LINE274">
+      <line class="st8" x1="204.3" y1="1015.1" x2="203.7" y2="1015.1"/>
+    </g>
+    <g id="LINE275">
+      <line class="st8" x1="203.7" y1="1015.1" x2="203.7" y2="1027.2"/>
+    </g>
+    <g id="LINE276">
+      <line class="st8" x1="450.5" y1="1021.2" x2="449.9" y2="1021.2"/>
+    </g>
+    <g id="LINE277">
+      <line class="st8" x1="449.9" y1="1021.2" x2="449.9" y2="1033.2"/>
+    </g>
+    <g id="LINE278">
+      <line class="st8" x1="449.9" y1="1033.2" x2="450.5" y2="1033.2"/>
+    </g>
+    <g id="LINE279">
+      <line class="st8" x1="450.5" y1="1033.2" x2="450.5" y2="1021.2"/>
+    </g>
+    <g id="LINE280">
+      <line class="st8" x1="304.9" y1="1021.2" x2="304.3" y2="1021.2"/>
+    </g>
+    <g id="LINE281">
+      <line class="st8" x1="304.3" y1="1021.2" x2="304.3" y2="1033.2"/>
+    </g>
+    <g id="LINE282">
+      <line class="st8" x1="304.3" y1="1033.2" x2="304.9" y2="1033.2"/>
+    </g>
+    <g id="LINE283">
+      <line class="st8" x1="304.9" y1="1033.2" x2="304.9" y2="1021.2"/>
+    </g>
+  </g>
+  <g id="_Ограждение">
+    <g id="LINE284">
+      <line class="st8" x1="201.1" y1="1036.5" x2="201.1" y2="1038.4"/>
+    </g>
+    <g id="LINE285">
+      <line class="st8" x1="123.2" y1="1038.4" x2="123.2" y2="1036.5"/>
+    </g>
+    <g id="LINE286">
+      <line class="st8" x1="123.2" y1="1038.4" x2="201.1" y2="1038.4"/>
+    </g>
+    <g id="LINE287">
+      <line class="st8" x1="123.2" y1="1026.3" x2="201.1" y2="1026.3"/>
+    </g>
+    <g id="LINE288">
+      <line class="st8" x1="123.2" y1="1026.3" x2="201.1" y2="1026.3"/>
+    </g>
+    <g id="LINE289">
+      <line class="st8" x1="446.7" y1="1036.5" x2="446.7" y2="1038.4"/>
+    </g>
+    <g id="LINE290">
+      <line class="st8" x1="308.1" y1="1038.4" x2="308.1" y2="1036.5"/>
+    </g>
+    <g id="LINE291">
+      <line class="st8" x1="308.1" y1="1038.4" x2="446.7" y2="1038.4"/>
+    </g>
+    <g id="LINE292">
+      <line class="st8" x1="308.1" y1="1026.3" x2="446.7" y2="1026.3"/>
+    </g>
+    <g id="LINE293">
+      <line class="st8" x1="308.1" y1="1026.3" x2="446.7" y2="1026.3"/>
+    </g>
+    <g id="LINE294">
+      <line class="st8" x1="494.6" y1="38.1" x2="494.6" y2="43.9"/>
+    </g>
+    <g id="LINE295">
+      <line class="st8" x1="494.6" y1="45.2" x2="494.6" y2="50.9"/>
+    </g>
+    <g id="LINE296">
+      <line class="st8" x1="494.6" y1="52.2" x2="494.6" y2="58.6"/>
+    </g>
+    <g id="LINE297">
+      <line class="st8" x1="494.6" y1="37.8" x2="489.2" y2="37.8"/>
+    </g>
+    <g id="LINE298">
+      <line class="st8" x1="487.9" y1="37.8" x2="482.2" y2="37.8"/>
+    </g>
+    <g id="LINE299">
+      <line class="st8" x1="480.9" y1="37.8" x2="475.1" y2="37.8"/>
+    </g>
+    <g id="LINE300">
+      <line class="st8" x1="473.9" y1="37.8" x2="468.1" y2="37.8"/>
+    </g>
+    <g id="LINE301">
+      <line class="st8" x1="466.8" y1="37.8" x2="461.1" y2="37.8"/>
+    </g>
+    <g id="LINE302">
+      <line class="st8" x1="459.8" y1="37.8" x2="454.1" y2="37.8"/>
+    </g>
+    <g id="LINE303">
+      <line class="st8" x1="452.8" y1="37.8" x2="447" y2="37.8"/>
+    </g>
+    <g id="LINE304">
+      <line class="st8" x1="445.8" y1="37.8" x2="440" y2="37.8"/>
+    </g>
+    <g id="LINE305">
+      <line class="st8" x1="438.7" y1="37.8" x2="433" y2="37.8"/>
+    </g>
+    <g id="LINE306">
+      <line class="st8" x1="431.7" y1="37.8" x2="426" y2="37.8"/>
+    </g>
+    <g id="LINE307">
+      <line class="st8" x1="424.7" y1="37.8" x2="418.9" y2="37.8"/>
+    </g>
+    <g id="LINE308">
+      <line class="st8" x1="417.7" y1="37.8" x2="411.9" y2="37.8"/>
+    </g>
+    <g id="LINE309">
+      <line class="st8" x1="410.6" y1="37.8" x2="404.9" y2="37.8"/>
+    </g>
+    <g id="LINE310">
+      <line class="st8" x1="403.6" y1="37.8" x2="397.9" y2="37.8"/>
+    </g>
+    <g id="LINE311">
+      <line class="st8" x1="396.6" y1="37.8" x2="390.8" y2="37.8"/>
+    </g>
+    <g id="LINE312">
+      <line class="st8" x1="389.5" y1="37.8" x2="384.1" y2="37.8"/>
+    </g>
+    <g id="LINE313">
+      <line class="st8" x1="382.2" y1="37.8" x2="376.8" y2="37.8"/>
+    </g>
+    <g id="LINE314">
+      <line class="st8" x1="375.5" y1="37.8" x2="369.8" y2="37.8"/>
+    </g>
+    <g id="LINE315">
+      <line class="st8" x1="368.5" y1="37.8" x2="362.7" y2="37.8"/>
+    </g>
+    <g id="LINE316">
+      <line class="st8" x1="361.5" y1="37.8" x2="355.7" y2="37.8"/>
+    </g>
+    <g id="LINE317">
+      <line class="st8" x1="354.4" y1="37.8" x2="348.7" y2="37.8"/>
+    </g>
+    <g id="LINE318">
+      <line class="st8" x1="347.4" y1="37.8" x2="341.6" y2="37.8"/>
+    </g>
+    <g id="LINE319">
+      <line class="st8" x1="340.4" y1="37.8" x2="334.6" y2="37.8"/>
+    </g>
+    <g id="LINE320">
+      <line class="st8" x1="333.3" y1="37.8" x2="327.6" y2="37.8"/>
+    </g>
+    <g id="LINE321">
+      <line class="st8" x1="326.3" y1="37.8" x2="320.6" y2="37.8"/>
+    </g>
+    <g id="LINE322">
+      <line class="st8" x1="319.3" y1="37.8" x2="313.5" y2="37.8"/>
+    </g>
+    <g id="LINE323">
+      <line class="st8" x1="312.3" y1="37.8" x2="306.5" y2="37.8"/>
+    </g>
+    <g id="LINE324">
+      <line class="st8" x1="305.2" y1="37.8" x2="299.5" y2="37.8"/>
+    </g>
+    <g id="LINE325">
+      <line class="st8" x1="298.2" y1="37.8" x2="292.5" y2="37.8"/>
+    </g>
+    <g id="LINE326">
+      <line class="st8" x1="291.2" y1="37.8" x2="285.4" y2="37.8"/>
+    </g>
+    <g id="LINE327">
+      <line class="st8" x1="284.2" y1="37.8" x2="278.4" y2="37.8"/>
+    </g>
+    <g id="LINE328">
+      <line class="st8" x1="277.1" y1="37.8" x2="271.7" y2="37.8"/>
+    </g>
+    <g id="LINE329">
+      <line class="st8" x1="269.8" y1="37.8" x2="264.4" y2="37.8"/>
+    </g>
+    <g id="LINE330">
+      <line class="st8" x1="263.1" y1="37.8" x2="257.3" y2="37.8"/>
+    </g>
+    <g id="LINE331">
+      <line class="st8" x1="256" y1="37.8" x2="250.3" y2="37.8"/>
+    </g>
+    <g id="LINE332">
+      <line class="st8" x1="249" y1="37.8" x2="243.3" y2="37.8"/>
+    </g>
+    <g id="LINE333">
+      <line class="st8" x1="242" y1="37.8" x2="236.2" y2="37.8"/>
+    </g>
+    <g id="LINE334">
+      <line class="st8" x1="235" y1="37.8" x2="229.2" y2="37.8"/>
+    </g>
+    <g id="LINE335">
+      <line class="st8" x1="227.9" y1="37.8" x2="222.2" y2="37.8"/>
+    </g>
+    <g id="LINE336">
+      <line class="st8" x1="220.9" y1="37.8" x2="215.2" y2="37.8"/>
+    </g>
+    <g id="LINE337">
+      <line class="st8" x1="213.9" y1="37.8" x2="208.1" y2="37.8"/>
+    </g>
+    <g id="LINE338">
+      <line class="st8" x1="206.9" y1="37.8" x2="201.1" y2="37.8"/>
+    </g>
+    <g id="LINE339">
+      <line class="st8" x1="199.8" y1="37.8" x2="194.1" y2="37.8"/>
+    </g>
+    <g id="LINE340">
+      <line class="st8" x1="192.8" y1="37.8" x2="187.1" y2="37.8"/>
+    </g>
+    <g id="LINE341">
+      <line class="st8" x1="185.8" y1="37.8" x2="180" y2="37.8"/>
+    </g>
+    <g id="LINE342">
+      <line class="st8" x1="178.8" y1="37.8" x2="173" y2="37.8"/>
+    </g>
+    <g id="LINE343">
+      <line class="st8" x1="171.7" y1="37.8" x2="166" y2="37.8"/>
+    </g>
+    <g id="LINE344">
+      <line class="st8" x1="164.7" y1="37.8" x2="159.3" y2="37.8"/>
+    </g>
+    <g id="LINE345">
+      <line class="st8" x1="157.4" y1="37.8" x2="151.9" y2="37.8"/>
+    </g>
+    <g id="LINE346">
+      <line class="st8" x1="150.7" y1="37.8" x2="144.9" y2="37.8"/>
+    </g>
+    <g id="LINE347">
+      <line class="st8" x1="143.6" y1="37.8" x2="137.9" y2="37.8"/>
+    </g>
+    <g id="LINE348">
+      <line class="st8" x1="136.6" y1="37.8" x2="130.9" y2="37.8"/>
+    </g>
+    <g id="LINE349">
+      <line class="st8" x1="129.6" y1="37.8" x2="123.8" y2="37.8"/>
+    </g>
+    <g id="LINE350">
+      <line class="st8" x1="122.6" y1="37.8" x2="116.9" y2="37.8"/>
+    </g>
+    <g id="LINE351">
+      <line class="st8" x1="115.5" y1="37.8" x2="109.8" y2="37.8"/>
+    </g>
+    <g id="LINE352">
+      <line class="st8" x1="108.5" y1="37.8" x2="102.8" y2="37.8"/>
+    </g>
+    <g id="LINE353">
+      <line class="st8" x1="101.5" y1="37.8" x2="95.7" y2="37.8"/>
+    </g>
+    <g id="LINE354">
+      <line class="st8" x1="94.4" y1="37.8" x2="88.7" y2="37.8"/>
+    </g>
+    <g id="LINE355">
+      <line class="st8" x1="87.4" y1="37.8" x2="81.7" y2="37.8"/>
+    </g>
+    <g id="LINE356">
+      <line class="st8" x1="80.4" y1="37.8" x2="74.7" y2="37.8"/>
+    </g>
+    <g id="LINE357">
+      <line class="st8" x1="73.4" y1="37.8" x2="67.6" y2="37.8"/>
+    </g>
+    <g id="LINE358">
+      <line class="st8" x1="66.3" y1="37.8" x2="65.4" y2="37.8"/>
+    </g>
+    <g id="LINE359">
+      <line class="st8" x1="494.6" y1="35.9" x2="489.2" y2="35.9"/>
+    </g>
+    <g id="LINE360">
+      <line class="st8" x1="487.9" y1="35.9" x2="482.2" y2="35.9"/>
+    </g>
+    <g id="LINE361">
+      <line class="st8" x1="480.9" y1="35.9" x2="475.1" y2="35.9"/>
+    </g>
+    <g id="LINE362">
+      <line class="st8" x1="473.9" y1="35.9" x2="468.1" y2="35.9"/>
+    </g>
+    <g id="LINE363">
+      <line class="st8" x1="466.8" y1="35.9" x2="461.1" y2="35.9"/>
+    </g>
+    <g id="LINE364">
+      <line class="st8" x1="459.8" y1="35.9" x2="454.1" y2="35.9"/>
+    </g>
+    <g id="LINE365">
+      <line class="st8" x1="452.8" y1="35.9" x2="447" y2="35.9"/>
+    </g>
+    <g id="LINE366">
+      <line class="st8" x1="445.8" y1="35.9" x2="440" y2="35.9"/>
+    </g>
+    <g id="LINE367">
+      <line class="st8" x1="438.7" y1="35.9" x2="433" y2="35.9"/>
+    </g>
+    <g id="LINE368">
+      <line class="st8" x1="431.7" y1="35.9" x2="426" y2="35.9"/>
+    </g>
+    <g id="LINE369">
+      <line class="st8" x1="424.7" y1="35.9" x2="418.9" y2="35.9"/>
+    </g>
+    <g id="LINE370">
+      <line class="st8" x1="417.7" y1="35.9" x2="411.9" y2="35.9"/>
+    </g>
+    <g id="LINE371">
+      <line class="st8" x1="410.6" y1="35.9" x2="404.9" y2="35.9"/>
+    </g>
+    <g id="LINE372">
+      <line class="st8" x1="403.6" y1="35.9" x2="397.9" y2="35.9"/>
+    </g>
+    <g id="LINE373">
+      <line class="st8" x1="396.6" y1="35.9" x2="390.8" y2="35.9"/>
+    </g>
+    <g id="LINE374">
+      <line class="st8" x1="389.5" y1="35.9" x2="384.1" y2="35.9"/>
+    </g>
+    <g id="LINE375">
+      <line class="st8" x1="382.2" y1="35.9" x2="376.8" y2="35.9"/>
+    </g>
+    <g id="LINE376">
+      <line class="st8" x1="375.5" y1="35.9" x2="369.8" y2="35.9"/>
+    </g>
+    <g id="LINE377">
+      <line class="st8" x1="368.5" y1="35.9" x2="362.7" y2="35.9"/>
+    </g>
+    <g id="LINE378">
+      <line class="st8" x1="361.5" y1="35.9" x2="355.7" y2="35.9"/>
+    </g>
+    <g id="LINE379">
+      <line class="st8" x1="354.4" y1="35.9" x2="348.7" y2="35.9"/>
+    </g>
+    <g id="LINE380">
+      <line class="st8" x1="347.4" y1="35.9" x2="341.6" y2="35.9"/>
+    </g>
+    <g id="LINE381">
+      <line class="st8" x1="340.4" y1="35.9" x2="334.6" y2="35.9"/>
+    </g>
+    <g id="LINE382">
+      <line class="st8" x1="333.3" y1="35.9" x2="327.6" y2="35.9"/>
+    </g>
+    <g id="LINE383">
+      <line class="st8" x1="326.3" y1="35.9" x2="320.6" y2="35.9"/>
+    </g>
+    <g id="LINE384">
+      <line class="st8" x1="319.3" y1="35.9" x2="313.5" y2="35.9"/>
+    </g>
+    <g id="LINE385">
+      <line class="st8" x1="312.3" y1="35.9" x2="306.5" y2="35.9"/>
+    </g>
+    <g id="LINE386">
+      <line class="st8" x1="305.2" y1="35.9" x2="299.5" y2="35.9"/>
+    </g>
+    <g id="LINE387">
+      <line class="st8" x1="298.2" y1="35.9" x2="292.5" y2="35.9"/>
+    </g>
+    <g id="LINE388">
+      <line class="st8" x1="291.2" y1="35.9" x2="285.4" y2="35.9"/>
+    </g>
+    <g id="LINE389">
+      <line class="st8" x1="284.2" y1="35.9" x2="278.4" y2="35.9"/>
+    </g>
+    <g id="LINE390">
+      <line class="st8" x1="277.1" y1="35.9" x2="271.7" y2="35.9"/>
+    </g>
+    <g id="LINE391">
+      <line class="st8" x1="269.8" y1="35.9" x2="264.4" y2="35.9"/>
+    </g>
+    <g id="LINE392">
+      <line class="st8" x1="263.1" y1="35.9" x2="257.3" y2="35.9"/>
+    </g>
+    <g id="LINE393">
+      <line class="st8" x1="256" y1="35.9" x2="250.3" y2="35.9"/>
+    </g>
+    <g id="LINE394">
+      <line class="st8" x1="249" y1="35.9" x2="243.3" y2="35.9"/>
+    </g>
+    <g id="LINE395">
+      <line class="st8" x1="242" y1="35.9" x2="236.2" y2="35.9"/>
+    </g>
+    <g id="LINE396">
+      <line class="st8" x1="235" y1="35.9" x2="229.2" y2="35.9"/>
+    </g>
+    <g id="LINE397">
+      <line class="st8" x1="227.9" y1="35.9" x2="222.2" y2="35.9"/>
+    </g>
+    <g id="LINE398">
+      <line class="st8" x1="220.9" y1="35.9" x2="215.2" y2="35.9"/>
+    </g>
+    <g id="LINE399">
+      <line class="st8" x1="213.9" y1="35.9" x2="208.1" y2="35.9"/>
+    </g>
+    <g id="LINE400">
+      <line class="st8" x1="206.9" y1="35.9" x2="201.1" y2="35.9"/>
+    </g>
+    <g id="LINE401">
+      <line class="st8" x1="199.8" y1="35.9" x2="194.1" y2="35.9"/>
+    </g>
+    <g id="LINE402">
+      <line class="st8" x1="192.8" y1="35.9" x2="187.1" y2="35.9"/>
+    </g>
+    <g id="LINE403">
+      <line class="st8" x1="185.8" y1="35.9" x2="180" y2="35.9"/>
+    </g>
+    <g id="LINE404">
+      <line class="st8" x1="178.8" y1="35.9" x2="173" y2="35.9"/>
+    </g>
+    <g id="LINE405">
+      <line class="st8" x1="171.7" y1="35.9" x2="166" y2="35.9"/>
+    </g>
+    <g id="LINE406">
+      <line class="st8" x1="164.7" y1="35.9" x2="159.3" y2="35.9"/>
+    </g>
+    <g id="LINE407">
+      <line class="st8" x1="157.4" y1="35.9" x2="151.9" y2="35.9"/>
+    </g>
+    <g id="LINE408">
+      <line class="st8" x1="150.7" y1="35.9" x2="144.9" y2="35.9"/>
+    </g>
+    <g id="LINE409">
+      <line class="st8" x1="143.6" y1="35.9" x2="137.9" y2="35.9"/>
+    </g>
+    <g id="LINE410">
+      <line class="st8" x1="136.6" y1="35.9" x2="130.9" y2="35.9"/>
+    </g>
+    <g id="LINE411">
+      <line class="st8" x1="129.6" y1="35.9" x2="123.8" y2="35.9"/>
+    </g>
+    <g id="LINE412">
+      <line class="st8" x1="122.6" y1="35.9" x2="116.9" y2="35.9"/>
+    </g>
+    <g id="LINE413">
+      <line class="st8" x1="115.5" y1="35.9" x2="109.8" y2="35.9"/>
+    </g>
+    <g id="LINE414">
+      <line class="st8" x1="108.5" y1="35.9" x2="102.8" y2="35.9"/>
+    </g>
+    <g id="LINE415">
+      <line class="st8" x1="101.5" y1="35.9" x2="95.7" y2="35.9"/>
+    </g>
+    <g id="LINE416">
+      <line class="st8" x1="94.4" y1="35.9" x2="88.7" y2="35.9"/>
+    </g>
+    <g id="LINE417">
+      <line class="st8" x1="87.4" y1="35.9" x2="81.7" y2="35.9"/>
+    </g>
+    <g id="LINE418">
+      <line class="st8" x1="80.4" y1="35.9" x2="74.7" y2="35.9"/>
+    </g>
+    <g id="LINE419">
+      <line class="st8" x1="73.4" y1="35.9" x2="67.6" y2="35.9"/>
+    </g>
+    <g id="LINE420">
+      <line class="st8" x1="66.3" y1="35.9" x2="65.4" y2="35.9"/>
+    </g>
+    <g id="LINE421">
+      <line class="st8" x1="65.4" y1="57.3" x2="65.4" y2="51.5"/>
+    </g>
+    <g id="LINE422">
+      <line class="st8" x1="65.4" y1="50.3" x2="65.4" y2="44.5"/>
+    </g>
+    <g id="LINE423">
+      <line class="st8" x1="65.4" y1="43.2" x2="65.4" y2="37.8"/>
+    </g>
+    <g id="LINE424">
+      <line class="st8" x1="496.5" y1="58.6" x2="496.5" y2="52.2"/>
+    </g>
+    <g id="LINE425">
+      <line class="st8" x1="496.5" y1="50.9" x2="496.5" y2="45.2"/>
+    </g>
+    <g id="LINE426">
+      <line class="st8" x1="496.5" y1="43.9" x2="496.5" y2="38.1"/>
+    </g>
+    <g id="LINE427">
+      <line class="st8" x1="63.5" y1="37.8" x2="63.5" y2="43.2"/>
+    </g>
+    <g id="LINE428">
+      <line class="st8" x1="63.5" y1="44.5" x2="63.5" y2="50.3"/>
+    </g>
+    <g id="LINE429">
+      <line class="st8" x1="63.5" y1="51.5" x2="63.5" y2="57.3"/>
+    </g>
+    <g id="LINE430">
+      <line class="st8" x1="494.6" y1="37.8" x2="496.5" y2="37.8"/>
+    </g>
+    <g id="LINE431">
+      <line class="st8" x1="496.5" y1="37.8" x2="496.5" y2="35.9"/>
+    </g>
+    <g id="LINE432">
+      <line class="st8" x1="496.5" y1="35.9" x2="494.6" y2="35.9"/>
+    </g>
+    <g id="LINE433">
+      <line class="st8" x1="494.6" y1="35.9" x2="494.6" y2="37.8"/>
+    </g>
+    <g id="LINE434">
+      <line class="st8" x1="65.4" y1="37.8" x2="65.4" y2="35.9"/>
+    </g>
+    <g id="LINE435">
+      <line class="st8" x1="65.4" y1="35.9" x2="63.5" y2="35.9"/>
+    </g>
+    <g id="LINE436">
+      <line class="st8" x1="63.5" y1="35.9" x2="63.5" y2="37.8"/>
+    </g>
+    <g id="LINE437">
+      <line class="st8" x1="63.5" y1="37.8" x2="65.4" y2="37.8"/>
+    </g>
+    <g id="LINE438">
+      <line class="st8" x1="494.6" y1="52.2" x2="494.6" y2="50.9"/>
+    </g>
+    <g id="LINE439">
+      <line class="st8" x1="496.5" y1="50.9" x2="496.5" y2="52.2"/>
+    </g>
+    <g id="LINE440">
+      <line class="st8" x1="496.5" y1="52.2" x2="494.6" y2="52.2"/>
+    </g>
+    <g id="LINE441">
+      <line class="st8" x1="496.5" y1="50.9" x2="494.6" y2="50.9"/>
+    </g>
+    <g id="LINE442">
+      <line class="st8" x1="494.6" y1="45.2" x2="494.6" y2="43.9"/>
+    </g>
+    <g id="LINE443">
+      <line class="st8" x1="496.5" y1="43.9" x2="496.5" y2="45.2"/>
+    </g>
+    <g id="LINE444">
+      <line class="st8" x1="496.5" y1="45.2" x2="494.6" y2="45.2"/>
+    </g>
+    <g id="LINE445">
+      <line class="st8" x1="496.5" y1="43.9" x2="494.6" y2="43.9"/>
+    </g>
+    <g id="LINE446">
+      <line class="st8" x1="494.6" y1="38.1" x2="494.6" y2="37.8"/>
+    </g>
+    <g id="LINE447">
+      <line class="st8" x1="496.5" y1="37.8" x2="496.5" y2="38.1"/>
+    </g>
+    <g id="LINE448">
+      <line class="st8" x1="496.5" y1="38.1" x2="494.6" y2="38.1"/>
+    </g>
+    <g id="LINE449">
+      <line class="st8" x1="489.2" y1="37.8" x2="487.9" y2="37.8"/>
+    </g>
+    <g id="LINE450">
+      <line class="st8" x1="487.9" y1="35.9" x2="489.2" y2="35.9"/>
+    </g>
+    <g id="LINE451">
+      <line class="st8" x1="489.2" y1="35.9" x2="489.2" y2="37.8"/>
+    </g>
+    <g id="LINE452">
+      <line class="st8" x1="487.9" y1="35.9" x2="487.9" y2="37.8"/>
+    </g>
+    <g id="LINE453">
+      <line class="st8" x1="482.2" y1="37.8" x2="480.9" y2="37.8"/>
+    </g>
+    <g id="LINE454">
+      <line class="st8" x1="480.9" y1="35.9" x2="482.2" y2="35.9"/>
+    </g>
+    <g id="LINE455">
+      <line class="st8" x1="482.2" y1="35.9" x2="482.2" y2="37.8"/>
+    </g>
+    <g id="LINE456">
+      <line class="st8" x1="480.9" y1="35.9" x2="480.9" y2="37.8"/>
+    </g>
+    <g id="LINE457">
+      <line class="st8" x1="475.1" y1="37.8" x2="473.9" y2="37.8"/>
+    </g>
+    <g id="LINE458">
+      <line class="st8" x1="473.9" y1="35.9" x2="475.1" y2="35.9"/>
+    </g>
+    <g id="LINE459">
+      <line class="st8" x1="475.1" y1="35.9" x2="475.1" y2="37.8"/>
+    </g>
+    <g id="LINE460">
+      <line class="st8" x1="473.9" y1="35.9" x2="473.9" y2="37.8"/>
+    </g>
+    <g id="LINE461">
+      <line class="st8" x1="468.1" y1="37.8" x2="466.8" y2="37.8"/>
+    </g>
+    <g id="LINE462">
+      <line class="st8" x1="466.8" y1="35.9" x2="468.1" y2="35.9"/>
+    </g>
+    <g id="LINE463">
+      <line class="st8" x1="468.1" y1="35.9" x2="468.1" y2="37.8"/>
+    </g>
+    <g id="LINE464">
+      <line class="st8" x1="466.8" y1="35.9" x2="466.8" y2="37.8"/>
+    </g>
+    <g id="LINE465">
+      <line class="st8" x1="461.1" y1="37.8" x2="459.8" y2="37.8"/>
+    </g>
+    <g id="LINE466">
+      <line class="st8" x1="459.8" y1="35.9" x2="461.1" y2="35.9"/>
+    </g>
+    <g id="LINE467">
+      <line class="st8" x1="461.1" y1="35.9" x2="461.1" y2="37.8"/>
+    </g>
+    <g id="LINE468">
+      <line class="st8" x1="459.8" y1="35.9" x2="459.8" y2="37.8"/>
+    </g>
+    <g id="LINE469">
+      <line class="st8" x1="454.1" y1="37.8" x2="452.8" y2="37.8"/>
+    </g>
+    <g id="LINE470">
+      <line class="st8" x1="452.8" y1="35.9" x2="454.1" y2="35.9"/>
+    </g>
+    <g id="LINE471">
+      <line class="st8" x1="454.1" y1="35.9" x2="454.1" y2="37.8"/>
+    </g>
+    <g id="LINE472">
+      <line class="st8" x1="452.8" y1="35.9" x2="452.8" y2="37.8"/>
+    </g>
+    <g id="LINE473">
+      <line class="st8" x1="447" y1="37.8" x2="445.8" y2="37.8"/>
+    </g>
+    <g id="LINE474">
+      <line class="st8" x1="445.8" y1="35.9" x2="447" y2="35.9"/>
+    </g>
+    <g id="LINE475">
+      <line class="st8" x1="447" y1="35.9" x2="447" y2="37.8"/>
+    </g>
+    <g id="LINE476">
+      <line class="st8" x1="445.8" y1="35.9" x2="445.8" y2="37.8"/>
+    </g>
+    <g id="LINE477">
+      <line class="st8" x1="440" y1="37.8" x2="438.7" y2="37.8"/>
+    </g>
+    <g id="LINE478">
+      <line class="st8" x1="438.7" y1="35.9" x2="440" y2="35.9"/>
+    </g>
+    <g id="LINE479">
+      <line class="st8" x1="440" y1="35.9" x2="440" y2="37.8"/>
+    </g>
+    <g id="LINE480">
+      <line class="st8" x1="438.7" y1="35.9" x2="438.7" y2="37.8"/>
+    </g>
+    <g id="LINE481">
+      <line class="st8" x1="433" y1="37.8" x2="431.7" y2="37.8"/>
+    </g>
+    <g id="LINE482">
+      <line class="st8" x1="431.7" y1="35.9" x2="433" y2="35.9"/>
+    </g>
+    <g id="LINE483">
+      <line class="st8" x1="433" y1="35.9" x2="433" y2="37.8"/>
+    </g>
+    <g id="LINE484">
+      <line class="st8" x1="431.7" y1="35.9" x2="431.7" y2="37.8"/>
+    </g>
+    <g id="LINE485">
+      <line class="st8" x1="426" y1="37.8" x2="424.7" y2="37.8"/>
+    </g>
+    <g id="LINE486">
+      <line class="st8" x1="424.7" y1="35.9" x2="426" y2="35.9"/>
+    </g>
+    <g id="LINE487">
+      <line class="st8" x1="426" y1="35.9" x2="426" y2="37.8"/>
+    </g>
+    <g id="LINE488">
+      <line class="st8" x1="424.7" y1="35.9" x2="424.7" y2="37.8"/>
+    </g>
+    <g id="LINE489">
+      <line class="st8" x1="418.9" y1="37.8" x2="417.7" y2="37.8"/>
+    </g>
+    <g id="LINE490">
+      <line class="st8" x1="417.7" y1="35.9" x2="418.9" y2="35.9"/>
+    </g>
+    <g id="LINE491">
+      <line class="st8" x1="418.9" y1="35.9" x2="418.9" y2="37.8"/>
+    </g>
+    <g id="LINE492">
+      <line class="st8" x1="417.7" y1="35.9" x2="417.7" y2="37.8"/>
+    </g>
+    <g id="LINE493">
+      <line class="st8" x1="411.9" y1="37.8" x2="410.6" y2="37.8"/>
+    </g>
+    <g id="LINE494">
+      <line class="st8" x1="410.6" y1="35.9" x2="411.9" y2="35.9"/>
+    </g>
+    <g id="LINE495">
+      <line class="st8" x1="411.9" y1="35.9" x2="411.9" y2="37.8"/>
+    </g>
+    <g id="LINE496">
+      <line class="st8" x1="410.6" y1="35.9" x2="410.6" y2="37.8"/>
+    </g>
+    <g id="LINE497">
+      <line class="st8" x1="404.9" y1="37.8" x2="403.6" y2="37.8"/>
+    </g>
+    <g id="LINE498">
+      <line class="st8" x1="403.6" y1="35.9" x2="404.9" y2="35.9"/>
+    </g>
+    <g id="LINE499">
+      <line class="st8" x1="404.9" y1="35.9" x2="404.9" y2="37.8"/>
+    </g>
+    <g id="LINE500">
+      <line class="st8" x1="403.6" y1="35.9" x2="403.6" y2="37.8"/>
+    </g>
+    <g id="LINE501">
+      <line class="st8" x1="397.9" y1="37.8" x2="396.6" y2="37.8"/>
+    </g>
+    <g id="LINE502">
+      <line class="st8" x1="396.6" y1="35.9" x2="397.9" y2="35.9"/>
+    </g>
+    <g id="LINE503">
+      <line class="st8" x1="397.9" y1="35.9" x2="397.9" y2="37.8"/>
+    </g>
+    <g id="LINE504">
+      <line class="st8" x1="396.6" y1="35.9" x2="396.6" y2="37.8"/>
+    </g>
+    <g id="LINE505">
+      <line class="st8" x1="390.8" y1="37.8" x2="389.5" y2="37.8"/>
+    </g>
+    <g id="LINE506">
+      <line class="st8" x1="389.5" y1="35.9" x2="390.8" y2="35.9"/>
+    </g>
+    <g id="LINE507">
+      <line class="st8" x1="390.8" y1="35.9" x2="390.8" y2="37.8"/>
+    </g>
+    <g id="LINE508">
+      <line class="st8" x1="389.5" y1="35.9" x2="389.5" y2="37.8"/>
+    </g>
+    <g id="LINE509">
+      <line class="st8" x1="384.1" y1="37.8" x2="384.1" y2="35.9"/>
+    </g>
+    <g id="LINE510">
+      <line class="st8" x1="384.1" y1="35.9" x2="382.2" y2="35.9"/>
+    </g>
+    <g id="LINE511">
+      <line class="st8" x1="382.2" y1="35.9" x2="382.2" y2="37.8"/>
+    </g>
+    <g id="LINE512">
+      <line class="st8" x1="382.2" y1="37.8" x2="384.1" y2="37.8"/>
+    </g>
+    <g id="LINE513">
+      <line class="st8" x1="376.8" y1="37.8" x2="375.5" y2="37.8"/>
+    </g>
+    <g id="LINE514">
+      <line class="st8" x1="375.5" y1="35.9" x2="376.8" y2="35.9"/>
+    </g>
+    <g id="LINE515">
+      <line class="st8" x1="376.8" y1="35.9" x2="376.8" y2="37.8"/>
+    </g>
+    <g id="LINE516">
+      <line class="st8" x1="375.5" y1="35.9" x2="375.5" y2="37.8"/>
+    </g>
+    <g id="LINE517">
+      <line class="st8" x1="369.8" y1="37.8" x2="368.5" y2="37.8"/>
+    </g>
+    <g id="LINE518">
+      <line class="st8" x1="368.5" y1="35.9" x2="369.8" y2="35.9"/>
+    </g>
+    <g id="LINE519">
+      <line class="st8" x1="369.8" y1="35.9" x2="369.8" y2="37.8"/>
+    </g>
+    <g id="LINE520">
+      <line class="st8" x1="368.5" y1="35.9" x2="368.5" y2="37.8"/>
+    </g>
+    <g id="LINE521">
+      <line class="st8" x1="362.7" y1="37.8" x2="361.5" y2="37.8"/>
+    </g>
+    <g id="LINE522">
+      <line class="st8" x1="361.5" y1="35.9" x2="362.7" y2="35.9"/>
+    </g>
+    <g id="LINE523">
+      <line class="st8" x1="362.7" y1="35.9" x2="362.7" y2="37.8"/>
+    </g>
+    <g id="LINE524">
+      <line class="st8" x1="361.5" y1="35.9" x2="361.5" y2="37.8"/>
+    </g>
+    <g id="LINE525">
+      <line class="st8" x1="355.7" y1="37.8" x2="354.4" y2="37.8"/>
+    </g>
+    <g id="LINE526">
+      <line class="st8" x1="354.4" y1="35.9" x2="355.7" y2="35.9"/>
+    </g>
+    <g id="LINE527">
+      <line class="st8" x1="355.7" y1="35.9" x2="355.7" y2="37.8"/>
+    </g>
+    <g id="LINE528">
+      <line class="st8" x1="354.4" y1="35.9" x2="354.4" y2="37.8"/>
+    </g>
+    <g id="LINE529">
+      <line class="st8" x1="348.7" y1="37.8" x2="347.4" y2="37.8"/>
+    </g>
+    <g id="LINE530">
+      <line class="st8" x1="347.4" y1="35.9" x2="348.7" y2="35.9"/>
+    </g>
+    <g id="LINE531">
+      <line class="st8" x1="348.7" y1="35.9" x2="348.7" y2="37.8"/>
+    </g>
+    <g id="LINE532">
+      <line class="st8" x1="347.4" y1="35.9" x2="347.4" y2="37.8"/>
+    </g>
+    <g id="LINE533">
+      <line class="st8" x1="341.6" y1="37.8" x2="340.4" y2="37.8"/>
+    </g>
+    <g id="LINE534">
+      <line class="st8" x1="340.4" y1="35.9" x2="341.6" y2="35.9"/>
+    </g>
+    <g id="LINE535">
+      <line class="st8" x1="341.6" y1="35.9" x2="341.6" y2="37.8"/>
+    </g>
+    <g id="LINE536">
+      <line class="st8" x1="340.4" y1="35.9" x2="340.4" y2="37.8"/>
+    </g>
+    <g id="LINE537">
+      <line class="st8" x1="334.6" y1="37.8" x2="333.3" y2="37.8"/>
+    </g>
+    <g id="LINE538">
+      <line class="st8" x1="333.3" y1="35.9" x2="334.6" y2="35.9"/>
+    </g>
+    <g id="LINE539">
+      <line class="st8" x1="334.6" y1="35.9" x2="334.6" y2="37.8"/>
+    </g>
+    <g id="LINE540">
+      <line class="st8" x1="333.3" y1="35.9" x2="333.3" y2="37.8"/>
+    </g>
+    <g id="LINE541">
+      <line class="st8" x1="327.6" y1="37.8" x2="326.3" y2="37.8"/>
+    </g>
+    <g id="LINE542">
+      <line class="st8" x1="326.3" y1="35.9" x2="327.6" y2="35.9"/>
+    </g>
+    <g id="LINE543">
+      <line class="st8" x1="327.6" y1="35.9" x2="327.6" y2="37.8"/>
+    </g>
+    <g id="LINE544">
+      <line class="st8" x1="326.3" y1="35.9" x2="326.3" y2="37.8"/>
+    </g>
+    <g id="LINE545">
+      <line class="st8" x1="320.6" y1="37.8" x2="319.3" y2="37.8"/>
+    </g>
+    <g id="LINE546">
+      <line class="st8" x1="319.3" y1="35.9" x2="320.6" y2="35.9"/>
+    </g>
+    <g id="LINE547">
+      <line class="st8" x1="320.6" y1="35.9" x2="320.6" y2="37.8"/>
+    </g>
+    <g id="LINE548">
+      <line class="st8" x1="319.3" y1="35.9" x2="319.3" y2="37.8"/>
+    </g>
+    <g id="LINE549">
+      <line class="st8" x1="313.5" y1="37.8" x2="312.3" y2="37.8"/>
+    </g>
+    <g id="LINE550">
+      <line class="st8" x1="312.3" y1="35.9" x2="313.5" y2="35.9"/>
+    </g>
+    <g id="LINE551">
+      <line class="st8" x1="313.5" y1="35.9" x2="313.5" y2="37.8"/>
+    </g>
+    <g id="LINE552">
+      <line class="st8" x1="312.3" y1="35.9" x2="312.3" y2="37.8"/>
+    </g>
+    <g id="LINE553">
+      <line class="st8" x1="306.5" y1="37.8" x2="305.2" y2="37.8"/>
+    </g>
+    <g id="LINE554">
+      <line class="st8" x1="305.2" y1="35.9" x2="306.5" y2="35.9"/>
+    </g>
+    <g id="LINE555">
+      <line class="st8" x1="306.5" y1="35.9" x2="306.5" y2="37.8"/>
+    </g>
+    <g id="LINE556">
+      <line class="st8" x1="305.2" y1="35.9" x2="305.2" y2="37.8"/>
+    </g>
+    <g id="LINE557">
+      <line class="st8" x1="299.5" y1="37.8" x2="298.2" y2="37.8"/>
+    </g>
+    <g id="LINE558">
+      <line class="st8" x1="298.2" y1="35.9" x2="299.5" y2="35.9"/>
+    </g>
+    <g id="LINE559">
+      <line class="st8" x1="299.5" y1="35.9" x2="299.5" y2="37.8"/>
+    </g>
+    <g id="LINE560">
+      <line class="st8" x1="298.2" y1="35.9" x2="298.2" y2="37.8"/>
+    </g>
+    <g id="LINE561">
+      <line class="st8" x1="292.5" y1="37.8" x2="291.2" y2="37.8"/>
+    </g>
+    <g id="LINE562">
+      <line class="st8" x1="291.2" y1="35.9" x2="292.5" y2="35.9"/>
+    </g>
+    <g id="LINE563">
+      <line class="st8" x1="292.5" y1="35.9" x2="292.5" y2="37.8"/>
+    </g>
+    <g id="LINE564">
+      <line class="st8" x1="291.2" y1="35.9" x2="291.2" y2="37.8"/>
+    </g>
+    <g id="LINE565">
+      <line class="st8" x1="285.4" y1="37.8" x2="284.2" y2="37.8"/>
+    </g>
+    <g id="LINE566">
+      <line class="st8" x1="284.2" y1="35.9" x2="285.4" y2="35.9"/>
+    </g>
+    <g id="LINE567">
+      <line class="st8" x1="285.4" y1="35.9" x2="285.4" y2="37.8"/>
+    </g>
+    <g id="LINE568">
+      <line class="st8" x1="284.2" y1="35.9" x2="284.2" y2="37.8"/>
+    </g>
+    <g id="LINE569">
+      <line class="st8" x1="278.4" y1="37.8" x2="277.1" y2="37.8"/>
+    </g>
+    <g id="LINE570">
+      <line class="st8" x1="277.1" y1="35.9" x2="278.4" y2="35.9"/>
+    </g>
+    <g id="LINE571">
+      <line class="st8" x1="278.4" y1="35.9" x2="278.4" y2="37.8"/>
+    </g>
+    <g id="LINE572">
+      <line class="st8" x1="277.1" y1="35.9" x2="277.1" y2="37.8"/>
+    </g>
+    <g id="LINE573">
+      <line class="st8" x1="271.7" y1="37.8" x2="271.7" y2="35.9"/>
+    </g>
+    <g id="LINE574">
+      <line class="st8" x1="271.7" y1="35.9" x2="269.8" y2="35.9"/>
+    </g>
+    <g id="LINE575">
+      <line class="st8" x1="269.8" y1="35.9" x2="269.8" y2="37.8"/>
+    </g>
+    <g id="LINE576">
+      <line class="st8" x1="269.8" y1="37.8" x2="271.7" y2="37.8"/>
+    </g>
+    <g id="LINE577">
+      <line class="st8" x1="264.4" y1="37.8" x2="263.1" y2="37.8"/>
+    </g>
+    <g id="LINE578">
+      <line class="st8" x1="263.1" y1="35.9" x2="264.4" y2="35.9"/>
+    </g>
+    <g id="LINE579">
+      <line class="st8" x1="264.4" y1="35.9" x2="264.4" y2="37.8"/>
+    </g>
+    <g id="LINE580">
+      <line class="st8" x1="263.1" y1="35.9" x2="263.1" y2="37.8"/>
+    </g>
+    <g id="LINE581">
+      <line class="st8" x1="257.3" y1="37.8" x2="256" y2="37.8"/>
+    </g>
+    <g id="LINE582">
+      <line class="st8" x1="256" y1="35.9" x2="257.3" y2="35.9"/>
+    </g>
+    <g id="LINE583">
+      <line class="st8" x1="257.3" y1="35.9" x2="257.3" y2="37.8"/>
+    </g>
+    <g id="LINE584">
+      <line class="st8" x1="256" y1="35.9" x2="256" y2="37.8"/>
+    </g>
+    <g id="LINE585">
+      <line class="st8" x1="250.3" y1="37.8" x2="249" y2="37.8"/>
+    </g>
+    <g id="LINE586">
+      <line class="st8" x1="249" y1="35.9" x2="250.3" y2="35.9"/>
+    </g>
+    <g id="LINE587">
+      <line class="st8" x1="250.3" y1="35.9" x2="250.3" y2="37.8"/>
+    </g>
+    <g id="LINE588">
+      <line class="st8" x1="249" y1="35.9" x2="249" y2="37.8"/>
+    </g>
+    <g id="LINE589">
+      <line class="st8" x1="243.3" y1="37.8" x2="242" y2="37.8"/>
+    </g>
+    <g id="LINE590">
+      <line class="st8" x1="242" y1="35.9" x2="243.3" y2="35.9"/>
+    </g>
+    <g id="LINE591">
+      <line class="st8" x1="243.3" y1="35.9" x2="243.3" y2="37.8"/>
+    </g>
+    <g id="LINE592">
+      <line class="st8" x1="242" y1="35.9" x2="242" y2="37.8"/>
+    </g>
+    <g id="LINE593">
+      <line class="st8" x1="236.2" y1="37.8" x2="235" y2="37.8"/>
+    </g>
+    <g id="LINE594">
+      <line class="st8" x1="235" y1="35.9" x2="236.2" y2="35.9"/>
+    </g>
+    <g id="LINE595">
+      <line class="st8" x1="236.2" y1="35.9" x2="236.2" y2="37.8"/>
+    </g>
+    <g id="LINE596">
+      <line class="st8" x1="235" y1="35.9" x2="235" y2="37.8"/>
+    </g>
+    <g id="LINE597">
+      <line class="st8" x1="229.2" y1="37.8" x2="227.9" y2="37.8"/>
+    </g>
+    <g id="LINE598">
+      <line class="st8" x1="227.9" y1="35.9" x2="229.2" y2="35.9"/>
+    </g>
+    <g id="LINE599">
+      <line class="st8" x1="229.2" y1="35.9" x2="229.2" y2="37.8"/>
+    </g>
+    <g id="LINE600">
+      <line class="st8" x1="227.9" y1="35.9" x2="227.9" y2="37.8"/>
+    </g>
+    <g id="LINE601">
+      <line class="st8" x1="222.2" y1="37.8" x2="220.9" y2="37.8"/>
+    </g>
+    <g id="LINE602">
+      <line class="st8" x1="220.9" y1="35.9" x2="222.2" y2="35.9"/>
+    </g>
+    <g id="LINE603">
+      <line class="st8" x1="222.2" y1="35.9" x2="222.2" y2="37.8"/>
+    </g>
+    <g id="LINE604">
+      <line class="st8" x1="220.9" y1="35.9" x2="220.9" y2="37.8"/>
+    </g>
+    <g id="LINE605">
+      <line class="st8" x1="215.2" y1="37.8" x2="213.9" y2="37.8"/>
+    </g>
+    <g id="LINE606">
+      <line class="st8" x1="213.9" y1="35.9" x2="215.2" y2="35.9"/>
+    </g>
+    <g id="LINE607">
+      <line class="st8" x1="215.2" y1="35.9" x2="215.2" y2="37.8"/>
+    </g>
+    <g id="LINE608">
+      <line class="st8" x1="213.9" y1="35.9" x2="213.9" y2="37.8"/>
+    </g>
+    <g id="LINE609">
+      <line class="st8" x1="208.1" y1="37.8" x2="206.9" y2="37.8"/>
+    </g>
+    <g id="LINE610">
+      <line class="st8" x1="206.9" y1="35.9" x2="208.1" y2="35.9"/>
+    </g>
+    <g id="LINE611">
+      <line class="st8" x1="208.1" y1="35.9" x2="208.1" y2="37.8"/>
+    </g>
+    <g id="LINE612">
+      <line class="st8" x1="206.9" y1="35.9" x2="206.9" y2="37.8"/>
+    </g>
+    <g id="LINE613">
+      <line class="st8" x1="201.1" y1="37.8" x2="199.8" y2="37.8"/>
+    </g>
+    <g id="LINE614">
+      <line class="st8" x1="199.8" y1="35.9" x2="201.1" y2="35.9"/>
+    </g>
+    <g id="LINE615">
+      <line class="st8" x1="201.1" y1="35.9" x2="201.1" y2="37.8"/>
+    </g>
+    <g id="LINE616">
+      <line class="st8" x1="199.8" y1="35.9" x2="199.8" y2="37.8"/>
+    </g>
+    <g id="LINE617">
+      <line class="st8" x1="194.1" y1="37.8" x2="192.8" y2="37.8"/>
+    </g>
+    <g id="LINE618">
+      <line class="st8" x1="192.8" y1="35.9" x2="194.1" y2="35.9"/>
+    </g>
+    <g id="LINE619">
+      <line class="st8" x1="194.1" y1="35.9" x2="194.1" y2="37.8"/>
+    </g>
+    <g id="LINE620">
+      <line class="st8" x1="192.8" y1="35.9" x2="192.8" y2="37.8"/>
+    </g>
+    <g id="LINE621">
+      <line class="st8" x1="187.1" y1="37.8" x2="185.8" y2="37.8"/>
+    </g>
+    <g id="LINE622">
+      <line class="st8" x1="185.8" y1="35.9" x2="187.1" y2="35.9"/>
+    </g>
+    <g id="LINE623">
+      <line class="st8" x1="187.1" y1="35.9" x2="187.1" y2="37.8"/>
+    </g>
+    <g id="LINE624">
+      <line class="st8" x1="185.8" y1="35.9" x2="185.8" y2="37.8"/>
+    </g>
+    <g id="LINE625">
+      <line class="st8" x1="180" y1="37.8" x2="178.8" y2="37.8"/>
+    </g>
+    <g id="LINE626">
+      <line class="st8" x1="178.8" y1="35.9" x2="180" y2="35.9"/>
+    </g>
+    <g id="LINE627">
+      <line class="st8" x1="180" y1="35.9" x2="180" y2="37.8"/>
+    </g>
+    <g id="LINE628">
+      <line class="st8" x1="178.8" y1="35.9" x2="178.8" y2="37.8"/>
+    </g>
+    <g id="LINE629">
+      <line class="st8" x1="173" y1="37.8" x2="171.7" y2="37.8"/>
+    </g>
+    <g id="LINE630">
+      <line class="st8" x1="171.7" y1="35.9" x2="173" y2="35.9"/>
+    </g>
+    <g id="LINE631">
+      <line class="st8" x1="173" y1="35.9" x2="173" y2="37.8"/>
+    </g>
+    <g id="LINE632">
+      <line class="st8" x1="171.7" y1="35.9" x2="171.7" y2="37.8"/>
+    </g>
+    <g id="LINE633">
+      <line class="st8" x1="166" y1="37.8" x2="164.7" y2="37.8"/>
+    </g>
+    <g id="LINE634">
+      <line class="st8" x1="164.7" y1="35.9" x2="166" y2="35.9"/>
+    </g>
+    <g id="LINE635">
+      <line class="st8" x1="166" y1="35.9" x2="166" y2="37.8"/>
+    </g>
+    <g id="LINE636">
+      <line class="st8" x1="164.7" y1="35.9" x2="164.7" y2="37.8"/>
+    </g>
+    <g id="LINE637">
+      <line class="st8" x1="159.3" y1="37.8" x2="159.3" y2="35.9"/>
+    </g>
+    <g id="LINE638">
+      <line class="st8" x1="159.3" y1="35.9" x2="157.4" y2="35.9"/>
+    </g>
+    <g id="LINE639">
+      <line class="st8" x1="157.4" y1="35.9" x2="157.4" y2="37.8"/>
+    </g>
+    <g id="LINE640">
+      <line class="st8" x1="157.4" y1="37.8" x2="159.3" y2="37.8"/>
+    </g>
+    <g id="LINE641">
+      <line class="st8" x1="159.3" y1="37.8" x2="159.3" y2="35.9"/>
+    </g>
+    <g id="LINE642">
+      <line class="st8" x1="159.3" y1="35.9" x2="157.4" y2="35.9"/>
+    </g>
+    <g id="LINE643">
+      <line class="st8" x1="157.4" y1="35.9" x2="157.4" y2="37.8"/>
+    </g>
+    <g id="LINE644">
+      <line class="st8" x1="157.4" y1="37.8" x2="159.3" y2="37.8"/>
+    </g>
+    <g id="LINE645">
+      <line class="st8" x1="151.9" y1="37.8" x2="150.7" y2="37.8"/>
+    </g>
+    <g id="LINE646">
+      <line class="st8" x1="150.7" y1="35.9" x2="151.9" y2="35.9"/>
+    </g>
+    <g id="LINE647">
+      <line class="st8" x1="151.9" y1="35.9" x2="151.9" y2="37.8"/>
+    </g>
+    <g id="LINE648">
+      <line class="st8" x1="150.7" y1="35.9" x2="150.7" y2="37.8"/>
+    </g>
+    <g id="LINE649">
+      <line class="st8" x1="144.9" y1="37.8" x2="143.6" y2="37.8"/>
+    </g>
+    <g id="LINE650">
+      <line class="st8" x1="143.6" y1="35.9" x2="144.9" y2="35.9"/>
+    </g>
+    <g id="LINE651">
+      <line class="st8" x1="144.9" y1="35.9" x2="144.9" y2="37.8"/>
+    </g>
+    <g id="LINE652">
+      <line class="st8" x1="143.6" y1="35.9" x2="143.6" y2="37.8"/>
+    </g>
+    <g id="LINE653">
+      <line class="st8" x1="137.9" y1="37.8" x2="136.6" y2="37.8"/>
+    </g>
+    <g id="LINE654">
+      <line class="st8" x1="136.6" y1="35.9" x2="137.9" y2="35.9"/>
+    </g>
+    <g id="LINE655">
+      <line class="st8" x1="137.9" y1="35.9" x2="137.9" y2="37.8"/>
+    </g>
+    <g id="LINE656">
+      <line class="st8" x1="136.6" y1="35.9" x2="136.6" y2="37.8"/>
+    </g>
+    <g id="LINE657">
+      <line class="st8" x1="130.9" y1="37.8" x2="129.6" y2="37.8"/>
+    </g>
+    <g id="LINE658">
+      <line class="st8" x1="129.6" y1="35.9" x2="130.9" y2="35.9"/>
+    </g>
+    <g id="LINE659">
+      <line class="st8" x1="130.9" y1="35.9" x2="130.9" y2="37.8"/>
+    </g>
+    <g id="LINE660">
+      <line class="st8" x1="129.6" y1="35.9" x2="129.6" y2="37.8"/>
+    </g>
+    <g id="LINE661">
+      <line class="st8" x1="123.8" y1="37.8" x2="122.6" y2="37.8"/>
+    </g>
+    <g id="LINE662">
+      <line class="st8" x1="122.6" y1="35.9" x2="123.8" y2="35.9"/>
+    </g>
+    <g id="LINE663">
+      <line class="st8" x1="123.8" y1="35.9" x2="123.8" y2="37.8"/>
+    </g>
+    <g id="LINE664">
+      <line class="st8" x1="122.6" y1="35.9" x2="122.6" y2="37.8"/>
+    </g>
+    <g id="LINE665">
+      <line class="st8" x1="116.8" y1="37.8" x2="115.5" y2="37.8"/>
+    </g>
+    <g id="LINE666">
+      <line class="st8" x1="115.5" y1="35.9" x2="116.8" y2="35.9"/>
+    </g>
+    <g id="LINE667">
+      <line class="st8" x1="116.8" y1="35.9" x2="116.8" y2="37.8"/>
+    </g>
+    <g id="LINE668">
+      <line class="st8" x1="115.5" y1="35.9" x2="115.5" y2="37.8"/>
+    </g>
+    <g id="LINE669">
+      <line class="st8" x1="109.8" y1="37.8" x2="108.5" y2="37.8"/>
+    </g>
+    <g id="LINE670">
+      <line class="st8" x1="108.5" y1="35.9" x2="109.8" y2="35.9"/>
+    </g>
+    <g id="LINE671">
+      <line class="st8" x1="109.8" y1="35.9" x2="109.8" y2="37.8"/>
+    </g>
+    <g id="LINE672">
+      <line class="st8" x1="108.5" y1="35.9" x2="108.5" y2="37.8"/>
+    </g>
+    <g id="LINE673">
+      <line class="st8" x1="102.8" y1="37.8" x2="101.5" y2="37.8"/>
+    </g>
+    <g id="LINE674">
+      <line class="st8" x1="101.5" y1="35.9" x2="102.8" y2="35.9"/>
+    </g>
+    <g id="LINE675">
+      <line class="st8" x1="102.8" y1="35.9" x2="102.8" y2="37.8"/>
+    </g>
+    <g id="LINE676">
+      <line class="st8" x1="101.5" y1="35.9" x2="101.5" y2="37.8"/>
+    </g>
+    <g id="LINE677">
+      <line class="st8" x1="95.7" y1="37.8" x2="94.4" y2="37.8"/>
+    </g>
+    <g id="LINE678">
+      <line class="st8" x1="94.4" y1="35.9" x2="95.7" y2="35.9"/>
+    </g>
+    <g id="LINE679">
+      <line class="st8" x1="95.7" y1="35.9" x2="95.7" y2="37.8"/>
+    </g>
+    <g id="LINE680">
+      <line class="st8" x1="94.4" y1="35.9" x2="94.4" y2="37.8"/>
+    </g>
+    <g id="LINE681">
+      <line class="st8" x1="88.7" y1="37.8" x2="87.4" y2="37.8"/>
+    </g>
+    <g id="LINE682">
+      <line class="st8" x1="87.4" y1="35.9" x2="88.7" y2="35.9"/>
+    </g>
+    <g id="LINE683">
+      <line class="st8" x1="88.7" y1="35.9" x2="88.7" y2="37.8"/>
+    </g>
+    <g id="LINE684">
+      <line class="st8" x1="87.4" y1="35.9" x2="87.4" y2="37.8"/>
+    </g>
+    <g id="LINE685">
+      <line class="st8" x1="81.7" y1="37.8" x2="80.4" y2="37.8"/>
+    </g>
+    <g id="LINE686">
+      <line class="st8" x1="80.4" y1="35.9" x2="81.7" y2="35.9"/>
+    </g>
+    <g id="LINE687">
+      <line class="st8" x1="81.7" y1="35.9" x2="81.7" y2="37.8"/>
+    </g>
+    <g id="LINE688">
+      <line class="st8" x1="80.4" y1="35.9" x2="80.4" y2="37.8"/>
+    </g>
+    <g id="LINE689">
+      <line class="st8" x1="74.7" y1="37.8" x2="73.4" y2="37.8"/>
+    </g>
+    <g id="LINE690">
+      <line class="st8" x1="73.4" y1="35.9" x2="74.7" y2="35.9"/>
+    </g>
+    <g id="LINE691">
+      <line class="st8" x1="74.7" y1="35.9" x2="74.7" y2="37.8"/>
+    </g>
+    <g id="LINE692">
+      <line class="st8" x1="73.4" y1="35.9" x2="73.4" y2="37.8"/>
+    </g>
+    <g id="LINE693">
+      <line class="st8" x1="67.6" y1="37.8" x2="66.3" y2="37.8"/>
+    </g>
+    <g id="LINE694">
+      <line class="st8" x1="66.3" y1="35.9" x2="67.6" y2="35.9"/>
+    </g>
+    <g id="LINE695">
+      <line class="st8" x1="67.6" y1="35.9" x2="67.6" y2="37.8"/>
+    </g>
+    <g id="LINE696">
+      <line class="st8" x1="66.3" y1="35.9" x2="66.3" y2="37.8"/>
+    </g>
+    <g id="LINE697">
+      <line class="st8" x1="65.4" y1="43.2" x2="65.4" y2="44.5"/>
+    </g>
+    <g id="LINE698">
+      <line class="st8" x1="63.5" y1="44.5" x2="63.5" y2="43.2"/>
+    </g>
+    <g id="LINE699">
+      <line class="st8" x1="63.5" y1="43.2" x2="65.4" y2="43.2"/>
+    </g>
+    <g id="LINE700">
+      <line class="st8" x1="63.5" y1="44.5" x2="65.4" y2="44.5"/>
+    </g>
+    <g id="LINE701">
+      <line class="st8" x1="65.4" y1="50.3" x2="65.4" y2="51.5"/>
+    </g>
+    <g id="LINE702">
+      <line class="st8" x1="63.5" y1="51.5" x2="63.5" y2="50.3"/>
+    </g>
+    <g id="LINE703">
+      <line class="st8" x1="63.5" y1="50.3" x2="65.4" y2="50.3"/>
+    </g>
+    <g id="LINE704">
+      <line class="st8" x1="63.5" y1="51.5" x2="65.4" y2="51.5"/>
+    </g>
+    <g id="LINE705">
+      <line class="st8" x1="65.4" y1="57.3" x2="65.4" y2="58.6"/>
+    </g>
+    <g id="LINE706">
+      <line class="st8" x1="63.5" y1="58.6" x2="63.5" y2="57.3"/>
+    </g>
+    <g id="LINE707">
+      <line class="st8" x1="63.5" y1="57.3" x2="65.4" y2="57.3"/>
+    </g>
+    <g id="LINE708">
+      <line class="st8" x1="63.5" y1="58.6" x2="65.4" y2="58.6"/>
+    </g>
+  </g>
+  <g id="_Помещения">
+    <g id="HATCH69">
+      <polygon class="st6" points="482.2 195.3 482.2 51.2 77.8 51.2 77.8 195.3 98 195.3 98 194.7 98.6 194.7 98.6 195.3 237.2 195.3 237.2 194.7 237.9 194.7 237.9 195.3 313.2 195.3 313.2 194.7 313.9 194.7 313.9 195.3 452.5 195.3 452.5 194.7 453.1 194.7 453.1 195.3 482.2 195.3"/>
+      <path class="st5" d="M77.8,65h15.3M93.2,65h0M93.2,65h31.9M125.1,65h0M125.1,65h31.9M157.1,65h0M157.1,65h31.9M189,65h0M189,65h31.9M220.9,65h0M220.9,65h31.9M252.9,65h0M252.9,65h31.9M284.8,65h0M284.8,65h31.9M316.7,65h0M316.7,65h31.9M348.7,65h0M348.7,65h31.9M380.6,65h0M380.6,65h31.9M412.5,65h0M412.5,65h31.9M444.5,65h0M444.5,65h31.9M476.4,65h0M476.4,65h5.8M77.8,96.9h15.3M93.2,96.9h0M93.2,96.9h31.9M125.1,96.9h0M125.1,96.9h31.9M157.1,96.9h0M157.1,96.9h31.9M189,96.9h0M189,96.9h31.9M220.9,96.9h0M220.9,96.9h31.9M252.9,96.9h0M252.9,96.9h31.9M284.8,96.9h0M284.8,96.9h31.9M316.7,96.9h0M316.7,96.9h31.9M348.7,96.9h0M348.7,96.9h31.9M380.6,96.9h0M380.6,96.9h31.9M412.5,96.9h0M412.5,96.9h31.9M444.5,96.9h0M444.5,96.9h31.9M476.4,96.9h0M476.4,96.9h5.8M77.8,128.8h15.3M93.2,128.8h0M93.2,128.8h31.9M125.1,128.8h0M125.1,128.8h31.9M157.1,128.8h0M157.1,128.8h31.9M189,128.8h0M189,128.8h31.9M220.9,128.8h0M220.9,128.8h31.9M252.9,128.8h0M252.9,128.8h31.9M284.8,128.8h0M284.8,128.8h31.9M316.7,128.8h0M316.7,128.8h31.9M348.7,128.8h0M348.7,128.8h31.9M380.6,128.8h0M380.6,128.8h31.9M412.5,128.8h0M412.5,128.8h31.9M444.5,128.8h0M444.5,128.8h31.9M476.4,128.8h0M476.4,128.8h5.8M77.8,160.8h15.3M93.2,160.8h0M93.2,160.8h31.9M125.1,160.8h0M125.1,160.8h31.9M157.1,160.8h0M157.1,160.8h31.9M189,160.8h0M189,160.8h31.9M220.9,160.8h0M220.9,160.8h31.9M252.9,160.8h0M252.9,160.8h31.9M284.8,160.8h0M284.8,160.8h31.9M316.7,160.8h0M316.7,160.8h31.9M348.7,160.8h0M348.7,160.8h31.9M380.6,160.8h0M380.6,160.8h31.9M412.5,160.8h0M412.5,160.8h31.9M444.5,160.8h0M444.5,160.8h31.9M476.4,160.8h0M476.4,160.8h5.8M77.8,192.7h15.3M93.2,192.7h0M93.2,192.7h31.9M125.1,192.7h0M125.1,192.7h31.9M157.1,192.7h0M157.1,192.7h31.9M189,192.7h0M189,192.7h31.9M220.9,192.7h0M220.9,192.7h31.9M252.9,192.7h0M252.9,192.7h31.9M284.8,192.7h0M284.8,192.7h31.9M316.7,192.7h0M316.7,192.7h31.9M348.7,192.7h0M348.7,192.7h31.9M380.6,192.7h0M380.6,192.7h31.9M412.5,192.7h0M412.5,192.7h31.9M444.5,192.7h0M444.5,192.7h31.9M476.4,192.7h0M476.4,192.7h5.8M77.8,80.9h15.3M93.2,80.9h0M93.2,80.9h31.9M125.1,80.9h0M125.1,80.9h31.9M157.1,80.9h0M157.1,80.9h31.9M189,80.9h0M189,80.9h31.9M220.9,80.9h0M220.9,80.9h31.9M252.9,80.9h0M252.9,80.9h31.9M284.8,80.9h0M284.8,80.9h31.9M316.7,80.9h0M316.7,80.9h31.9M348.7,80.9h0M348.7,80.9h31.9M380.6,80.9h0M380.6,80.9h31.9M412.5,80.9h0M412.5,80.9h31.9M444.5,80.9h0M444.5,80.9h31.9M476.4,80.9h0M476.4,80.9h5.8M77.8,112.9h15.3M93.2,112.9h0M93.2,112.9h31.9M125.1,112.9h0M125.1,112.9h31.9M157.1,112.9h0M157.1,112.9h31.9M189,112.9h0M189,112.9h31.9M220.9,112.9h0M220.9,112.9h31.9M252.9,112.9h0M252.9,112.9h31.9M284.8,112.9h0M284.8,112.9h31.9M316.7,112.9h0M316.7,112.9h31.9M348.7,112.9h0M348.7,112.9h31.9M380.6,112.9h0M380.6,112.9h31.9M412.5,112.9h0M412.5,112.9h31.9M444.5,112.9h0M444.5,112.9h31.9M476.4,112.9h0M476.4,112.9h5.8M77.8,144.8h15.3M93.2,144.8h0M93.2,144.8h31.9M125.1,144.8h0M125.1,144.8h31.9M157.1,144.8h0M157.1,144.8h31.9M189,144.8h0M189,144.8h31.9M220.9,144.8h0M220.9,144.8h31.9M252.9,144.8h0M252.9,144.8h31.9M284.8,144.8h0M284.8,144.8h31.9M316.7,144.8h0M316.7,144.8h31.9M348.7,144.8h0M348.7,144.8h31.9M380.6,144.8h0M380.6,144.8h31.9M412.5,144.8h0M412.5,144.8h31.9M444.5,144.8h0M444.5,144.8h31.9M476.4,144.8h0M476.4,144.8h5.8M77.8,176.7h15.3M93.2,176.7h0M93.2,176.7h31.9M125.1,176.7h0M125.1,176.7h31.9M157.1,176.7h0M157.1,176.7h31.9M189,176.7h0M189,176.7h31.9M220.9,176.7h0M220.9,176.7h31.9M252.9,176.7h0M252.9,176.7h31.9M284.8,176.7h0M284.8,176.7h31.9M316.7,176.7h0M316.7,176.7h31.9M348.7,176.7h0M348.7,176.7h31.9M380.6,176.7h0M380.6,176.7h31.9M412.5,176.7h0M412.5,176.7h31.9M444.5,176.7h0M444.5,176.7h31.9M476.4,176.7h0M476.4,176.7h5.8M77.8,80.9h15.3M93.2,80.9h0M93.2,80.9h31.9M125.1,80.9h0M125.1,80.9h31.9M157.1,80.9h0M157.1,80.9h31.9M189,80.9h0M189,80.9h31.9M220.9,80.9h0M220.9,80.9h31.9M252.9,80.9h0M252.9,80.9h31.9M284.8,80.9h0M284.8,80.9h31.9M316.7,80.9h0M316.7,80.9h31.9M348.7,80.9h0M348.7,80.9h31.9M380.6,80.9h0M380.6,80.9h31.9M412.5,80.9h0M412.5,80.9h31.9M444.5,80.9h0M444.5,80.9h31.9M476.4,80.9h0M476.4,80.9h5.8M77.8,112.9h15.3M93.2,112.9h0M93.2,112.9h31.9M125.1,112.9h0M125.1,112.9h31.9M157.1,112.9h0M157.1,112.9h31.9M189,112.9h0M189,112.9h31.9M220.9,112.9h0M220.9,112.9h31.9M252.9,112.9h0M252.9,112.9h31.9M284.8,112.9h0M284.8,112.9h31.9M316.7,112.9h0M316.7,112.9h31.9M348.7,112.9h0M348.7,112.9h31.9M380.6,112.9h0M380.6,112.9h31.9M412.5,112.9h0M412.5,112.9h31.9M444.5,112.9h0M444.5,112.9h31.9M476.4,112.9h0M476.4,112.9h5.8M77.8,144.8h15.3M93.2,144.8h0M93.2,144.8h31.9M125.1,144.8h0M125.1,144.8h31.9M157.1,144.8h0M157.1,144.8h31.9M189,144.8h0M189,144.8h31.9M220.9,144.8h0M220.9,144.8h31.9M252.9,144.8h0M252.9,144.8h31.9M284.8,144.8h0M284.8,144.8h31.9M316.7,144.8h0M316.7,144.8h31.9M348.7,144.8h0M348.7,144.8h31.9M380.6,144.8h0M380.6,144.8h31.9M412.5,144.8h0M412.5,144.8h31.9M444.5,144.8h0M444.5,144.8h31.9M476.4,144.8h0M476.4,144.8h5.8M77.8,176.7h15.3M93.2,176.7h0M93.2,176.7h31.9M125.1,176.7h0M125.1,176.7h31.9M157.1,176.7h0M157.1,176.7h31.9M189,176.7h0M189,176.7h31.9M220.9,176.7h0M220.9,176.7h31.9M252.9,176.7h0M252.9,176.7h31.9M284.8,176.7h0M284.8,176.7h31.9M316.7,176.7h0M316.7,176.7h31.9M348.7,176.7h0M348.7,176.7h31.9M380.6,176.7h0M380.6,176.7h31.9M412.5,176.7h0M412.5,176.7h31.9M444.5,176.7h0M444.5,176.7h31.9M476.4,176.7h0M476.4,176.7h5.8M482.2,168.8h-5.8M476.4,168.8h0M476.4,168.8h-31.9M444.5,168.8h0M444.5,168.8h-31.9M412.5,168.8h0M412.5,168.8h-31.9M380.6,168.8h0M380.6,168.8h-31.9M348.7,168.8h0M348.7,168.8h-31.9M316.7,168.8h0M316.7,168.8h-31.9M284.8,168.8h0M284.8,168.8h-31.9M252.9,168.8h0M252.9,168.8h-31.9M220.9,168.8h0M220.9,168.8h-31.9M189,168.8h0M189,168.8h-31.9M157.1,168.8h0M157.1,168.8h-31.9M125.1,168.8h0M125.1,168.8h-31.9M93.2,168.8h0M93.2,168.8h-15.3M482.2,136.8h-5.8M476.4,136.8h0M476.4,136.8h-31.9M444.5,136.8h0M444.5,136.8h-31.9M412.5,136.8h0M412.5,136.8h-31.9M380.6,136.8h0M380.6,136.8h-31.9M348.7,136.8h0M348.7,136.8h-31.9M316.7,136.8h0M316.7,136.8h-31.9M284.8,136.8h0M284.8,136.8h-31.9M252.9,136.8h0M252.9,136.8h-31.9M220.9,136.8h0M220.9,136.8h-31.9M189,136.8h0M189,136.8h-31.9M157.1,136.8h0M157.1,136.8h-31.9M125.1,136.8h0M125.1,136.8h-31.9M93.2,136.8h0M93.2,136.8h-15.3M482.2,104.9h-5.8M476.4,104.9h0M476.4,104.9h-31.9M444.5,104.9h0M444.5,104.9h-31.9M412.5,104.9h0M412.5,104.9h-31.9M380.6,104.9h0M380.6,104.9h-31.9M348.7,104.9h0M348.7,104.9h-31.9M316.7,104.9h0M316.7,104.9h-31.9M284.8,104.9h0M284.8,104.9h-31.9M252.9,104.9h0M252.9,104.9h-31.9M220.9,104.9h0M220.9,104.9h-31.9M189,104.9h0M189,104.9h-31.9M157.1,104.9h0M157.1,104.9h-31.9M125.1,104.9h0M125.1,104.9h-31.9M93.2,104.9h0M93.2,104.9h-15.3M482.2,72.9h-5.8M476.4,72.9h0M476.4,72.9h-31.9M444.5,72.9h0M444.5,72.9h-31.9M412.5,72.9h0M412.5,72.9h-31.9M380.6,72.9h0M380.6,72.9h-31.9M348.7,72.9h0M348.7,72.9h-31.9M316.7,72.9h0M316.7,72.9h-31.9M284.8,72.9h0M284.8,72.9h-31.9M252.9,72.9h0M252.9,72.9h-31.9M220.9,72.9h0M220.9,72.9h-31.9M189,72.9h0M189,72.9h-31.9M157.1,72.9h0M157.1,72.9h-31.9M125.1,72.9h0M125.1,72.9h-31.9M93.2,72.9h0M93.2,72.9h-15.3M77.8,57h15.3M93.2,57h0M93.2,57h31.9M125.1,57h0M125.1,57h31.9M157.1,57h0M157.1,57h31.9M189,57h0M189,57h31.9M220.9,57h0M220.9,57h31.9M252.9,57h0M252.9,57h31.9M284.8,57h0M284.8,57h31.9M316.7,57h0M316.7,57h31.9M348.7,57h0M348.7,57h31.9M380.6,57h0M380.6,57h31.9M412.5,57h0M412.5,57h31.9M444.5,57h0M444.5,57h31.9M476.4,57h0M476.4,57h5.8M77.8,88.9h15.3M93.2,88.9h0M93.2,88.9h31.9M125.1,88.9h0M125.1,88.9h31.9M157.1,88.9h0M157.1,88.9h31.9M189,88.9h0M189,88.9h31.9M220.9,88.9h0M220.9,88.9h31.9M252.9,88.9h0M252.9,88.9h31.9M284.8,88.9h0M284.8,88.9h31.9M316.7,88.9h0M316.7,88.9h31.9M348.7,88.9h0M348.7,88.9h31.9M380.6,88.9h0M380.6,88.9h31.9M412.5,88.9h0M412.5,88.9h31.9M444.5,88.9h0M444.5,88.9h31.9M476.4,88.9h0M476.4,88.9h5.8M77.8,120.8h15.3M93.2,120.8h0M93.2,120.8h31.9M125.1,120.8h0M125.1,120.8h31.9M157.1,120.8h0M157.1,120.8h31.9M189,120.8h0M189,120.8h31.9M220.9,120.8h0M220.9,120.8h31.9M252.9,120.8h0M252.9,120.8h31.9M284.8,120.8h0M284.8,120.8h31.9M316.7,120.8h0M316.7,120.8h31.9M348.7,120.8h0M348.7,120.8h31.9M380.6,120.8h0M380.6,120.8h31.9M412.5,120.8h0M412.5,120.8h31.9M444.5,120.8h0M444.5,120.8h31.9M476.4,120.8h0M476.4,120.8h5.8M77.8,152.8h15.3M93.2,152.8h0M93.2,152.8h31.9M125.1,152.8h0M125.1,152.8h31.9M157.1,152.8h0M157.1,152.8h31.9M189,152.8h0M189,152.8h31.9M220.9,152.8h0M220.9,152.8h31.9M252.9,152.8h0M252.9,152.8h31.9M284.8,152.8h0M284.8,152.8h31.9M316.7,152.8h0M316.7,152.8h31.9M348.7,152.8h0M348.7,152.8h31.9M380.6,152.8h0M380.6,152.8h31.9M412.5,152.8h0M412.5,152.8h31.9M444.5,152.8h0M444.5,152.8h31.9M476.4,152.8h0M476.4,152.8h5.8M77.8,184.7h15.3M93.2,184.7h0M93.2,184.7h31.9M125.1,184.7h0M125.1,184.7h31.9M157.1,184.7h0M157.1,184.7h31.9M189,184.7h0M189,184.7h31.9M220.9,184.7h0M220.9,184.7h31.9M252.9,184.7h0M252.9,184.7h31.9M284.8,184.7h0M284.8,184.7h31.9M316.7,184.7h0M316.7,184.7h31.9M348.7,184.7h0M348.7,184.7h31.9M380.6,184.7h0M380.6,184.7h31.9M412.5,184.7h0M412.5,184.7h31.9M444.5,184.7h0M444.5,184.7h31.9M476.4,184.7h0M476.4,184.7h5.8M93.2,184.7v-8M93.2,152.8v-8M93.2,120.8v-8M93.2,88.9v-8M93.2,57v-5.8M125.1,184.7v-8M125.1,152.8v-8M125.1,120.8v-8M125.1,88.9v-8M125.1,57v-5.8M157.1,184.7v-8M157.1,152.8v-8M157.1,120.8v-8M157.1,88.9v-8M157.1,57v-5.8M189,184.7v-8M189,152.8v-8M189,120.8v-8M189,88.9v-8M189,57v-5.8M220.9,184.7v-8M220.9,152.8v-8M220.9,120.8v-8M220.9,88.9v-8M220.9,57v-5.8M252.9,184.7v-8M252.9,152.8v-8M252.9,120.8v-8M252.9,88.9v-8M252.9,57v-5.8M284.8,184.7v-8M284.8,152.8v-8M284.8,120.8v-8M284.8,88.9v-8M284.8,57v-5.8M316.7,184.7v-8M316.7,152.8v-8M316.7,120.8v-8M316.7,88.9v-8M316.7,57v-5.8M348.7,184.7v-8M348.7,152.8v-8M348.7,120.8v-8M348.7,88.9v-8M348.7,57v-5.8M380.6,184.7v-8M380.6,152.8v-8M380.6,120.8v-8M380.6,88.9v-8M380.6,57v-5.8M412.5,184.7v-8M412.5,152.8v-8M412.5,120.8v-8M412.5,88.9v-8M412.5,57v-5.8M444.5,184.7v-8M444.5,152.8v-8M444.5,120.8v-8M444.5,88.9v-8M444.5,57v-5.8M476.4,184.7v-8M476.4,152.8v-8M476.4,120.8v-8M476.4,88.9v-8M476.4,57v-5.8M93.2,184.7v-8M93.2,152.8v-8M93.2,120.8v-8M93.2,88.9v-8M93.2,57v-5.8M125.1,184.7v-8M125.1,152.8v-8M125.1,120.8v-8M125.1,88.9v-8M125.1,57v-5.8M157.1,184.7v-8M157.1,152.8v-8M157.1,120.8v-8M157.1,88.9v-8M157.1,57v-5.8M189,184.7v-8M189,152.8v-8M189,120.8v-8M189,88.9v-8M189,57v-5.8M220.9,184.7v-8M220.9,152.8v-8M220.9,120.8v-8M220.9,88.9v-8M220.9,57v-5.8M252.9,184.7v-8M252.9,152.8v-8M252.9,120.8v-8M252.9,88.9v-8M252.9,57v-5.8M284.8,184.7v-8M284.8,152.8v-8M284.8,120.8v-8M284.8,88.9v-8M284.8,57v-5.8M316.7,184.7v-8M316.7,152.8v-8M316.7,120.8v-8M316.7,88.9v-8M316.7,57v-5.8M348.7,184.7v-8M348.7,152.8v-8M348.7,120.8v-8M348.7,88.9v-8M348.7,57v-5.8M380.6,184.7v-8M380.6,152.8v-8M380.6,120.8v-8M380.6,88.9v-8M380.6,57v-5.8M412.5,184.7v-8M412.5,152.8v-8M412.5,120.8v-8M412.5,88.9v-8M412.5,57v-5.8M444.5,184.7v-8M444.5,152.8v-8M444.5,120.8v-8M444.5,88.9v-8M444.5,57v-5.8M476.4,184.7v-8M476.4,152.8v-8M476.4,120.8v-8M476.4,88.9v-8M476.4,57v-5.8M109.1,192.7v-8M109.1,160.8v-8M109.1,128.8v-8M109.1,96.9v-8M109.1,65v-8M141.1,192.7v-8M141.1,160.8v-8M141.1,128.8v-8M141.1,96.9v-8M141.1,65v-8M173,192.7v-8M173,160.8v-8M173,128.8v-8M173,96.9v-8M173,65v-8M204.9,192.7v-8M204.9,160.8v-8M204.9,128.8v-8M204.9,96.9v-8M204.9,65v-8M236.9,192.7v-8M236.9,160.8v-8M236.9,128.8v-8M236.9,96.9v-8M236.9,65v-8M268.8,192.7v-8M268.8,160.8v-8M268.8,128.8v-8M268.8,96.9v-8M268.8,65v-8M300.8,192.7v-8M300.8,160.8v-8M300.8,128.8v-8M300.8,96.9v-8M300.8,65v-8M332.7,192.7v-8M332.7,160.8v-8M332.7,128.8v-8M332.7,96.9v-8M332.7,65v-8M364.6,192.7v-8M364.6,160.8v-8M364.6,128.8v-8M364.6,96.9v-8M364.6,65v-8M396.6,192.7v-8M396.6,160.8v-8M396.6,128.8v-8M396.6,96.9v-8M396.6,65v-8M428.5,192.7v-8M428.5,160.8v-8M428.5,128.8v-8M428.5,96.9v-8M428.5,65v-8M460.5,192.7v-8M460.5,160.8v-8M460.5,128.8v-8M460.5,96.9v-8M460.5,65v-8M93.2,195.3v-2.6M93.2,168.8v-8M93.2,136.8v-8M93.2,104.9v-8M93.2,72.9v-8M125.1,195.3v-2.6M125.1,168.8v-8M125.1,136.8v-8M125.1,104.9v-8M125.1,72.9v-8M157.1,195.3v-2.6M157.1,168.8v-8M157.1,136.8v-8M157.1,104.9v-8M157.1,72.9v-8M189,195.3v-2.6M189,168.8v-8M189,136.8v-8M189,104.9v-8M189,72.9v-8M220.9,195.3v-2.6M220.9,168.8v-8M220.9,136.8v-8M220.9,104.9v-8M220.9,72.9v-8M252.9,195.3v-2.6M252.9,168.8v-8M252.9,136.8v-8M252.9,104.9v-8M252.9,72.9v-8M284.8,195.3v-2.6M284.8,168.8v-8M284.8,136.8v-8M284.8,104.9v-8M284.8,72.9v-8M316.7,195.3v-2.6M316.7,168.8v-8M316.7,136.8v-8M316.7,104.9v-8M316.7,72.9v-8M348.7,195.3v-2.6M348.7,168.8v-8M348.7,136.8v-8M348.7,104.9v-8M348.7,72.9v-8M380.6,195.3v-2.6M380.6,168.8v-8M380.6,136.8v-8M380.6,104.9v-8M380.6,72.9v-8M412.5,195.3v-2.6M412.5,168.8v-8M412.5,136.8v-8M412.5,104.9v-8M412.5,72.9v-8M444.5,195.3v-2.6M444.5,168.8v-8M444.5,136.8v-8M444.5,104.9v-8M444.5,72.9v-8M476.4,195.3v-2.6M476.4,168.8v-8M476.4,136.8v-8M476.4,104.9v-8M476.4,72.9v-8M93.2,195.3v-2.6M93.2,168.8v-8M93.2,136.8v-8M93.2,104.9v-8M93.2,72.9v-8M125.1,195.3v-2.6M125.1,168.8v-8M125.1,136.8v-8M125.1,104.9v-8M125.1,72.9v-8M157.1,195.3v-2.6M157.1,168.8v-8M157.1,136.8v-8M157.1,104.9v-8M157.1,72.9v-8M189,195.3v-2.6M189,168.8v-8M189,136.8v-8M189,104.9v-8M189,72.9v-8M220.9,195.3v-2.6M220.9,168.8v-8M220.9,136.8v-8M220.9,104.9v-8M220.9,72.9v-8M252.9,195.3v-2.6M252.9,168.8v-8M252.9,136.8v-8M252.9,104.9v-8M252.9,72.9v-8M284.8,195.3v-2.6M284.8,168.8v-8M284.8,136.8v-8M284.8,104.9v-8M284.8,72.9v-8M316.7,195.3v-2.6M316.7,168.8v-8M316.7,136.8v-8M316.7,104.9v-8M316.7,72.9v-8M348.7,195.3v-2.6M348.7,168.8v-8M348.7,136.8v-8M348.7,104.9v-8M348.7,72.9v-8M380.6,195.3v-2.6M380.6,168.8v-8M380.6,136.8v-8M380.6,104.9v-8M380.6,72.9v-8M412.5,195.3v-2.6M412.5,168.8v-8M412.5,136.8v-8M412.5,104.9v-8M412.5,72.9v-8M444.5,195.3v-2.6M444.5,168.8v-8M444.5,136.8v-8M444.5,104.9v-8M444.5,72.9v-8M476.4,195.3v-2.6M476.4,168.8v-8M476.4,136.8v-8M476.4,104.9v-8M476.4,72.9v-8M109.1,176.7v-8M109.1,144.8v-8M109.1,112.9v-8M109.1,80.9v-8M141.1,176.7v-8M141.1,144.8v-8M141.1,112.9v-8M141.1,80.9v-8M173,176.7v-8M173,144.8v-8M173,112.9v-8M173,80.9v-8M204.9,176.7v-8M204.9,144.8v-8M204.9,112.9v-8M204.9,80.9v-8M236.9,176.7v-8M236.9,144.8v-8M236.9,112.9v-8M236.9,80.9v-8M268.8,176.7v-8M268.8,144.8v-8M268.8,112.9v-8M268.8,80.9v-8M300.8,176.7v-8M300.8,144.8v-8M300.8,112.9v-8M300.8,80.9v-8M332.7,176.7v-8M332.7,144.8v-8M332.7,112.9v-8M332.7,80.9v-8M364.6,176.7v-8M364.6,144.8v-8M364.6,112.9v-8M364.6,80.9v-8M396.6,176.7v-8M396.6,144.8v-8M396.6,112.9v-8M396.6,80.9v-8M428.5,176.7v-8M428.5,144.8v-8M428.5,112.9v-8M428.5,80.9v-8M460.5,176.7v-8M460.5,144.8v-8M460.5,112.9v-8M460.5,80.9v-8"/>
+    </g>
+  </g>
+  <g id="_Марки_помещений">
+    <g id="MTEXT">
+      <g>
+        <path class="st11" d="M253,138.4h3.1v-11h-.3l-2.8,2.1v-1.9l2.8-2.1h2v12.9h2.9v1.6h-7.6v-1.6h0Z"/>
+        <path class="st11" d="M271.9,134.9v1.6h-1.8v3.4h-1.6v-3.4h-6.5v-2l5.8-9.1h2.3v9.5h1.8,0ZM268.6,134.9v-7.3h-.4l-4.4,6.9v.4h4.8Z"/>
+        <path class="st11" d="M274,140v-2.4h1.9v2.8l-1,2h-1l1-2v-.4h-.9,0Z"/>
+        <path class="st11" d="M286.5,125.4v2l-3.2,3.2v.4c.5,0,1.1.1,1.5.3.5.2.9.5,1.2.9s.6.8.8,1.4.3,1.2.3,1.9-.1,1.4-.4,2-.5,1.1-1,1.5c-.4.4-.9.7-1.5.9s-1.2.3-1.9.3-1.3-.1-1.8-.3-1-.5-1.4-.9c-.4-.4-.7-.8-.9-1.4s-.4-1.1-.4-1.7h1.6c0,.4.1.8.3,1.1.2.3.4.6.6.9s.6.4.9.6c.3.1.7.2,1.1.2.9,0,1.6-.3,2.2-.8s.8-1.3.8-2.3-.2-1.7-.8-2.3c-.5-.6-1.2-.8-2.2-.8s-.8,0-1.1.1v-1.9l3.2-3.2v-.4h-5.7v-1.6h7.7Z"/>
+      </g>
+    </g>
+    <g id="MTEXT1">
+      <g>
+        <path class="st11" d="M137.7,395h3.1v-11h-.3l-2.8,2v-1.9l2.8-2h2v12.9h2.9v1.6h-7.6v-1.6Z"/>
+        <path class="st11" d="M147.4,384.2c.2-.5.6-1,.9-1.4.4-.4.8-.6,1.3-.8.5-.2,1.1-.3,1.6-.3s1.2.1,1.8.3c.5.2,1,.5,1.3.9.4.4.6.8.9,1.4.2.5.3,1.2.3,1.9s0,1.1-.2,1.6-.4,1-.7,1.4-.7.9-1.1,1.3c-.4.4-.9.9-1.4,1.4l-2.8,2.6v.4h6.5v1.6h-8.9v-2l3.9-3.5c.5-.5,1-1,1.4-1.4.4-.4.7-.8.9-1.2.2-.4.4-.7.5-1.1s.2-.8.2-1.2c0-.9-.2-1.6-.7-2.1s-1.1-.7-1.9-.7-1.3.2-1.8.6c-.5.4-.8,1.1-.9,2h-1.6c0-.7.2-1.4.4-1.9h0Z"/>
+        <path class="st11" d="M158.2,396.7v-2.4h1.9v2.8l-1.1,2h-1.1l1.1-2v-.4h-.9,0Z"/>
+        <path class="st11" d="M170.7,382.1v2l-3.2,3.2v.4c.6,0,1.1.1,1.5.3s.9.5,1.2.9.6.8.8,1.4.3,1.2.3,1.9-.1,1.4-.4,2-.6,1.1-1,1.5c-.4.4-.9.7-1.5.9-.6.2-1.2.3-1.9.3s-1.3-.1-1.8-.3-1-.5-1.4-.9c-.4-.4-.7-.8-.9-1.4s-.4-1.1-.4-1.7h1.6c0,.4.1.8.3,1.1s.4.6.6.9c.3.2.6.4.9.5.3.1.7.2,1.1.2.9,0,1.6-.3,2.2-.8.5-.6.8-1.3.8-2.3s-.2-1.7-.8-2.3c-.5-.5-1.2-.8-2.2-.8s-.8,0-1.1.1v-1.9l3.2-3.1v-.4h-5.7v-1.6h7.6Z"/>
+      </g>
+    </g>
+    <g id="MTEXT2">
+      <g>
+        <path class="st11" d="M151.9,559.9v1.6h-1.8v3.4h-1.6v-3.4h-6.5v-2l5.8-9.1h2.3v9.5h1.8ZM148.5,559.9v-7.3h-.4l-4.4,6.9v.4h4.8Z"/>
+        <path class="st11" d="M153.9,564.9v-2.4h1.9v2.8l-1.1,2h-1.1l1.1-2v-.3h-.9,0Z"/>
+        <path class="st11" d="M166.4,550.4v2l-3.2,3.2v.4c.6,0,1.1.1,1.5.3s.9.5,1.2.9.6.8.8,1.4.3,1.2.3,1.9-.1,1.4-.4,2-.6,1.1-1,1.5c-.4.4-.9.7-1.5.9-.6.2-1.2.3-1.9.3s-1.3-.1-1.8-.3c-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4s-.4-1.1-.4-1.7h1.6c0,.4.1.8.3,1.1s.4.6.6.9c.3.2.6.4.9.5.3.1.7.2,1.1.2.9,0,1.6-.3,2.2-.8.5-.6.8-1.3.8-2.3s-.2-1.7-.8-2.3c-.5-.5-1.2-.8-2.2-.8s-.8,0-1.1.1v-1.9l3.2-3.2v-.4h-5.7v-1.6h7.6Z"/>
+      </g>
+    </g>
+    <g id="MTEXT3">
+      <g>
+        <path class="st11" d="M146.7,694.9c.7,0,1.2.1,1.8.4s1,.6,1.3,1c.4.4.6,1,.8,1.5s.3,1.2.3,1.9-.1,1.5-.3,2.1-.5,1.2-.9,1.6c-.4.5-.9.8-1.4,1s-1.2.4-1.8.4-1.4-.1-1.9-.3c-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4s-.3-1.1-.4-1.7h1.6c.1.9.4,1.6.9,2,.5.5,1.1.7,1.9.7s1.6-.3,2.1-.9.8-1.5.8-2.5,0-1-.2-1.4c-.1-.4-.3-.8-.6-1.1s-.6-.5-.9-.7-.8-.2-1.2-.2c-1.2,0-2,.5-2.6,1.4h-1.6l.6-7.7h7.5v1.6h-6.1l-.3,4.2h.4c.3-.3.6-.5,1-.8.4-.2.9-.3,1.5-.3h0Z"/>
+        <path class="st11" d="M153.1,704.7v-2.4h1.9v2.8l-1.1,2h-1.1l1.1-2v-.3h-.9,0Z"/>
+        <path class="st11" d="M157.8,692.3c.2-.5.6-1,.9-1.3.4-.4.8-.6,1.3-.8s1.1-.3,1.6-.3,1.2,0,1.8.3c.5.2,1,.5,1.3.9.4.4.6.8.9,1.4.2.5.3,1.2.3,1.9s0,1.1-.2,1.6-.4,1-.7,1.4c-.3.5-.7.9-1.1,1.3-.4.4-.9.9-1.4,1.4l-2.8,2.6v.4h6.5v1.6h-8.9v-2l3.9-3.5c.5-.5,1-1,1.4-1.4s.7-.8.9-1.2c.2-.4.4-.7.5-1.1s.2-.8.2-1.2c0-.9-.2-1.6-.7-2.1s-1.1-.7-1.9-.7-1.3.2-1.8.7c-.5.4-.8,1.1-.9,2h-1.6c0-.7.2-1.3.4-1.9h0Z"/>
+      </g>
+    </g>
+    <g id="MTEXT4">
+      <g>
+        <path class="st11" d="M138.3,904.1h3.1v-11h-.3l-2.8,2v-1.9l2.8-2h2v12.9h2.9v1.6h-7.6v-1.6Z"/>
+        <path class="st11" d="M147.7,904.1h3.1v-11h-.3l-2.8,2v-1.9l2.8-2h2v12.9h2.9v1.6h-7.6v-1.6Z"/>
+        <path class="st11" d="M157.4,905.8v-2.4h1.9v2.8l-1.1,2h-1.1l1.1-2v-.3h-.9,0Z"/>
+        <path class="st11" d="M162.2,893.3c.2-.5.6-1,.9-1.3.4-.4.8-.6,1.3-.8s1.1-.3,1.6-.3,1.2,0,1.8.3c.5.2,1,.5,1.3.9.4.4.6.8.9,1.4.2.5.3,1.2.3,1.9s0,1.1-.2,1.6-.4,1-.7,1.4c-.3.5-.7.9-1.1,1.3-.4.4-.9.9-1.4,1.4l-2.8,2.6v.4h6.5v1.6h-8.9v-2l3.9-3.5c.5-.5,1-1,1.4-1.4s.7-.8.9-1.2c.2-.4.4-.7.5-1.1s.2-.8.2-1.2c0-.9-.2-1.6-.7-2.1s-1.1-.7-1.9-.7-1.3.2-1.8.7c-.5.4-.8,1.1-.9,2h-1.6c0-.7.2-1.3.4-1.9h0Z"/>
+      </g>
+    </g>
+    <g id="MTEXT5">
+      <g>
+        <path class="st11" d="M369.3,904.1h3.1v-11h-.3l-2.8,2v-1.9l2.8-2h2v12.9h2.9v1.6h-7.6v-1.6Z"/>
+        <path class="st11" d="M378.7,904.1h3.1v-11h-.3l-2.8,2v-1.9l2.8-2h2v12.9h2.9v1.6h-7.6v-1.6Z"/>
+        <path class="st11" d="M388.5,905.8v-2.4h1.9v2.8l-1,2h-1l1-2v-.3h-.9,0Z"/>
+        <path class="st11" d="M397.4,896.3c.6,0,1.1.1,1.7.3.5.2,1,.6,1.3,1s.7.9.9,1.5c.2.6.3,1.2.3,1.9s-.1,1.3-.3,2-.5,1.1-.9,1.6-.9.8-1.4,1.1-1.2.4-1.9.4-1.3-.1-1.9-.4-1.1-.7-1.5-1.2-.8-1.3-1-2.2-.4-2-.4-3.3.1-2.1.3-3.1c.2-1,.5-1.8.9-2.5.4-.7.9-1.3,1.5-1.7.6-.4,1.4-.6,2.2-.6s1.1,0,1.5.3.8.4,1.2.7.6.7.8,1.1.4.9.4,1.4h-1.6c-.2-.6-.4-1.1-.8-1.4s-.9-.5-1.5-.5c-1,0-1.9.5-2.4,1.4s-.9,2.2-.9,3.8h.4c.1-.2.3-.3.5-.5.2-.2.4-.3.7-.5.3-.1.5-.2.9-.3.3,0,.7-.1,1.1-.1h0ZM397.1,904.4c.4,0,.8,0,1.1-.2s.6-.3.9-.6c.2-.3.5-.6.6-1,.1-.4.2-.9.2-1.4s0-1-.2-1.4c-.1-.4-.4-.7-.6-1-.2-.3-.6-.5-.9-.6s-.7-.2-1.1-.2-.8,0-1.1.2-.6.3-.9.6c-.3.3-.5.6-.6,1s-.2.8-.2,1.4,0,1,.2,1.4c.1.4.4.8.6,1,.3.3.6.5.9.6.4.2.7.2,1.1.2h0Z"/>
+      </g>
+    </g>
+    <g id="MTEXT6">
+      <g>
+        <path class="st11" d="M411,747.4v2l-3.2,3.2v.4c.5,0,1.1.1,1.5.3s.9.5,1.2.9.6.8.8,1.4.3,1.2.3,1.9-.1,1.4-.4,2-.5,1.1-1,1.5-.9.7-1.5.9-1.2.3-1.9.3-1.3-.1-1.8-.3c-.5-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4s-.4-1.1-.4-1.7h1.6c0,.4.1.8.3,1.1.2.3.4.6.6.9s.6.4.9.5c.3.1.7.2,1.1.2.9,0,1.6-.3,2.2-.8s.8-1.3.8-2.3-.2-1.7-.8-2.3c-.5-.5-1.2-.8-2.2-.8s-.8,0-1.1.1v-1.9l3.2-3.2v-.4h-5.7v-1.6h7.7Z"/>
+        <path class="st11" d="M413.7,761.9v-2.4h1.9v2.8l-1,2h-1l1-2v-.3h-.9,0Z"/>
+        <path class="st11" d="M422.4,747.1c.7,0,1.3.2,1.9.5.6.3,1.1.8,1.5,1.4s.8,1.4,1,2.4c.2,1,.4,2.1.4,3.4s-.1,2.5-.4,3.4c-.2,1-.6,1.7-1,2.3-.4.6-.9,1.1-1.5,1.4s-1.2.5-1.9.5-1.3-.2-1.9-.5c-.6-.3-1.1-.8-1.5-1.4s-.8-1.4-1-2.3c-.2-1-.4-2.1-.4-3.4s.1-2.4.4-3.4c.2-1,.6-1.7,1-2.4s.9-1.1,1.5-1.4c.6-.3,1.2-.5,1.9-.5ZM422.4,760.6c.5,0,1-.1,1.4-.4s.7-.7,1-1.2c.3-.5.5-1.1.6-1.9s.2-1.5.2-2.4,0-1.7-.2-2.5-.3-1.4-.6-1.9c-.3-.5-.6-.9-1-1.2s-.9-.4-1.4-.4-1,.1-1.4.4c-.4.3-.7.7-1,1.2s-.5,1.1-.6,1.9c-.1.7-.2,1.5-.2,2.5s0,1.7.2,2.4c.1.7.3,1.3.6,1.9.3.5.6.9,1,1.2.4.3.9.4,1.4.4Z"/>
+      </g>
+    </g>
+    <g id="MTEXT7">
+      <g>
+        <path class="st11" d="M411.2,646.7v2l-3.2,3.2v.4c.5,0,1.1.1,1.5.3s.9.5,1.2.9.6.8.8,1.4.3,1.2.3,1.9-.1,1.4-.4,2-.5,1.1-1,1.5c-.4.4-.9.7-1.5.9s-1.2.3-1.9.3-1.3-.1-1.8-.3c-.5-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4s-.4-1.1-.4-1.7h1.6c0,.4.1.8.3,1.1s.4.6.6.9.6.4.9.5c.3.1.7.2,1.1.2.9,0,1.6-.3,2.2-.8s.8-1.3.8-2.3-.2-1.7-.8-2.3c-.5-.5-1.2-.8-2.2-.8s-.8,0-1.1.1v-1.9l3.2-3.2v-.4h-5.7v-1.6h7.7Z"/>
+        <path class="st11" d="M413.9,661.3v-2.4h1.9v2.8l-1,2h-1l1-2v-.3h-.9,0Z"/>
+        <path class="st11" d="M423.1,651.5c.7,0,1.2.1,1.8.4.5.3,1,.6,1.3,1,.4.4.6,1,.8,1.5.2.6.3,1.2.3,1.9s-.1,1.5-.3,2.1-.5,1.2-.9,1.6c-.4.5-.9.8-1.4,1-.5.2-1.2.4-1.8.4s-1.4-.1-1.9-.3c-.5-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.5-.3-1.1-.4-1.7h1.6c.1.9.4,1.6.9,2,.5.5,1.2.7,2,.7s1.6-.3,2.1-.9c.5-.6.8-1.5.8-2.5s0-1-.2-1.4-.3-.8-.6-1.1-.5-.5-.9-.7c-.4-.2-.8-.2-1.2-.2-1.2,0-2,.5-2.6,1.4h-1.6l.6-7.7h7.5v1.6h-6.1l-.3,4.2h.4c.3-.3.6-.5,1-.8.4-.2.9-.3,1.5-.3h0Z"/>
+      </g>
+    </g>
+    <g id="MTEXT8">
+      <g>
+        <path class="st11" d="M411.2,550.4v2l-3.2,3.2v.4c.5,0,1.1.1,1.5.3s.9.5,1.2.9.6.8.8,1.4.3,1.2.3,1.9-.1,1.4-.4,2-.5,1.1-1,1.5c-.4.4-.9.7-1.5.9s-1.2.3-1.9.3-1.3-.1-1.8-.3c-.5-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4s-.4-1.1-.4-1.7h1.6c0,.4.1.8.3,1.1s.4.6.6.9.6.4.9.5c.3.1.7.2,1.1.2.9,0,1.6-.3,2.2-.8s.8-1.3.8-2.3-.2-1.7-.8-2.3c-.5-.5-1.2-.8-2.2-.8s-.8,0-1.1.1v-1.9l3.2-3.2v-.4h-5.7v-1.6h7.7Z"/>
+        <path class="st11" d="M413.9,564.9v-2.4h1.9v2.8l-1,2h-1l1-2v-.3h-.9,0Z"/>
+        <path class="st11" d="M425.6,557.5c.2,0,.4.2.7.4.2.2.5.4.7.7.2.3.4.6.5,1,.1.4.2.8.2,1.3s-.1,1.2-.3,1.7c-.2.5-.5,1-1,1.3s-.9.7-1.5.9c-.6.2-1.2.3-2,.3s-1.4-.1-2-.3c-.6-.2-1.1-.5-1.5-.9s-.7-.8-1-1.3-.3-1.1-.3-1.7,0-.9.2-1.3c.1-.4.3-.7.5-1,.2-.3.4-.5.7-.7s.5-.3.7-.4v-.4c-.2,0-.4-.2-.5-.4s-.4-.4-.5-.7-.3-.6-.4-.9-.2-.7-.2-1.1c0-.6.1-1.1.3-1.6.2-.5.5-.9.9-1.2.4-.3.8-.6,1.4-.8s1.1-.3,1.8-.3,1.2,0,1.8.3,1,.5,1.4.8c.4.3.7.8.9,1.2.2.5.3,1,.3,1.6s0,.8-.2,1.1-.2.6-.4.9-.3.5-.5.7-.4.3-.5.4v.4h0ZM422.9,563.6c1,0,1.7-.2,2.3-.8.5-.5.8-1.2.8-2s-.3-1.5-.8-2-1.3-.7-2.3-.7-1.7.2-2.3.7c-.5.5-.8,1.2-.8,2s.3,1.5.8,2c.5.5,1.3.8,2.3.8ZM422.9,551.7c-.4,0-.7,0-1,.2s-.6.3-.9.5-.5.5-.6.8c-.1.3-.2.6-.2,1s0,.7.2,1c.1.3.3.5.6.8s.5.4.9.5c.3,0,.7.2,1,.2s.7,0,1.1-.2c.3,0,.6-.3.9-.5.2-.2.5-.5.6-.8.1-.3.2-.6.2-1s0-.7-.2-1c-.1-.3-.3-.5-.6-.8s-.5-.3-.9-.5-.7-.2-1.1-.2Z"/>
+      </g>
+    </g>
+    <g id="MTEXT9">
+      <g>
+        <path class="st11" d="M353.6,420.8h3.1v-11h-.3l-2.8,2v-1.9l2.8-2h2v12.9h2.9v1.6h-7.6v-1.6Z"/>
+        <path class="st11" d="M367.8,412.6c.7,0,1.2.1,1.8.4.5.3,1,.6,1.3,1,.4.4.6,1,.8,1.5.2.6.3,1.2.3,1.9s-.1,1.5-.3,2.1-.5,1.2-.9,1.6c-.4.5-.9.8-1.4,1-.5.2-1.2.4-1.8.4s-1.4-.1-1.9-.3c-.5-.2-1-.5-1.4-.9-.4-.4-.7-.9-.9-1.4-.2-.5-.3-1.1-.4-1.7h1.6c.1.9.4,1.6.9,2,.5.5,1.1.7,2,.7s1.6-.3,2.1-.9c.5-.6.8-1.5.8-2.5s0-1-.2-1.4c-.1-.4-.3-.8-.6-1.1s-.5-.5-.9-.7c-.4-.2-.8-.2-1.2-.2-1.2,0-2,.5-2.6,1.4h-1.6l.6-7.7h7.5v1.6h-6.1l-.3,4.2h.4c.3-.3.6-.5,1-.8.4-.2.9-.3,1.5-.3h0Z"/>
+        <path class="st11" d="M374.2,422.4v-2.4h1.9v2.8l-1,2h-1l1-2v-.4h-.9,0Z"/>
+        <path class="st11" d="M382.9,407.5c.7,0,1.3.1,1.9.5.6.3,1.1.8,1.5,1.4s.8,1.4,1,2.4c.2,1,.4,2.1.4,3.4s-.1,2.5-.4,3.4c-.2,1-.6,1.7-1,2.3-.4.6-.9,1.1-1.5,1.4s-1.2.5-1.9.5-1.3-.1-1.9-.5c-.6-.3-1.1-.8-1.5-1.4s-.8-1.4-1-2.3c-.2-1-.4-2.1-.4-3.4s.1-2.4.4-3.4c.2-1,.6-1.7,1-2.4s.9-1.1,1.5-1.4c.6-.3,1.2-.5,1.9-.5ZM382.9,421c.5,0,1-.1,1.4-.4s.7-.7,1-1.2c.3-.5.5-1.1.6-1.9.1-.7.2-1.5.2-2.4s0-1.7-.2-2.5-.3-1.4-.6-1.9c-.3-.5-.6-.9-1-1.2s-.9-.4-1.4-.4-1,.1-1.4.4-.7.7-1,1.2-.5,1.1-.6,1.9c-.1.7-.2,1.5-.2,2.5s0,1.7.2,2.4c.1.7.3,1.4.6,1.9.3.5.6.9,1,1.2.4.3.9.4,1.4.4Z"/>
+      </g>
+    </g>
+    <g id="HATCH70">
+      <circle class="st1" cx="376.9" cy="308.2" r="28.6"/>
+    </g>
+    <g id="MTEXT10">
+      <path d="M393.5,349.6h3.4l2.6,6.4h.4l2.6-6.4h3.4v13.8h-2.4v-9.9h-.4l-2.3,5.6h-2.2l-2.3-5.6h-.4v9.9h-2.4v-13.8h0Z"/>
+    </g>
+    <g id="MTEXT11">
+      <path d="M408.7,343.6c.2-.4.4-.8.8-1.1.3-.3.7-.5,1.1-.7.4-.1.9-.2,1.4-.2,1.1,0,1.9.3,2.5,1,.6.6.9,1.5.9,2.6s0,.8-.2,1.2c-.1.4-.3.7-.5,1-.2.3-.5.7-.8,1-.3.3-.7.7-1.1,1.1l-1.9,1.7v.3h4.6v1.6h-7.2v-2l3-2.6c.4-.4.8-.7,1-1,.3-.3.5-.6.7-.8s.3-.5.4-.8.1-.5.1-.8c0-.6-.2-1.1-.5-1.4s-.8-.5-1.3-.5-.9.1-1.2.5-.5.8-.6,1.4h-1.7c0-.6.1-1.1.3-1.5h0Z"/>
+    </g>
+    <g id="MTEXT12">
+      <g>
+        <path d="M342.9,358.2c-.8,0-1.5-.1-2.2-.5s-1.2-.7-1.8-1.3c-.5-.5-.9-1.2-1.2-2-.3-.8-.4-1.6-.4-2.5s.1-1.8.4-2.6.7-1.5,1.2-2.1,1.1-1.1,1.9-1.4,1.6-.5,2.5-.5,1.8.2,2.6.5,1.5.9,2.1,1.6c.6.7,1,1.7,1.4,2.9.3,1.2.5,2.7.5,4.4s-.1,2.8-.4,4.1-.7,2.3-1.2,3.3-1.2,1.6-2.1,2.2c-.8.5-1.8.8-3,.8s-1.4-.1-2.1-.4c-.6-.2-1.2-.6-1.6-1-.5-.4-.8-.9-1.1-1.5s-.5-1.2-.6-1.9h2.8c.2.6.5,1.2.9,1.5.4.4,1,.5,1.8.5,1.2,0,2.1-.5,2.8-1.5.7-1,1.1-2.5,1.1-4.4h-.5c-.1.2-.3.4-.5.6s-.5.4-.8.5c-.3.2-.7.3-1.1.4s-.9.2-1.4.2h0ZM343.4,348.1c-.9,0-1.7.3-2.3,1-.6.6-.9,1.6-.9,2.8s.3,2.2.9,2.8c.6.6,1.4.9,2.3.9s1.7-.3,2.3-.9c.6-.6.9-1.5.9-2.8s-.3-2.2-1-2.8c-.6-.7-1.4-1-2.3-1h0Z"/>
+        <path d="M358.9,345.4c.9,0,1.8.2,2.6.6s1.5,1,2,1.8,1,1.8,1.4,3.1c.3,1.2.5,2.7.5,4.4s-.2,3.2-.5,4.4c-.3,1.2-.8,2.3-1.4,3.1-.6.8-1.3,1.4-2,1.8-.8.4-1.6.6-2.6.6s-1.8-.2-2.6-.6-1.5-1-2.1-1.8c-.6-.8-1-1.8-1.4-3.1-.3-1.2-.5-2.7-.5-4.4s.2-3.2.5-4.4c.3-1.2.8-2.3,1.4-3.1.6-.8,1.3-1.4,2.1-1.8.8-.4,1.6-.6,2.6-.6ZM358.9,362.2c.7,0,1.2-.2,1.7-.5.5-.4.8-.9,1.1-1.5s.5-1.4.6-2.2c.1-.9.2-1.8.2-2.7s0-1.9-.2-2.7c-.1-.9-.3-1.6-.6-2.2s-.7-1.1-1.1-1.5-1-.5-1.7-.5-1.2.2-1.7.5-.8.9-1.1,1.5-.5,1.4-.6,2.2-.2,1.8-.2,2.7,0,1.9.2,2.7c.1.9.3,1.6.6,2.2s.7,1.1,1.1,1.5,1,.5,1.7.5Z"/>
+        <path d="M367.7,364.7v-3.6h3.2v4.1l-1.6,3h-1.8l1.6-3v-.5h-1.4Z"/>
+        <path d="M386.6,357.7v2.7h-2.2v4.2h-2.8v-4.2h-8.3v-3.4l7.5-11.3h3.6v12h2.2,0ZM381.7,357.7v-8.4h-.5l-5.1,7.9v.5h5.6Z"/>
+      </g>
+    </g>
+    <g id="MTEXT13">
+      <path class="st12" d="M383.7,294.3v4.6l-5.3,5.1v.8c.9,0,1.8.3,2.5.6.8.4,1.5.9,2.1,1.6s1,1.5,1.4,2.5.5,2.1.5,3.4-.2,2.7-.7,3.8-1.1,2.1-1.9,2.9-1.7,1.4-2.8,1.8c-1.1.4-2.3.6-3.6.6s-2.5-.2-3.6-.6c-1.1-.4-2-1-2.8-1.8s-1.4-1.7-1.8-2.7-.7-2.1-.8-3.4h4.1c.1,1.4.6,2.5,1.5,3.3s2,1.2,3.3,1.2,2.7-.5,3.6-1.4c.9-.9,1.3-2.1,1.3-3.7s-.4-2.8-1.3-3.7-2-1.4-3.6-1.4-1.6,0-2.2.2v-4l5.2-5.1v-.8h-10.3v-3.8h15,0Z"/>
+    </g>
+    <g id="MTEXT14">
+      <g>
+        <path class="st11" d="M293,651.8c.6,0,1.1.1,1.7.3.5.2,1,.6,1.3,1s.7.9.9,1.5c.2.6.3,1.2.3,1.9s-.1,1.3-.3,2-.5,1.1-.9,1.6-.9.8-1.4,1.1-1.2.4-1.9.4-1.3-.1-1.9-.4c-.6-.3-1.1-.7-1.5-1.2s-.8-1.3-1-2.2-.4-2-.4-3.3.1-2.1.3-3.1c.2-1,.5-1.8.9-2.5.4-.7.9-1.3,1.5-1.7s1.4-.6,2.2-.6,1.1,0,1.5.3.8.4,1.2.7.6.7.8,1.1.4.9.4,1.4h-1.6c-.2-.6-.4-1.1-.8-1.4-.4-.3-.9-.5-1.5-.5-1,0-1.9.5-2.4,1.4s-.9,2.2-.9,3.8h.4c.1-.2.3-.3.5-.5.2-.2.4-.3.7-.5.3-.1.5-.2.9-.3s.7-.1,1.1-.1h0ZM292.8,659.9c.4,0,.8,0,1.1-.2s.6-.3.9-.6c.2-.3.5-.6.6-1,.1-.4.2-.9.2-1.4s0-1-.2-1.4c-.1-.4-.4-.7-.6-1-.2-.3-.6-.5-.9-.6s-.7-.2-1.1-.2-.8,0-1.1.2-.6.3-.9.6c-.3.3-.5.6-.6,1s-.2.8-.2,1.4,0,1,.2,1.4c.1.4.4.8.6,1,.3.3.6.5.9.6.4.2.7.2,1.1.2h0Z"/>
+        <path class="st11" d="M299.2,661.3v-2.4h1.9v2.8l-1,2h-1l1-2v-.3h-.9,0Z"/>
+        <path class="st11" d="M312.9,656.2v1.6h-1.8v3.4h-1.6v-3.4h-6.5v-2l5.8-9.1h2.3v9.5h1.8,0ZM309.5,656.2v-7.3h-.4l-4.4,6.9v.4h4.8Z"/>
+      </g>
+    </g>
+  </g>
+  <g id="_Размеры">
+    <g id="DIMENSION">
+      <g id="LINE709">
+        <line class="st7" x1="576.4" y1="515.9" x2="576.4" y2="591.3"/>
+      </g>
+      <g id="LINE710">
+        <line class="st7" x1="576.4" y1="591.3" x2="573" y2="578.5"/>
+      </g>
+      <g id="LINE711">
+        <line class="st7" x1="576.4" y1="591.3" x2="579.8" y2="578.5"/>
+      </g>
+      <g id="LINE712">
+        <line class="st7" x1="523.3" y1="591.3" x2="586" y2="591.3"/>
+      </g>
+      <g id="LINE713">
+        <line class="st7" x1="576.4" y1="591.3" x2="523.3" y2="591.3"/>
+      </g>
+      <g id="LINE714">
+        <line class="st7" x1="576.4" y1="515.9" x2="579.8" y2="528.7"/>
+      </g>
+      <g id="LINE715">
+        <line class="st7" x1="576.4" y1="515.9" x2="573" y2="528.7"/>
+      </g>
+      <g id="LINE716">
+        <line class="st7" x1="522.8" y1="515.9" x2="586" y2="515.9"/>
+      </g>
+      <g id="LINE717">
+        <line class="st7" x1="576.4" y1="515.9" x2="522.8" y2="515.9"/>
+      </g>
+      <g id="MTEXT15">
+        <g>
+          <path class="st13" d="M570.3,570.9v-3.1h-11v.3l2,2.8h-1.9l-2-2.8v-2h12.9v-2.9h1.6v7.6h-1.6Z"/>
+          <path class="st13" d="M571.9,561.1h-2.4v-1.9h2.8l2,1v1l-2-1h-.3v.9h0Z"/>
+          <path class="st13" d="M570.3,556.7v-3.1h-11v.3l2,2.8h-1.9l-2-2.8v-2h12.9v-2.9h1.6v7.6h-1.6Z"/>
+          <path class="st13" d="M564.5,540c0-.2.2-.4.4-.7s.4-.5.7-.7c.3-.2.6-.4,1-.5.4-.1.8-.2,1.3-.2s1.2.1,1.7.3,1,.5,1.3,1c.4.4.7.9.9,1.5.2.6.3,1.2.3,2s-.1,1.4-.3,2-.5,1.1-.9,1.5-.8.7-1.3,1-1.1.3-1.7.3-.9,0-1.3-.2c-.4-.1-.7-.3-1-.5-.3-.2-.5-.4-.7-.7s-.3-.5-.4-.7h-.4c0,.2-.2.4-.4.5s-.4.4-.7.5-.6.3-.9.4-.7.2-1.1.2c-.6,0-1.1-.1-1.6-.3-.5-.2-.9-.5-1.2-.9-.3-.4-.6-.8-.8-1.4-.2-.5-.3-1.1-.3-1.8s0-1.2.3-1.8.5-1,.8-1.4c.3-.4.8-.7,1.2-.9.5-.2,1-.3,1.6-.3s.8,0,1.1.2.6.2.9.4c.3.2.5.3.7.5s.3.4.4.5h.4ZM558.7,542.7c0,.4,0,.7.2,1s.3.6.5.9.5.5.8.6.6.2,1,.2.7,0,1-.2.5-.3.8-.6.4-.5.5-.9c0-.3.2-.7.2-1s0-.7-.2-1.1c0-.3-.3-.6-.5-.9-.2-.2-.5-.4-.8-.6-.3-.1-.6-.2-1-.2s-.7,0-1,.2c-.3.1-.5.3-.8.6s-.3.5-.5.9c0,.3-.2.7-.2,1.1ZM570.5,542.7c0-1-.2-1.7-.8-2.3-.5-.5-1.2-.8-2-.8s-1.5.3-2,.8-.7,1.3-.7,2.3.2,1.7.7,2.3c.5.5,1.2.8,2,.8s1.5-.3,2-.8c.5-.5.8-1.3.8-2.3Z"/>
+        </g>
+      </g>
+    </g>
+    <g id="DIMENSION1">
+      <g id="LINE718">
+        <line class="st7" x1="576.4" y1="696" x2="576.4" y2="599.3"/>
+      </g>
+      <g id="LINE719">
+        <line class="st7" x1="576.4" y1="599.3" x2="579.8" y2="612"/>
+      </g>
+      <g id="LINE720">
+        <line class="st7" x1="576.4" y1="599.3" x2="573" y2="612"/>
+      </g>
+      <g id="LINE721">
+        <line class="st7" x1="523.3" y1="599.3" x2="586" y2="599.3"/>
+      </g>
+      <g id="LINE722">
+        <line class="st7" x1="576.4" y1="599.3" x2="523.3" y2="599.3"/>
+      </g>
+      <g id="LINE723">
+        <line class="st7" x1="576.4" y1="696" x2="573" y2="683.3"/>
+      </g>
+      <g id="LINE724">
+        <line class="st7" x1="576.4" y1="696" x2="579.8" y2="683.3"/>
+      </g>
+      <g id="LINE725">
+        <line class="st7" x1="510.4" y1="696" x2="586" y2="696"/>
+      </g>
+      <g id="LINE726">
+        <line class="st7" x1="576.4" y1="696" x2="510.4" y2="696"/>
+      </g>
+      <g id="MTEXT16">
+        <g>
+          <path class="st13" d="M570.3,665.6v-3.1h-11v.3l2,2.8h-1.9l-2-2.8v-2h12.9v-2.9h1.6v7.6h-1.6Z"/>
+          <path class="st13" d="M571.9,655.8h-2.4v-1.9h2.8l2,1v1l-2-1h-.3v.9h0Z"/>
+          <path class="st13" d="M562.1,646.5c0-.7.1-1.2.4-1.8s.6-1,1-1.3c.4-.4,1-.6,1.5-.8.6-.2,1.2-.3,1.9-.3s1.5.1,2.1.3c.6.2,1.2.5,1.6.9.5.4.8.9,1,1.4s.4,1.2.4,1.8-.1,1.4-.3,1.9c-.2.5-.5,1-.9,1.4-.4.4-.8.7-1.4.9-.5.2-1.1.3-1.7.4v-1.6c.9,0,1.6-.4,2-.9.5-.5.7-1.2.7-2s-.3-1.6-.9-2.1-1.5-.8-2.5-.8-1,0-1.4.2-.8.3-1.1.6-.5.5-.7.9c-.2.4-.2.8-.2,1.2,0,1.2.5,2,1.4,2.6v1.6l-7.7-.6v-7.5h1.6v6.1l4.2.3v-.4c-.3-.3-.5-.6-.8-1-.2-.4-.3-.9-.3-1.5h0Z"/>
+          <path class="st13" d="M559.5,640c-.5-.2-1-.6-1.3-.9-.4-.4-.6-.8-.8-1.3s-.3-1.1-.3-1.6,0-1.2.3-1.8c.2-.5.5-1,.9-1.3.4-.4.8-.7,1.4-.8.5-.2,1.2-.3,1.9-.3s1.1,0,1.6.2,1,.4,1.4.7c.5.3.9.7,1.3,1.1s.9.9,1.4,1.4l2.6,2.8h.4v-6.5h1.6v8.9h-2l-3.5-3.8c-.5-.5-1-1-1.4-1.4s-.8-.7-1.2-1-.7-.4-1.1-.5-.8-.2-1.2-.2c-.9,0-1.6.2-2.1.7-.5.5-.7,1.1-.7,1.9s.2,1.3.7,1.8,1.1.8,2,.8v1.6c-.7,0-1.3-.2-1.9-.4h0Z"/>
+        </g>
+      </g>
+    </g>
+    <g id="DIMENSION2">
+      <g id="LINE727">
+        <line class="st7" x1="576.4" y1="785.2" x2="576.4" y2="704"/>
+      </g>
+      <g id="LINE728">
+        <line class="st7" x1="576.4" y1="704" x2="579.8" y2="716.8"/>
+      </g>
+      <g id="LINE729">
+        <line class="st7" x1="576.4" y1="704" x2="573" y2="716.8"/>
+      </g>
+      <g id="LINE730">
+        <line class="st7" x1="510.4" y1="704" x2="586" y2="704"/>
+      </g>
+      <g id="LINE731">
+        <line class="st7" x1="576.4" y1="704" x2="510.4" y2="704"/>
+      </g>
+      <g id="LINE732">
+        <line class="st7" x1="576.4" y1="785.2" x2="573" y2="772.4"/>
+      </g>
+      <g id="LINE733">
+        <line class="st7" x1="576.4" y1="785.2" x2="579.8" y2="772.4"/>
+      </g>
+      <g id="LINE734">
+        <line class="st7" x1="509.3" y1="785.2" x2="586" y2="785.2"/>
+      </g>
+      <g id="LINE735">
+        <line class="st7" x1="576.4" y1="785.2" x2="509.3" y2="785.2"/>
+      </g>
+      <g id="MTEXT17">
+        <g>
+          <path class="st13" d="M570.3,762v-3.1h-11v.3l2,2.8h-1.9l-2-2.8v-2h12.9v-2.9h1.6v7.6h-1.6Z"/>
+          <path class="st13" d="M571.9,752.3h-2.4v-1.9h2.8l2,1v1l-2-1h-.3v.9h0Z"/>
+          <path class="st13" d="M559.5,747.5c-.5-.2-1-.6-1.3-.9-.4-.4-.6-.8-.8-1.3-.2-.5-.3-1.1-.3-1.6s0-1.2.3-1.8c.2-.5.5-1,.9-1.3.4-.4.8-.7,1.4-.8.5-.2,1.2-.3,1.9-.3s1.1,0,1.6.2,1,.4,1.4.7c.5.3.9.7,1.3,1.1.4.4.9.9,1.4,1.4l2.6,2.8h.4v-6.5h1.6v8.9h-2l-3.5-3.8c-.5-.5-1-1-1.4-1.4s-.8-.7-1.2-1-.7-.4-1.1-.5-.8-.2-1.2-.2c-.9,0-1.6.2-2.1.7s-.7,1.1-.7,1.9.2,1.3.7,1.8c.4.5,1.1.8,2,.8v1.6c-.7,0-1.3-.2-1.9-.4h0Z"/>
+          <path class="st13" d="M571.9,734.5v1.7l-12.5-5.7h-.4v6.6h-1.6v-8.3h2l12.5,5.7h0Z"/>
+        </g>
+      </g>
+    </g>
+    <g id="DIMENSION3">
+      <g id="LINE736">
+        <line class="st7" x1="576.4" y1="1009.4" x2="576.4" y2="793.1"/>
+      </g>
+      <g id="LINE737">
+        <line class="st7" x1="576.4" y1="793.1" x2="579.8" y2="805.9"/>
+      </g>
+      <g id="LINE738">
+        <line class="st7" x1="576.4" y1="793.1" x2="573" y2="805.9"/>
+      </g>
+      <g id="LINE739">
+        <line class="st7" x1="509.3" y1="793.1" x2="586" y2="793.1"/>
+      </g>
+      <g id="LINE740">
+        <line class="st7" x1="576.4" y1="793.1" x2="509.3" y2="793.1"/>
+      </g>
+      <g id="LINE741">
+        <line class="st7" x1="576.4" y1="1009.4" x2="573" y2="996.6"/>
+      </g>
+      <g id="LINE742">
+        <line class="st7" x1="576.4" y1="1009.4" x2="579.8" y2="996.6"/>
+      </g>
+      <g id="LINE743">
+        <line class="st7" x1="509.4" y1="1009.4" x2="586" y2="1009.4"/>
+      </g>
+      <g id="LINE744">
+        <line class="st7" x1="576.4" y1="1009.4" x2="509.4" y2="1009.4"/>
+      </g>
+      <g id="MTEXT18">
+        <g>
+          <path class="st13" d="M557.4,911.1h2l3.2,3.2h.4c0-.5.1-1.1.3-1.5.2-.5.5-.9.9-1.2.4-.3.8-.6,1.4-.8s1.2-.3,1.9-.3,1.4.1,2,.3,1.1.5,1.5,1c.4.4.7.9.9,1.5s.3,1.2.3,1.8-.1,1.3-.3,1.8c-.2.5-.5,1-.9,1.4-.4.4-.8.7-1.4.9s-1.1.4-1.7.4v-1.6c.4,0,.8-.1,1.1-.3s.6-.4.9-.6.4-.6.5-.9c.1-.3.2-.7.2-1.1,0-.9-.3-1.6-.8-2.2s-1.3-.8-2.3-.8-1.7.2-2.3.8c-.5.5-.8,1.2-.8,2.2s0,.8.1,1.1h-1.9l-3.2-3.2h-.4v5.7h-1.6v-7.6h0Z"/>
+          <path class="st13" d="M571.9,908.5h-2.4v-1.9h2.8l2,1v1l-2-1h-.3v.9h0Z"/>
+          <path class="st13" d="M557.4,896h2l3.2,3.2h.4c0-.5.1-1.1.3-1.5.2-.5.5-.9.9-1.2.4-.3.8-.6,1.4-.8s1.2-.3,1.9-.3,1.4.1,2,.3,1.1.5,1.5,1c.4.4.7.9.9,1.5s.3,1.2.3,1.8-.1,1.3-.3,1.8c-.2.5-.5,1-.9,1.4-.4.4-.8.7-1.4.9s-1.1.4-1.7.4v-1.6c.4,0,.8-.1,1.1-.3s.6-.4.9-.6.4-.6.5-.9c.1-.3.2-.7.2-1.1,0-.9-.3-1.6-.8-2.2s-1.3-.8-2.3-.8-1.7.2-2.3.8c-.5.5-.8,1.2-.8,2.2s0,.8.1,1.1h-1.9l-3.2-3.2h-.4v5.7h-1.6v-7.6h0Z"/>
+          <path class="st13" d="M566.8,889.4c0,.6-.1,1.2-.3,1.7s-.6,1-1,1.3-.9.7-1.5.9-1.2.3-1.9.3-1.3,0-2-.3-1.1-.5-1.6-.9c-.5-.4-.8-.8-1.1-1.4-.3-.5-.4-1.2-.4-1.9s.1-1.3.4-1.9c.3-.6.7-1.1,1.2-1.5s1.3-.8,2.2-1c.9-.2,2-.3,3.3-.3s2.1,0,3.1.3,1.8.5,2.5.9,1.3.9,1.7,1.5c.4.6.6,1.4.6,2.2s0,1.1-.3,1.5-.4.8-.7,1.2-.7.6-1.1.8-.9.4-1.4.4v-1.6c.6-.2,1.1-.4,1.4-.8.3-.4.5-.9.5-1.5,0-1-.5-1.9-1.4-2.4s-2.2-.9-3.8-.9v.4c.2.1.3.3.5.5.2.2.3.4.5.7.1.3.2.5.3.9s.1.7.1,1.1h0ZM558.7,889.2c0,.4,0,.8.2,1.1s.3.6.6.9.6.5,1,.6c.4.1.9.2,1.4.2s1,0,1.4-.2.7-.3,1-.6.5-.6.6-.9.2-.7.2-1.1,0-.8-.2-1.1-.3-.6-.6-.9c-.3-.2-.6-.5-1-.6-.4-.2-.9-.2-1.4-.2s-1,0-1.4.2c-.4.2-.8.3-1,.6-.3.3-.5.6-.6.9s-.2.7-.2,1.1h0Z"/>
+        </g>
+      </g>
+    </g>
+    <g id="DIMENSION4">
+      <g id="LINE745">
+        <line class="st7" x1="257.6" y1="1073.5" x2="491.4" y2="1073.5"/>
+      </g>
+      <g id="LINE746">
+        <line class="st7" x1="491.4" y1="1073.5" x2="478.7" y2="1076.9"/>
+      </g>
+      <g id="LINE747">
+        <line class="st7" x1="491.4" y1="1073.5" x2="478.7" y2="1070.1"/>
+      </g>
+      <g id="LINE748">
+        <line class="st7" x1="491.4" y1="1036.7" x2="491.4" y2="1083.1"/>
+      </g>
+      <g id="LINE749">
+        <line class="st7" x1="491.4" y1="1073.5" x2="491.4" y2="1036.7"/>
+      </g>
+      <g id="LINE750">
+        <line class="st7" x1="257.6" y1="1073.5" x2="270.4" y2="1070.1"/>
+      </g>
+      <g id="LINE751">
+        <line class="st7" x1="257.6" y1="1073.5" x2="270.4" y2="1076.9"/>
+      </g>
+      <g id="LINE752">
+        <line class="st7" x1="257.6" y1="1036.3" x2="257.6" y2="1083.1"/>
+      </g>
+      <g id="LINE753">
+        <line class="st7" x1="257.6" y1="1073.5" x2="257.6" y2="1036.3"/>
+      </g>
+      <g id="MTEXT19">
+        <g>
+          <path class="st13" d="M364.4,1054.5v2l-3.2,3.2v.4c.5,0,1.1.1,1.5.3s.9.5,1.2.9.6.8.8,1.4.3,1.2.3,1.9-.1,1.4-.4,2-.5,1.1-1,1.5-.9.7-1.5.9-1.2.3-1.9.3-1.3-.1-1.8-.3-1-.5-1.4-.9c-.4-.4-.7-.8-.9-1.4s-.4-1.1-.4-1.7h1.6c0,.4.1.8.3,1.1.2.3.4.6.6.9s.6.4.9.6c.3.1.7.2,1.1.2.9,0,1.6-.3,2.2-.8.5-.6.8-1.3.8-2.3s-.2-1.7-.8-2.3c-.5-.6-1.2-.8-2.2-.8s-.8,0-1.1.1v-1.9l3.2-3.2v-.4h-5.7v-1.6h7.7Z"/>
+          <path class="st13" d="M367.1,1069v-2.4h1.9v2.8l-1,2h-1l1-2v-.3h-.9,0Z"/>
+          <path class="st13" d="M376,1059.5c.6,0,1.1.1,1.7.3s1,.6,1.3,1,.7.9.9,1.5c.2.6.3,1.2.3,1.9s-.1,1.3-.3,1.9-.5,1.1-.9,1.6-.9.8-1.4,1.1c-.5.3-1.2.4-1.9.4s-1.3-.1-1.9-.4c-.6-.3-1.1-.7-1.5-1.2-.4-.6-.8-1.3-1-2.2s-.4-2-.4-3.3.1-2.1.3-3.1c.2-1,.5-1.8.9-2.5s.9-1.3,1.5-1.7c.6-.4,1.4-.6,2.2-.6s1.1,0,1.5.3.8.4,1.2.7c.3.3.6.7.8,1.1.2.4.4.9.4,1.4h-1.6c-.2-.6-.4-1.1-.8-1.4s-.9-.5-1.5-.5c-1,0-1.9.5-2.4,1.4s-.9,2.2-.9,3.8h.4c.1-.2.3-.3.5-.5.2-.2.4-.3.7-.5s.5-.2.9-.3c.3,0,.7-.1,1.1-.1h0ZM375.8,1067.7c.4,0,.8,0,1.1-.2s.6-.3.9-.6c.2-.3.5-.6.6-1,.1-.4.2-.9.2-1.4s0-1-.2-1.4c-.1-.4-.4-.7-.6-1-.3-.3-.6-.5-.9-.6s-.7-.2-1.1-.2-.8,0-1.1.2-.6.3-.9.6c-.2.3-.5.6-.6,1s-.2.8-.2,1.4,0,1,.2,1.4c.1.4.4.8.6,1,.3.3.6.5.9.6.4.2.7.2,1.1.2h0Z"/>
+          <path class="st13" d="M387.1,1059.5c.6,0,1.1.1,1.7.3s1,.6,1.3,1,.7.9.9,1.5c.2.6.3,1.2.3,1.9s-.1,1.3-.3,1.9-.5,1.1-.9,1.6-.9.8-1.4,1.1c-.5.3-1.2.4-1.9.4s-1.3-.1-1.9-.4c-.6-.3-1.1-.7-1.5-1.2-.4-.6-.8-1.3-1-2.2s-.4-2-.4-3.3.1-2.1.3-3.1c.2-1,.5-1.8.9-2.5s.9-1.3,1.5-1.7c.6-.4,1.4-.6,2.2-.6s1.1,0,1.5.3.8.4,1.2.7c.3.3.6.7.8,1.1.2.4.4.9.4,1.4h-1.6c-.2-.6-.4-1.1-.8-1.4s-.9-.5-1.5-.5c-1,0-1.9.5-2.4,1.4s-.9,2.2-.9,3.8h.4c.1-.2.3-.3.5-.5.2-.2.4-.3.7-.5s.5-.2.9-.3c.3,0,.7-.1,1.1-.1h0ZM386.8,1067.7c.4,0,.8,0,1.1-.2s.6-.3.9-.6c.2-.3.5-.6.6-1,.1-.4.2-.9.2-1.4s0-1-.2-1.4c-.1-.4-.4-.7-.6-1-.3-.3-.6-.5-.9-.6s-.7-.2-1.1-.2-.8,0-1.1.2-.6.3-.9.6c-.2.3-.5.6-.6,1s-.2.8-.2,1.4,0,1,.2,1.4c.1.4.4.8.6,1,.3.3.6.5.9.6.4.2.7.2,1.1.2h0Z"/>
+        </g>
+      </g>
+    </g>
+    <g id="DIMENSION5">
+      <g id="LINE754">
+        <line class="st7" x1="68.6" y1="1073.5" x2="249.7" y2="1073.5"/>
+      </g>
+      <g id="LINE755">
+        <line class="st7" x1="249.7" y1="1073.5" x2="236.9" y2="1076.9"/>
+      </g>
+      <g id="LINE756">
+        <line class="st7" x1="249.7" y1="1073.5" x2="236.9" y2="1070.1"/>
+      </g>
+      <g id="LINE757">
+        <line class="st7" x1="249.7" y1="1036.3" x2="249.7" y2="1083.1"/>
+      </g>
+      <g id="LINE758">
+        <line class="st7" x1="249.7" y1="1073.5" x2="249.7" y2="1036.3"/>
+      </g>
+      <g id="LINE759">
+        <line class="st7" x1="68.6" y1="1073.5" x2="81.3" y2="1070.1"/>
+      </g>
+      <g id="LINE760">
+        <line class="st7" x1="68.6" y1="1073.5" x2="81.3" y2="1076.9"/>
+      </g>
+      <g id="LINE761">
+        <line class="st7" x1="68.6" y1="1036.3" x2="68.6" y2="1083.1"/>
+      </g>
+      <g id="LINE762">
+        <line class="st7" x1="68.6" y1="1073.5" x2="68.6" y2="1036.3"/>
+      </g>
+      <g id="MTEXT20">
+        <g>
+          <path class="st13" d="M140.5,1056.6c.2-.5.6-1,.9-1.3.4-.4.8-.6,1.3-.8s1.1-.3,1.6-.3,1.2,0,1.8.3c.5.2,1,.5,1.3.9.4.4.6.8.9,1.4.2.6.3,1.2.3,1.9s0,1.1-.2,1.6-.4,1-.7,1.4c-.3.4-.7.9-1.1,1.3-.4.4-.9.9-1.4,1.4l-2.8,2.6v.4h6.5v1.6h-8.9v-2l3.9-3.6c.5-.5,1-.9,1.4-1.4s.7-.8.9-1.2c.2-.4.4-.7.5-1.1s.2-.8.2-1.2c0-.9-.2-1.6-.7-2.1s-1.1-.7-1.9-.7-1.3.2-1.8.7c-.5.4-.8,1.1-.9,2h-1.6c0-.7.2-1.3.4-1.9h0Z"/>
+          <path class="st13" d="M151.3,1069v-2.4h1.9v2.8l-1.1,2h-1.1l1.1-2v-.3h-.9,0Z"/>
+          <path class="st13" d="M163.1,1061.5c.2,0,.4.2.7.4s.5.4.7.7c.2.3.4.6.5,1,.1.4.2.8.2,1.3s-.1,1.2-.3,1.7-.5,1-.9,1.3-.9.7-1.5.9c-.6.2-1.2.3-1.9.3s-1.4-.1-1.9-.3-1.1-.5-1.5-.9c-.4-.4-.7-.8-.9-1.3s-.3-1.1-.3-1.7,0-.9.2-1.3c.1-.4.3-.7.5-1,.2-.3.4-.5.7-.7.2-.2.5-.3.7-.4v-.4c-.2,0-.4-.2-.6-.4s-.4-.4-.5-.7-.3-.6-.4-.9c-.1-.3-.2-.7-.2-1.1,0-.6.1-1.1.3-1.6s.5-.9.9-1.2.8-.6,1.4-.8c.5-.2,1.1-.3,1.8-.3s1.2,0,1.8.3c.5.2,1,.4,1.4.8.4.3.7.8.9,1.2.2.5.3,1,.3,1.6s0,.8-.2,1.1-.2.6-.4.9c-.2.3-.3.5-.5.7s-.4.3-.5.4v.4h0ZM160.4,1067.7c1,0,1.7-.2,2.3-.8.6-.5.8-1.2.8-2s-.3-1.5-.8-2-1.3-.7-2.3-.7-1.7.2-2.3.7c-.6.5-.8,1.2-.8,2s.3,1.5.8,2c.6.5,1.3.8,2.3.8ZM160.4,1055.8c-.4,0-.7,0-1.1.2-.3,0-.6.3-.9.5s-.4.4-.6.8-.2.6-.2,1,0,.7.2,1,.3.6.6.8.5.4.9.5c.3,0,.7.2,1.1.2s.7,0,1.1-.2c.3,0,.6-.3.9-.5s.4-.5.6-.8c.1-.3.2-.6.2-1s0-.7-.2-1-.3-.6-.6-.8-.5-.3-.9-.5c-.3,0-.7-.2-1.1-.2Z"/>
+          <path class="st13" d="M176.7,1064v1.6h-1.8v3.4h-1.6v-3.4h-6.5v-2l5.8-9.1h2.3v9.5h1.8ZM173.3,1064v-7.3h-.4l-4.4,6.9v.4h4.8Z"/>
+        </g>
+      </g>
+    </g>
+    <g id="DIMENSION6">
+      <g id="LINE763">
+        <line class="st7" x1="22.3" y1="758" x2="22.3" y2="1009.4"/>
+      </g>
+      <g id="LINE764">
+        <line class="st7" x1="22.3" y1="1009.4" x2="18.9" y2="996.6"/>
+      </g>
+      <g id="LINE765">
+        <line class="st7" x1="22.3" y1="1009.4" x2="25.7" y2="996.6"/>
+      </g>
+      <g id="LINE766">
+        <line class="st7" x1="50.6" y1="1009.4" x2="12.7" y2="1009.4"/>
+      </g>
+      <g id="LINE767">
+        <line class="st7" x1="22.3" y1="1009.4" x2="50.6" y2="1009.4"/>
+      </g>
+      <g id="LINE768">
+        <line class="st7" x1="22.3" y1="758" x2="25.7" y2="770.8"/>
+      </g>
+      <g id="LINE769">
+        <line class="st7" x1="22.3" y1="758" x2="18.9" y2="770.8"/>
+      </g>
+      <g id="LINE770">
+        <line class="st7" x1="50.7" y1="758" x2="12.7" y2="758"/>
+      </g>
+      <g id="LINE771">
+        <line class="st7" x1="22.3" y1="758" x2="50.7" y2="758"/>
+      </g>
+      <g id="MTEXT21">
+        <g>
+          <path class="st13" d="M3.3,893.9h2l3.2,3.2h.4c0-.5.1-1.1.3-1.5.2-.5.5-.9.9-1.2.4-.3.8-.6,1.4-.8s1.2-.3,1.9-.3,1.4.1,2,.3,1.1.5,1.5,1c.4.4.7.9.9,1.5.2.6.3,1.2.3,1.8s-.1,1.3-.3,1.8-.5,1-.9,1.4c-.4.4-.8.7-1.4.9s-1.1.4-1.7.4v-1.6c.4,0,.8-.1,1.1-.3s.6-.4.9-.6.4-.6.5-.9c.1-.3.2-.7.2-1.1,0-.9-.3-1.6-.8-2.2-.6-.5-1.3-.8-2.3-.8s-1.7.2-2.3.8c-.6.5-.8,1.2-.8,2.2s0,.8.1,1.1h-1.9l-3.2-3.2h-.4v5.7h-1.6v-7.6h0Z"/>
+          <path class="st13" d="M17.8,891.3h-2.4v-1.9h2.8l2,1v1l-2-1h-.4v.9Z"/>
+          <path class="st13" d="M12.7,883c0,.6-.1,1.2-.4,1.7-.2.5-.6,1-1,1.3-.4.4-.9.7-1.5.9-.6.2-1.2.3-1.9.3s-1.3,0-1.9-.3c-.6-.2-1.1-.5-1.6-.9-.5-.4-.8-.8-1.1-1.4-.3-.5-.4-1.2-.4-1.9s.1-1.3.4-1.9c.3-.6.7-1.1,1.2-1.5.6-.4,1.3-.8,2.2-1s2-.3,3.3-.3,2.1,0,3.1.3c1,.2,1.8.5,2.5.9.7.4,1.3.9,1.7,1.5.4.6.6,1.4.6,2.2s0,1.1-.3,1.5-.4.8-.7,1.2-.7.6-1.1.8-.9.3-1.4.4v-1.6c.6-.2,1.1-.4,1.4-.8.3-.4.5-.9.5-1.5,0-1-.5-1.9-1.4-2.4s-2.2-.9-3.8-.9v.4c.1.1.3.3.5.5.2.2.3.4.5.7s.2.5.3.9c0,.3.1.7.1,1.1h0ZM4.6,882.7c0,.4,0,.8.2,1.1.1.3.3.6.6.9s.6.5,1,.6c.4.1.9.2,1.4.2s1,0,1.4-.2c.4-.2.7-.3,1-.6.3-.2.5-.6.6-.9s.2-.7.2-1.1,0-.8-.2-1.1c-.1-.3-.3-.6-.6-.9-.3-.2-.6-.5-1-.6s-.9-.2-1.4-.2-1,0-1.4.2c-.4.2-.8.3-1,.6-.3.3-.5.6-.6.9s-.2.7-.2,1.1h0Z"/>
+          <path class="st13" d="M12.8,866.3h1.6v1.8h3.4v1.6h-3.4v6.5h-2l-9.1-5.8v-2.3h9.5s0-1.8,0-1.8ZM12.8,869.7h-7.3v.4l6.9,4.4h.4v-4.8h0Z"/>
+        </g>
+      </g>
+    </g>
+    <g id="DIMENSION7">
+      <g id="LINE772">
+        <line class="st7" x1="22.3" y1="635" x2="22.3" y2="750"/>
+      </g>
+      <g id="LINE773">
+        <line class="st7" x1="22.3" y1="750" x2="18.9" y2="737.2"/>
+      </g>
+      <g id="LINE774">
+        <line class="st7" x1="22.3" y1="750" x2="25.7" y2="737.2"/>
+      </g>
+      <g id="LINE775">
+        <line class="st7" x1="50.7" y1="750" x2="12.7" y2="750"/>
+      </g>
+      <g id="LINE776">
+        <line class="st7" x1="22.3" y1="750" x2="50.7" y2="750"/>
+      </g>
+      <g id="LINE777">
+        <line class="st7" x1="22.3" y1="635" x2="25.7" y2="647.8"/>
+      </g>
+      <g id="LINE778">
+        <line class="st7" x1="22.3" y1="635" x2="18.9" y2="647.8"/>
+      </g>
+      <g id="LINE779">
+        <line class="st7" x1="50.5" y1="635" x2="12.7" y2="635"/>
+      </g>
+      <g id="LINE780">
+        <line class="st7" x1="22.3" y1="635" x2="50.5" y2="635"/>
+      </g>
+      <g id="MTEXT22">
+        <g>
+          <path class="st13" d="M16.2,705.2v-3.1H5.2v.3l2.1,2.8h-1.9l-2-2.8v-2h12.9v-2.9h1.6v7.6h-1.6Z"/>
+          <path class="st13" d="M17.8,695.4h-2.4v-1.9h2.8l2,1v1l-2-1h-.4v.9h0Z"/>
+          <path class="st13" d="M10.3,683.7c0-.2.2-.4.4-.7.2-.2.4-.5.7-.7.3-.2.6-.4,1-.5.4-.1.8-.2,1.3-.2s1.2.1,1.7.3c.5.2,1,.5,1.3,1,.4.4.7.9.9,1.5.2.6.3,1.2.3,2s-.1,1.4-.3,2-.5,1.1-.9,1.5c-.4.4-.8.7-1.3,1-.5.2-1.1.3-1.7.3s-.9,0-1.3-.2c-.4-.1-.7-.3-1-.5-.3-.2-.5-.4-.7-.7-.2-.2-.3-.5-.4-.7h-.4c0,.2-.2.4-.4.5s-.4.4-.6.5c-.3.2-.6.3-.9.4-.3.1-.7.2-1.1.2-.6,0-1.1-.1-1.6-.3s-.9-.5-1.2-.9c-.3-.4-.6-.8-.8-1.4-.2-.5-.3-1.1-.3-1.8s0-1.2.3-1.8.5-1,.8-1.4.8-.7,1.2-.9c.5-.2,1-.3,1.6-.3s.8,0,1.1.2.6.2.9.4c.3.2.5.3.6.5s.3.4.4.5h.4ZM4.5,686.4c0,.4,0,.7.2,1.1,0,.3.3.6.5.9s.4.5.8.6.6.2,1,.2.7,0,1-.2c.3-.1.6-.3.8-.6s.4-.5.5-.9c.1-.3.2-.7.2-1.1s0-.7-.2-1c-.1-.3-.3-.6-.5-.9s-.5-.4-.8-.6c-.3-.1-.6-.2-1-.2s-.7,0-1,.2c-.3.1-.6.3-.8.6s-.3.5-.5.9-.2.7-.2,1ZM16.4,686.4c0-1-.2-1.7-.8-2.3-.5-.5-1.2-.8-2-.8s-1.5.3-2,.8c-.5.5-.7,1.3-.7,2.3s.2,1.7.7,2.3c.5.5,1.2.8,2,.8s1.5-.3,2-.8c.5-.5.8-1.3.8-2.3Z"/>
+        </g>
+      </g>
+    </g>
+    <g id="DIMENSION8">
+      <g id="LINE781">
+        <line class="st7" x1="22.3" y1="507.9" x2="22.3" y2="599.9"/>
+      </g>
+      <g id="LINE782">
+        <line class="st7" x1="22.3" y1="599.9" x2="18.9" y2="587.1"/>
+      </g>
+      <g id="LINE783">
+        <line class="st7" x1="22.3" y1="599.9" x2="25.7" y2="587.1"/>
+      </g>
+      <g id="LINE784">
+        <line class="st7" x1="50.6" y1="599.9" x2="12.7" y2="599.9"/>
+      </g>
+      <g id="LINE785">
+        <line class="st7" x1="22.3" y1="599.9" x2="50.6" y2="599.9"/>
+      </g>
+      <g id="LINE786">
+        <line class="st7" x1="22.3" y1="507.9" x2="25.7" y2="520.7"/>
+      </g>
+      <g id="LINE787">
+        <line class="st7" x1="22.3" y1="507.9" x2="18.9" y2="520.7"/>
+      </g>
+      <g id="LINE788">
+        <line class="st7" x1="50.7" y1="507.9" x2="12.7" y2="507.9"/>
+      </g>
+      <g id="LINE789">
+        <line class="st7" x1="22.3" y1="507.9" x2="50.7" y2="507.9"/>
+      </g>
+      <g id="MTEXT23">
+        <g>
+          <path class="st13" d="M16.2,572.2v-3.1H5.2v.3l2.1,2.8h-1.9l-2-2.8v-2h12.9v-2.9h1.6v7.6h-1.6Z"/>
+          <path class="st13" d="M17.8,562.5h-2.4v-1.9h2.8l2,1v1l-2-1h-.4v.9h0Z"/>
+          <path class="st13" d="M12.8,548.8h1.6v1.8h3.4v1.6h-3.4v6.5h-2l-9.1-5.8v-2.3h9.5s0-1.8,0-1.8ZM12.8,552.2h-7.3v.4l6.9,4.4h.4v-4.8h0Z"/>
+          <path class="st13" d="M12.8,537.4h1.6v1.8h3.4v1.6h-3.4v6.5h-2l-9.1-5.8v-2.3h9.5s0-1.8,0-1.8ZM12.8,540.8h-7.3v.4l6.9,4.4h.4v-4.8h0Z"/>
+        </g>
+      </g>
+    </g>
+    <g id="DIMENSION9">
+      <g id="LINE790">
+        <line class="st7" x1="22.3" y1="222.4" x2="22.3" y2="500"/>
+      </g>
+      <g id="LINE791">
+        <line class="st7" x1="22.3" y1="500" x2="18.9" y2="487.2"/>
+      </g>
+      <g id="LINE792">
+        <line class="st7" x1="22.3" y1="500" x2="25.7" y2="487.2"/>
+      </g>
+      <g id="LINE793">
+        <line class="st7" x1="50.7" y1="500" x2="12.7" y2="500"/>
+      </g>
+      <g id="LINE794">
+        <line class="st7" x1="22.3" y1="500" x2="50.7" y2="500"/>
+      </g>
+      <g id="LINE795">
+        <line class="st7" x1="22.3" y1="222.4" x2="25.7" y2="235.2"/>
+      </g>
+      <g id="LINE796">
+        <line class="st7" x1="22.3" y1="222.4" x2="18.9" y2="235.2"/>
+      </g>
+      <g id="LINE797">
+        <line class="st7" x1="50.6" y1="222.4" x2="12.7" y2="222.4"/>
+      </g>
+      <g id="LINE798">
+        <line class="st7" x1="22.3" y1="222.4" x2="50.6" y2="222.4"/>
+      </g>
+      <g id="MTEXT24">
+        <g>
+          <path class="st13" d="M12.8,370.3h1.6v1.8h3.4v1.6h-3.4v6.5h-2l-9.1-5.8v-2.3h9.5v-1.8h0ZM12.8,373.6h-7.3v.4l6.9,4.4h.4v-4.8Z"/>
+          <path class="st13" d="M17.8,368.2h-2.4v-1.9h2.8l2,1v1l-2-1h-.4v.9h0Z"/>
+          <path class="st13" d="M3.3,355.8h2l3.2,3.2h.4c0-.5.1-1.1.3-1.5s.5-.9.9-1.2.8-.6,1.4-.8,1.2-.3,1.9-.3,1.4.1,2,.4,1.1.5,1.5,1c.4.4.7.9.9,1.5.2.6.3,1.2.3,1.9s-.1,1.3-.3,1.8-.5,1-.9,1.4c-.4.4-.8.7-1.4.9s-1.1.4-1.7.4v-1.6c.4,0,.8-.1,1.1-.3.3-.2.6-.4.9-.6s.4-.6.5-.9c.1-.3.2-.7.2-1.1,0-.9-.3-1.6-.8-2.2-.6-.5-1.3-.8-2.3-.8s-1.7.2-2.3.8c-.6.5-.8,1.2-.8,2.2s0,.8.1,1.1h-1.9l-3.2-3.2h-.4v5.7h-1.6v-7.6h0Z"/>
+          <path class="st13" d="M12.8,343.6h1.6v1.8h3.4v1.6h-3.4v6.5h-2l-9.1-5.8v-2.3h9.5v-1.8h0ZM12.8,347h-7.3v.4l6.9,4.4h.4v-4.8Z"/>
+        </g>
+      </g>
+    </g>
+    <g id="DIMENSION10">
+      <g id="LINE799">
+        <line class="st7" x1="68.6" y1="22.3" x2="249.7" y2="22.3"/>
+      </g>
+      <g id="LINE800">
+        <line class="st7" x1="249.7" y1="22.3" x2="236.9" y2="25.7"/>
+      </g>
+      <g id="LINE801">
+        <line class="st7" x1="249.7" y1="22.3" x2="236.9" y2="18.9"/>
+      </g>
+      <g id="LINE802">
+        <line class="st7" x1="249.7" y1="35.8" x2="249.7" y2="12.7"/>
+      </g>
+      <g id="LINE803">
+        <line class="st7" x1="249.7" y1="22.3" x2="249.7" y2="35.8"/>
+      </g>
+      <g id="LINE804">
+        <line class="st7" x1="68.6" y1="22.3" x2="81.3" y2="18.9"/>
+      </g>
+      <g id="LINE805">
+        <line class="st7" x1="68.6" y1="22.3" x2="81.3" y2="25.7"/>
+      </g>
+      <g id="LINE806">
+        <line class="st7" x1="68.6" y1="35.9" x2="68.6" y2="12.7"/>
+      </g>
+      <g id="LINE807">
+        <line class="st7" x1="68.6" y1="22.3" x2="68.6" y2="35.9"/>
+      </g>
+      <g id="MTEXT25">
+        <g>
+          <path class="st13" d="M140.5,5.4c.2-.5.6-1,.9-1.3.4-.4.8-.6,1.3-.8.5-.2,1.1-.3,1.6-.3s1.2,0,1.8.3c.5.2,1,.5,1.3.9.4.4.6.8.9,1.4.2.6.3,1.2.3,1.9s0,1.1-.2,1.6-.4,1-.7,1.4-.7.9-1.1,1.3c-.4.4-.9.9-1.4,1.4l-2.8,2.6v.4h6.5v1.6h-8.9v-2l3.9-3.6c.5-.5,1-.9,1.4-1.4s.7-.8.9-1.2c.2-.4.4-.7.5-1.1s.2-.8.2-1.2c0-.9-.2-1.6-.7-2.1s-1.1-.7-1.9-.7-1.3.2-1.8.7c-.5.4-.8,1.1-.9,2h-1.6c0-.7.2-1.3.4-1.9h0Z"/>
+          <path class="st13" d="M151.3,17.8v-2.4h1.9v2.8l-1.1,2h-1.1l1.1-2v-.4h-.9,0Z"/>
+          <path class="st13" d="M163.1,10.3c.2,0,.4.2.7.4s.5.4.7.7c.2.3.4.6.5,1,.1.4.2.8.2,1.3s-.1,1.2-.3,1.7c-.2.5-.5,1-.9,1.3s-.9.7-1.5.9c-.6.2-1.2.3-1.9.3s-1.4-.1-1.9-.3-1.1-.5-1.5-.9c-.4-.4-.7-.8-.9-1.3s-.3-1.1-.3-1.7,0-.9.2-1.3c.1-.4.3-.7.5-1,.2-.3.4-.5.7-.7.2-.2.5-.3.7-.4v-.4c-.2,0-.4-.2-.6-.4s-.4-.4-.5-.6c-.2-.3-.3-.6-.4-.9-.1-.3-.2-.7-.2-1.1,0-.6.1-1.1.3-1.6s.5-.9.9-1.2c.4-.3.8-.6,1.4-.8.5-.2,1.1-.3,1.8-.3s1.2,0,1.8.3,1,.5,1.4.8c.4.3.7.8.9,1.2.2.5.3,1,.3,1.6s0,.8-.2,1.1-.2.6-.4.9c-.2.3-.3.5-.5.6s-.4.3-.5.4v.4h0ZM160.4,16.4c1,0,1.7-.2,2.3-.8.6-.5.8-1.2.8-2s-.3-1.5-.8-2c-.6-.5-1.3-.7-2.3-.7s-1.7.2-2.3.7c-.6.5-.8,1.2-.8,2s.3,1.5.8,2c.6.5,1.3.8,2.3.8ZM160.4,4.5c-.4,0-.7,0-1.1.2-.3,0-.6.3-.9.5s-.4.4-.6.8-.2.6-.2,1,0,.7.2,1c.1.3.3.6.6.8s.5.4.9.5c.3.1.7.2,1.1.2s.7,0,1.1-.2c.3-.1.6-.3.9-.5s.4-.5.6-.8c.1-.3.2-.6.2-1s0-.7-.2-1c-.1-.3-.3-.6-.6-.8s-.5-.3-.9-.5c-.3,0-.7-.2-1.1-.2Z"/>
+          <path class="st13" d="M176.7,12.8v1.6h-1.8v3.4h-1.6v-3.4h-6.5v-2l5.8-9.1h2.3v9.5h1.8ZM173.3,12.8v-7.3h-.4l-4.4,6.9v.4h4.8Z"/>
+        </g>
+      </g>
+    </g>
+    <g id="DIMENSION11">
+      <g id="LINE808">
+        <line class="st7" x1="257.6" y1="22.3" x2="491.4" y2="22.3"/>
+      </g>
+      <g id="LINE809">
+        <line class="st7" x1="491.4" y1="22.3" x2="478.7" y2="25.7"/>
+      </g>
+      <g id="LINE810">
+        <line class="st7" x1="491.4" y1="22.3" x2="478.7" y2="18.9"/>
+      </g>
+      <g id="LINE811">
+        <line class="st7" x1="491.4" y1="36.3" x2="491.4" y2="12.7"/>
+      </g>
+      <g id="LINE812">
+        <line class="st7" x1="491.4" y1="22.3" x2="491.4" y2="36.3"/>
+      </g>
+      <g id="LINE813">
+        <line class="st7" x1="257.6" y1="22.3" x2="270.4" y2="18.9"/>
+      </g>
+      <g id="LINE814">
+        <line class="st7" x1="257.6" y1="22.3" x2="270.4" y2="25.7"/>
+      </g>
+      <g id="LINE815">
+        <line class="st7" x1="257.6" y1="35.8" x2="257.6" y2="12.7"/>
+      </g>
+      <g id="LINE816">
+        <line class="st7" x1="257.6" y1="22.3" x2="257.6" y2="35.8"/>
+      </g>
+      <g id="MTEXT26">
+        <g>
+          <path class="st13" d="M364.4,3.3v2l-3.2,3.2v.4c.5,0,1.1.1,1.5.3s.9.5,1.2.9.6.8.8,1.4.3,1.2.3,1.9-.1,1.4-.4,2-.5,1.1-1,1.5-.9.7-1.5.9c-.6.2-1.2.3-1.9.3s-1.3-.1-1.8-.3-1-.5-1.4-.9c-.4-.4-.7-.8-.9-1.4s-.4-1.1-.4-1.7h1.6c0,.4.1.8.3,1.1.2.3.4.6.6.9s.6.4.9.5c.3.1.7.2,1.1.2.9,0,1.6-.3,2.2-.8.5-.6.8-1.3.8-2.3s-.2-1.7-.8-2.3c-.5-.6-1.2-.8-2.2-.8s-.8,0-1.1.1v-1.9l3.2-3.2v-.4h-5.7v-1.6h7.7Z"/>
+          <path class="st13" d="M367.1,17.8v-2.4h1.9v2.8l-1,2h-1l1-2v-.4h-.9,0Z"/>
+          <path class="st13" d="M376,8.3c.6,0,1.1.1,1.7.4s1,.6,1.3,1,.7.9.9,1.5c.2.6.3,1.2.3,1.9s-.1,1.3-.3,1.9-.5,1.1-.9,1.6c-.4.5-.9.8-1.4,1.1s-1.2.4-1.9.4-1.3-.1-1.9-.4c-.6-.3-1.1-.7-1.5-1.2-.4-.6-.8-1.3-1-2.2s-.4-2-.4-3.3.1-2.1.3-3.1c.2-1,.5-1.8.9-2.5s.9-1.3,1.5-1.7c.6-.4,1.4-.6,2.2-.6s1.1,0,1.5.3.8.4,1.2.7c.3.3.6.7.8,1.1s.4.9.4,1.4h-1.6c-.2-.6-.4-1.1-.8-1.4s-.9-.5-1.5-.5c-1,0-1.9.5-2.4,1.4s-.9,2.2-.9,3.8h.4c.1-.1.3-.3.5-.5.2-.2.4-.3.7-.5s.5-.2.9-.3c.3,0,.7-.1,1.1-.1h0ZM375.8,16.4c.4,0,.8,0,1.1-.2s.6-.4.9-.6c.2-.3.5-.6.6-1,.1-.4.2-.9.2-1.4s0-1-.2-1.4c-.1-.4-.4-.7-.6-1-.3-.3-.6-.5-.9-.6s-.7-.2-1.1-.2-.8,0-1.1.2-.6.3-.9.6c-.2.3-.5.6-.6,1s-.2.9-.2,1.4,0,1,.2,1.4c.1.4.4.8.6,1,.3.3.6.5.9.6.4.1.7.2,1.1.2h0Z"/>
+          <path class="st13" d="M387.1,8.3c.6,0,1.1.1,1.7.4s1,.6,1.3,1,.7.9.9,1.5c.2.6.3,1.2.3,1.9s-.1,1.3-.3,1.9-.5,1.1-.9,1.6c-.4.5-.9.8-1.4,1.1s-1.2.4-1.9.4-1.3-.1-1.9-.4c-.6-.3-1.1-.7-1.5-1.2-.4-.6-.8-1.3-1-2.2s-.4-2-.4-3.3.1-2.1.3-3.1c.2-1,.5-1.8.9-2.5s.9-1.3,1.5-1.7c.6-.4,1.4-.6,2.2-.6s1.1,0,1.5.3.8.4,1.2.7c.3.3.6.7.8,1.1s.4.9.4,1.4h-1.6c-.2-.6-.4-1.1-.8-1.4s-.9-.5-1.5-.5c-1,0-1.9.5-2.4,1.4s-.9,2.2-.9,3.8h.4c.1-.1.3-.3.5-.5.2-.2.4-.3.7-.5s.5-.2.9-.3c.3,0,.7-.1,1.1-.1h0ZM386.8,16.4c.4,0,.8,0,1.1-.2s.6-.4.9-.6c.2-.3.5-.6.6-1,.1-.4.2-.9.2-1.4s0-1-.2-1.4c-.1-.4-.4-.7-.6-1-.3-.3-.6-.5-.9-.6s-.7-.2-1.1-.2-.8,0-1.1.2-.6.3-.9.6c-.2.3-.5.6-.6,1s-.2.9-.2,1.4,0,1,.2,1.4c.1.4.4.8.6,1,.3.3.6.5.9.6.4.1.7.2,1.1.2h0Z"/>
+        </g>
+      </g>
+    </g>
+    <g id="DIMENSION12">
+      <g id="LINE817">
+        <line class="st7" x1="576.4" y1="480.8" x2="576.4" y2="222.4"/>
+      </g>
+      <g id="LINE818">
+        <line class="st7" x1="576.4" y1="222.4" x2="579.8" y2="235.2"/>
+      </g>
+      <g id="LINE819">
+        <line class="st7" x1="576.4" y1="222.4" x2="573" y2="235.2"/>
+      </g>
+      <g id="LINE820">
+        <line class="st7" x1="509.4" y1="222.4" x2="586" y2="222.4"/>
+      </g>
+      <g id="LINE821">
+        <line class="st7" x1="576.4" y1="222.4" x2="509.4" y2="222.4"/>
+      </g>
+      <g id="LINE822">
+        <line class="st7" x1="576.4" y1="480.8" x2="573" y2="468"/>
+      </g>
+      <g id="LINE823">
+        <line class="st7" x1="576.4" y1="480.8" x2="579.8" y2="468"/>
+      </g>
+      <g id="LINE824">
+        <line class="st7" x1="509.4" y1="480.8" x2="586" y2="480.8"/>
+      </g>
+      <g id="LINE825">
+        <line class="st7" x1="576.4" y1="480.8" x2="509.4" y2="480.8"/>
+      </g>
+      <g id="MTEXT27">
+        <g>
+          <path class="st13" d="M566.9,361h1.6v1.8h3.4v1.6h-3.4v6.5h-2l-9.1-5.8v-2.3h9.5v-1.8h0ZM566.9,364.4h-7.3v.4l6.9,4.4h.4v-4.8h0Z"/>
+          <path class="st13" d="M571.9,359h-2.4v-1.9h2.8l2,1v1l-2-1h-.3v.9h0Z"/>
+          <path class="st13" d="M557.1,350.4c0-.7.2-1.3.5-1.9s.8-1.1,1.4-1.5,1.4-.8,2.4-1c1-.2,2.1-.4,3.4-.4s2.5.1,3.4.4c1,.2,1.7.6,2.3,1,.6.4,1.1.9,1.4,1.5s.5,1.2.5,1.9-.2,1.3-.5,1.9c-.3.6-.8,1.1-1.4,1.5s-1.4.8-2.3,1c-1,.2-2.1.4-3.4.4s-2.4-.1-3.4-.4c-1-.2-1.7-.6-2.4-1s-1.1-.9-1.4-1.5c-.3-.6-.5-1.2-.5-1.9ZM570.5,350.4c0-.5-.1-1-.4-1.4s-.7-.7-1.2-1c-.5-.3-1.1-.5-1.9-.6-.7-.1-1.5-.2-2.4-.2s-1.7,0-2.5.2c-.7.1-1.4.3-1.9.6-.5.3-.9.6-1.2,1s-.4.9-.4,1.4.1,1,.4,1.4c.3.4.7.7,1.2,1s1.1.5,1.9.6c.7.1,1.5.2,2.5.2s1.7,0,2.4-.2c.7-.1,1.3-.3,1.9-.6.5-.3.9-.6,1.2-1,.3-.4.4-.9.4-1.4Z"/>
+          <path class="st13" d="M562.1,338.6c0-.7.1-1.2.4-1.8s.6-1,1-1.3c.4-.4,1-.6,1.5-.8s1.2-.3,1.9-.3,1.5.1,2.1.3,1.2.5,1.6.9c.5.4.8.9,1,1.4.2.5.4,1.2.4,1.8s-.1,1.4-.3,1.9c-.2.5-.5,1-.9,1.4-.4.4-.8.7-1.4.9-.5.2-1.1.3-1.7.4v-1.6c.9-.1,1.6-.4,2-.9.5-.5.7-1.1.7-2s-.3-1.6-.9-2.1c-.6-.5-1.5-.8-2.5-.8s-1,0-1.4.2-.8.3-1.1.6-.5.5-.7.9-.2.8-.2,1.2c0,1.2.5,2,1.4,2.6v1.6l-7.7-.6v-7.5h1.6v6.1l4.2.3v-.4c-.3-.3-.5-.6-.8-1-.2-.4-.3-.9-.3-1.5h0Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
