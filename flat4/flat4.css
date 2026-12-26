@@ -17,6 +17,14 @@ select{font:inherit;background:#fffaf0;color:inherit;padding:12px;border:1px sol
 .readout b{font:normal 28px Georgia,serif}.readout a{font-size:14px;color:#f5d6a0}
 .viz-controls{gap:7px}.btn{font-size:14px}
 aside p{font-size:14px;margin:0}#tip{position:fixed;z-index:5;pointer-events:none;color:white;background:#193d33;padding:8px 13px;border-radius:7px;font-size:14px;max-width:285px}
+.revision{border-top:1px solid #26483933;margin-top:22px;padding:32px 0}
+.revision h2{font-size:clamp(30px,4vw,49px)}
+.revision p{max-width:60em}
+.revision .pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(345px,100%),1fr));gap:18px}
+.revision figure{margin:0;padding:16px;background:#fffcf6;border-radius:14px}
+.revision figcaption{font-size:17px;font-weight:600;margin-bottom:12px}
+.revision svg{width:100%;height:auto;display:block;pointer-events:none}
+.revision .actions{margin-top:22px}
 .study .map{height:440px}.study .part{pointer-events:none}
 .study .asset.active>g>*:first-child{stroke:#b55320}
 .study section{background:#fffcf6}.study .value{margin-top:12px;text-align:center;font-size:30px;font-family:Georgia,serif}
