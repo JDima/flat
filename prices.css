@@ -127,3 +127,34 @@ header a.prices-tab:hover,header a.prices-tab[aria-current] {background:#24483d;
   .prices .meter,.prices .listing small{font-size:12px}
   .prices .offer-link{font-size:14px}
 }
+
+/* Navigate from a price or a specific apartment to the site model. */
+.site-tabs{display:flex;align-items:center;gap:12px;white-space:nowrap}
+header .quarter-tab,.prices .lot-map,.offer .lot-location{color:#295c4d;font-weight:600;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#8eac99}
+header .quarter-tab{font-size:15px}
+.offer .lot-location{display:inline-block;font-size:14px;margin-top:11px}
+.prices .lot-map{display:block;width:fit-content;font-size:13px;margin:2px 0 0 54px}
+.prices th:has(.lot-map) .model-link span{margin-bottom:-18px}
+header .quarter-tab:hover,.offer .lot-location:hover{color:#914221}
+@media(max-width:1180px){
+  header:has(.site-tabs) nav:before{display:none}
+  header:has(.site-tabs) nav a{padding:6px 9px;font-size:14px}
+}
+@media(max-width:1120px){.prices .lot-map{margin-left:48px}}
+@media(max-width:975px){
+  header:has(.site-tabs){display:grid;grid-template-columns:1fr auto;gap:12px;padding:12px 0}
+  header:has(.site-tabs) nav{grid-row:2;grid-column:1/-1;width:100%;gap:4px}
+  header:has(.site-tabs) nav a{flex:1;text-align:center;padding:6px 0}
+  .prices .lot-map{margin-left:44px}
+}
+@media(max-width:480px){
+  .site-tabs{gap:10px}
+  header .quarter-tab,.offer .lot-location{font-size:13px}
+  header a.prices-tab{font-size:13px;padding:5px 12px}
+}
+@media(max-width:360px){
+  .site-tabs{gap:7px}
+  header:has(.site-tabs) nav{gap:2px}
+  header:has(.site-tabs) .brand{font-size:14px;gap:4px}
+  header:has(.site-tabs) .brand svg{width:21px}
+}
