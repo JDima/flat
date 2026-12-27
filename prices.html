@@ -97,6 +97,14 @@
 <td class="meter">404 646 ₽<span>/м²</span></td>
 <td class="listing"><a class="offer-link" href="https://spb.brusnika.ru/flat/69433/" target="_blank" rel="noopener noreferrer" aria-label="Квартира № 346, лот 69433 на сайте Брусники">Квартира № 346 <span aria-hidden="true">↗</span></a><small>Дом 2-1 · секция 5</small></td>
 </tr>
+<tr data-lot="68003" data-flat="68003" data-price="36780000" data-sqm="364519" data-area="100.9">
+<th scope="row"><a class="model-link" href="lot-plans/68003.html"><span>3D</span><b>Три спальни и кладовая</b></a><a class="lot-map" href="complex.html#68003">На макете ЖК ↗</a></th>
+<td class="sq">100,9 м²<small>3 спальни</small></td>
+<td class="level">4 из 10<small>Сдача IV кв. 2028</small></td>
+<td class="amount"><strong>36 780 000 ₽</strong><small><s>43 790 000 ₽</s></small></td>
+<td class="meter">364 519 ₽<span>/м²</span></td>
+<td class="listing"><a class="offer-link" href="https://spb.brusnika.ru/flat/68003/" target="_blank" rel="noopener noreferrer" aria-label="Квартира № 43, лот 68003 на сайте Брусники">Квартира № 43 <span aria-hidden="true">↗</span></a><small>Дом 2-2 · секция 2</small></td>
+</tr>
 <tr data-lot="68011" data-flat="68011" data-price="36870000" data-sqm="365411" data-area="100.9">
 <th scope="row"><a class="model-link" href="lot-plans/68011.html"><span>3D</span><b>Три спальни и кладовая</b></a><a class="lot-map" href="complex.html#68011">На макете ЖК ↗</a></th>
 <td class="sq">100,9 м²<small>3 спальни</small></td>
@@ -122,7 +130,7 @@
 const body=document.querySelector('tbody'), order=document.getElementById('order')
 function sortRows(){
  const key=order.value, sign=key==='area'?-1:1
- const sorted=Array.from(body.rows).sort((a,b)=>sign*(a.dataset[key]-b.dataset[key])||a.dataset.flat-b.dataset.flat)
+ const sorted=Array.from(body.rows).sort((a,b)=>sign*(a.dataset[key]-b.dataset[key])||a.dataset.price-b.dataset.price||a.dataset.flat-b.dataset.flat)
  body.append(...sorted)
 }
 order.addEventListener('change',sortRows)
