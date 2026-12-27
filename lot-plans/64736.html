@@ -64,6 +64,16 @@ button,select{padding:10px 9px;font-size:13px}#room{max-width:100%;min-width:0;f
  #loc{width:115px}#stick{bottom:74px;width:90px;height:90px}#stick i{margin:20px}
 }
 @media(max-width:360px){#mode button{padding-inline:6px}#head{max-width:calc(100% - 161px)}}
+
+#design{display:flex;align-items:center;gap:3px;top:88px;right:22px;padding:4px;font-size:13px;font-weight:600}
+#design a{color:#25473c;border-radius:11px;padding:9px 11px;text-decoration:none}
+#design a:hover{background:#e2ddd0}
+#design a[aria-current]{background:#314b40;color:#fff}
+#design .scheme{text-decoration:underline;text-underline-offset:3px}
+@media(min-width:1120px){#design{top:23px;right:248px}}
+@media(max-width:760px),(pointer:coarse){#design{top:70px;right:10px;font-size:12px}#design a{padding:8px}}
+@media(max-width:365px){#design{font-size:11px;gap:1px}#design a{padding:9px 5px}#passage{font-size:12px;padding:10px 8px}}
+@media(max-height:500px){#design{top:66px}}
 </style></head>
 <body>
 <canvas id="world" aria-label="Интерактивная трёхмерная квартира"></canvas>
@@ -72,7 +82,10 @@ button,select{padding:10px 9px;font-size:13px}#room{max-width:100%;min-width:0;f
 <div class="ui" id="loc"><button id="toggle">План <span>−</span></button><div id="mapbox"><canvas width="600" height="600" id="mini" aria-label="Перейти к точке на плане"></canvas><i id="pin"></i></div></div>
 
 <div id="bottom" class="ui"><a id="start-link" href="../complex.html#64736">← К ЖК</a><button id="help" aria-label="Помощь и экспорт">?</button><button id="reset">К началу</button><span id="hint"></span></div>
-<button id="passage" class="ui"></button>
+<button id="passage" class="ui"></button><nav id="design" class="ui" aria-label="Вариант планировки">
+ <a href="64736.html" aria-current="page">1 спальня</a>
+ <a href="64736-family.html">2 спальни</a>
+ <a class="scheme" href="64736-family.svg" target="_blank" rel="noopener" title="Схема перепланировки">Схема ↗</a></nav>
 <div id="stick" aria-label="Джойстик для прогулки"><i></i></div><div hidden id="notice" class="ui" role="status"></div>
 <dialog id="guide"><h2>Квартира № 204 · 76,2 м²</h2>
 <p>Дом 3-1 · секция 4 · 15 этаж</p>

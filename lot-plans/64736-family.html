@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, noarchive"><title>Квартира № 204 · Две спальни · Прогулка</title>
+<style>
+*{box-sizing:border-box}body{background:#e8e3d8;color:#292d27;font:14px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin:0;overflow:hidden}
+button,select,input{font:inherit;color:inherit;cursor:pointer}button,select{border:none;background:none;padding:10px 15px;border-radius:11px;font-weight:550;transition:background .16s}
+button:hover,select:hover{background:#b89a7626}button:focus-visible,select:focus-visible{outline:2px solid #bd763c}
+[hidden]{display:none!important}
+#world{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}#world:active{cursor:grabbing}
+.ui{position:fixed;background:#fffdf6f2;box-shadow:0 6px 32px #2719081c,0 1px 5px #34231314;backdrop-filter:blur(16px);border:1px solid #fff9;border-radius:17px}
+#head{top:20px;left:22px;display:flex;align-items:center;padding:8px;gap:6px}
+#brand{border-right:1px solid #e4dccf;margin-right:5px;padding:0 18px 0 11px;font-size:12px;letter-spacing:1.9px;font-weight:650}
+#brand span{color:#98724a}
+#room{font-size:15px;max-width:215px}
+#mode{display:flex;top:20px;right:22px;gap:3px;padding:6px}
+button.on,.primary{background:#314b40;color:#fff}
+#loc{bottom:22px;right:22px;width:210px;padding:10px}
+#loc button{font-size:12px;width:100%;text-align:left;display:flex;justify-content:space-between;padding:3px 6px 6px}
+#mapbox{position:relative;background:#e8e2d655;border-radius:10px;overflow:hidden}
+#mapbox canvas{display:block;width:100%;height:auto;cursor:crosshair}
+#pin{position:absolute;width:14px;height:14px;transform-origin:center;border:2px solid white;box-shadow:0 0 0 2px #1e514888;background:#184535;border-radius:50%;pointer-events:none}
+#pin:before{content:'';position:absolute;top:-16px;left:-3px;border-left:8px solid transparent;border-right:8px solid transparent;border-bottom:12px solid #184535}
+#bottom{bottom:22px;left:22px;display:flex;align-items:center;gap:4px;padding:6px;max-width:calc(100% - 285px)}
+#hint{font-size:13px;padding:0 10px}
+#notice{left:50%;bottom:96px;transform:translateX(-50%);padding:10px 16px;text-align:center;pointer-events:none}
+#stick{display:none;position:fixed;bottom:94px;left:23px;border:1px solid #fff9;background:#483d3055;width:108px;height:108px;border-radius:50%;touch-action:none}
+#stick i{display:block;width:48px;height:48px;margin:29px;background:#fffc;border:1px solid white;border-radius:50%}
+dialog{background:#fffcf6;border:0;border-radius:21px;padding:27px;color:inherit;width:min(460px,93vw);box-shadow:0 24px 96px #0003}dialog::backdrop{background:#101a1777}
+dialog h2{margin:0 0 12px;font-family:Georgia,serif;font-weight:500;font-size:29px}dialog p{margin:10px 0;line-height:1.55}
+dialog div{display:flex;justify-content:space-between;align-items:center;margin-top:18px;gap:8px;flex-wrap:wrap}
+#startup{position:fixed;inset:0;display:grid;place-items:center;background:linear-gradient(120deg,#eee7da,#faf6ef);z-index:5}
+#startup section{max-width:min(420px,90vw);text-align:center;padding:22px}
+#startup h1{font:normal 36px Georgia,serif;margin:12px}#startup small{letter-spacing:3px}
+#load{margin-top:20px;color:#62584a}
+@media(pointer:coarse),(max-width:760px){#stick{display:block}#brand,#hint{display:none}#head{left:10px;top:12px;padding:4px;max-width:calc(100% - 176px)}#mode{top:12px;right:10px;padding:4px}
+button,select{padding:10px 9px;font-size:13px}#room{max-width:100%;min-width:0;font-size:13px}#loc{right:10px;bottom:12px;width:145px}#bottom{bottom:12px;left:10px;max-width:calc(100% - 164px)}
+#notice{bottom:226px;width:85%}#loc button{font-size:11px}#walk,#orbit{padding-inline:7px}
+}
+@media(max-height:500px){#loc{width:128px}#stick{bottom:75px}#notice{bottom:58px}}
+#spacing{font:inherit;max-width:175px}
+@media(max-width:850px){#bottom{flex-wrap:wrap}#spacing{font-size:12px;width:100%}#bottom #reset{display:none}#stick{bottom:123px}#hint{display:none}}
+
+#start-link{color:#24483d;padding:8px 11px;text-decoration:none;white-space:nowrap;font-weight:600}
+#passage{left:22px;top:88px;padding:12px 18px;font-size:14px;color:#214236}
+#loc{width:205px}
+#bottom{flex-wrap:wrap}
+#loc[hidden]~#bottom{max-width:calc(100% - 44px)}
+#head select{font-size:14px}
+#guide a,#startup a{color:#275647;text-underline-offset:3px}
+#fallback{padding-top:12px}
+#warning{background:#f6e5d1;padding:9px;border-radius:8px;color:#813a1f;font-size:13px}
+#stick{bottom:83px}
+@media(max-width:900px){#hint{display:none}}
+@media(max-width:760px),(pointer:coarse){
+ #passage{left:10px;top:70px;font-size:13px;padding:10px 12px}
+ #head{max-width:calc(100% - 166px)}
+ #head select{font-size:13px}
+ #loc{width:138px}
+ #bottom{max-width:calc(100% - 160px);gap:1px}
+ #start-link{font-size:13px;padding:8px}
+}
+@media(max-height:500px){
+ #loc{width:115px}#stick{bottom:74px;width:90px;height:90px}#stick i{margin:20px}
+}
+@media(max-width:360px){#mode button{padding-inline:6px}#head{max-width:calc(100% - 161px)}}
+
+#design{display:flex;align-items:center;gap:3px;top:88px;right:22px;padding:4px;font-size:13px;font-weight:600}
+#design a{color:#25473c;border-radius:11px;padding:9px 11px;text-decoration:none}
+#design a:hover{background:#e2ddd0}
+#design a[aria-current]{background:#314b40;color:#fff}
+#design .scheme{text-decoration:underline;text-underline-offset:3px}
+@media(min-width:1120px){#design{top:23px;right:248px}}
+@media(max-width:760px),(pointer:coarse){#design{top:70px;right:10px;font-size:12px}#design a{padding:8px}}
+@media(max-width:365px){#design{font-size:11px;gap:1px}#design a{padding:9px 5px}#passage{font-size:12px;padding:10px 8px}}
+@media(max-height:500px){#design{top:66px}}
+</style></head>
+<body>
+<canvas id="world" aria-label="Интерактивная трёхмерная квартира"></canvas>
+<div class="ui" id="head"><div id="brand">КВАРТИРА <span>№ 204</span></div><select id="room" aria-label="Перейти в комнату"></select></div>
+<div class="ui" id="mode"><button class="on" id="walk">Прогулка</button><button id="orbit">Обзор</button></div>
+<div class="ui" id="loc"><button id="toggle">План <span>−</span></button><div id="mapbox"><canvas width="600" height="600" id="mini" aria-label="Перейти к точке на плане"></canvas><i id="pin"></i></div></div>
+
+<div id="bottom" class="ui"><a id="start-link" href="../complex.html#64736">← К ЖК</a><button id="help" aria-label="Помощь и экспорт">?</button><button id="reset">К началу</button><span id="hint"></span></div>
+<button id="passage" class="ui"></button><nav id="design" class="ui" aria-label="Вариант планировки">
+ <a href="64736.html">1 спальня</a>
+ <a href="64736-family.html" aria-current="page">2 спальни</a>
+ <a class="scheme" href="64736-family.svg" target="_blank" rel="noopener" title="Схема перепланировки">Схема ↗</a></nav>
+<div id="stick" aria-label="Джойстик для прогулки"><i></i></div><div hidden id="notice" class="ui" role="status"></div>
+<dialog id="guide"><h2>Квартира № 204 · Две спальни</h2>
+<p>Дом 3-1 · секция 4 · 15 этаж</p>
+<p id="warning">Эскиз перепланировки. Детская около 8,3 м² занимает часть гостиной. Коридор шириной около метра ведёт в обе спальни. Общая зона теперь в кухне-столовой. Перед реализацией нужны обмеры и проверка проекта специалистом.</p>
+<p><b>Прогулка.</b> Идите с помощью WASD, стрелок или джойстика. Потяните мышью или пальцем для обзора. Нажмите на пол, чтобы подойти к точке. Для перехода в комнату выберите её из списка или на плане.</p>
+<p><b>Обзор.</b> Вращайте макет, приближайте колесом или двумя пальцами. Нажмите на комнату, чтобы войти.</p>
+<p>Исходный контур и проёмы взяты с <a href="64736.svg" target="_blank" rel="noopener">чертежа Брусники ↗</a>. Масштаб, высота потолка 2,8 м, мебель и вид за окнами условны. Двери между комнатами показаны открытыми.</p>
+<div><label for="eye">Уровень глаз <output id="eyeText">160</output> см</label><input id="eye" type="range" min="105" max="195" value="160" step="5"></div>
+<div><button id="save">Сохранить GLB</button><button id="close" class="primary">Понятно</button></div></dialog>
+<div id="startup"><section><small>ДОМ 3-1 · ЛОТ 64736 · ЭСКИЗ</small><h1>Квартира № 204 · Две спальни</h1><div id="load">Собираем интерьер…</div>
+<div id="fallback" hidden><a href="64736-family.webp">Макет сверху</a> · <a href="../complex.html#64736">Квартиры</a></div></section></div>
+<script type="application/json" id="layout">{"ref":[710,810,0.76],"floor":[140,3,460,3,460,95,680,95,680,808,1,808,1,760,140,760],"tile":[[451,278,194,128],[451,406,194,130]],"deck":[[7,17,155,752]],"rail":[[7,17,140,17],[7,17,7,767]],"windows":[[163,79,163,251,119],[163,299,163,469,119],[163,596,163,761,108]],"entry":[668,165,11,79],"closets":[[454,116,187,47],[593,545,48,189],[454,737,95,46],[179,485,91.2,45.6]],"rugs":[[193,352,103,116,"dots"],[220,622,178,129,"sand"]],"kitchen":[[179,29,217,42],[397,29,42,97]],"tall":[[397,126,42,38]],"hob":[[228,34,38,34]],"basins":[[325,37,35,30],[516,359,48,33],[517,407,48,33]],"shelves":[[512,354,116,40],[502,407,125,39],[276,544,71,22]],"tables":[[248,158,76,45.6]],"chairs":[[217,164,32,-90],[211,559,30,0],[210,330,32,180]],"sofas":[[222,209,132,56,"S"],[81,473,55,119,"E"]],"seats":[[53,63,34,-35]],"coffee":[],"tv":[],"plants":[[41,696,49],[89,217,59],[557,757,46]],"beds":[[247,635,126,149,"S"],[286,280,68.4,152,"N"]],"night":[[221,759,25,24],[374,759,26,24]],"desks":[[180,544,95,22],[180,288,91.2,41.8]],"tubs":[[457,417,39,101]],"wc":[[587,310,40,26],[587,483,40,25]],"showers":[[452,289,58,103]],"walls":[[142.3,468.6,142.3,473.5,142.3,592.2,142.3,595.9,159,595.9,159,592.2,178.2,592.2,178.2,542.3,348.4,542.3,348.4,531.1,178.2,531.1,178.2,473.5,159,473.5,159,468.6,142.3,468.6],[159,298.9,178.2,298.9,178.2,287,225,287,225,266.2,178.2,266.2,178.2,254.3,159,254.3,159,249.3,49.8,249.3,49.8,304.2,159,304.2,159,298.9],[460.2,95.3,460.2,28.4,460.2,15.5,460.2,2.6,178.2,2.6,175,2.6,159,2.6,142.3,2.6,139.9,2.6,139.9,84.3,159,84.3,159,78.2,178.2,78.2,178.2,28.4,439.9,28.4,439.9,164.4,451,164.4,451,114.8,451.4,114.8,460.2,114.8,641.1,114.8,641.1,163.8,679.2,163.8,679.2,114.8,679.2,104,679.2,95.3,460.2,95.3],[641.1,266.2,570.3,266.2,570.3,287.5,641.1,287.5,641.1,394.5,451,394.5,451,287.5,511.3,287.5,511.3,266.2,451,266.2,441.9,266.2,439.9,266.2,439.9,531.1,414.3,531.1,414.3,542.3,439.9,542.3,439.9,599.7,451,599.7,451,542.3,505.5,542.3,505.5,531.1,451,531.1,451,405.7,641.1,405.7,641.1,531.1,565.6,531.1,565.6,542.3,641.1,542.3,641.1,784.1,452.4,784.1,452.4,659.7,439.9,659.7,439.9,784.1,178.2,784.1,178.2,769.6,178.2,765.7,159,765.7,159,761.1,142.3,761.1,142.3,765.7,142.3,769.6,1.4,769.6,1.4,807.2,7.1,807.2,178.2,807.2,678.9,807.2,678.9,806.9,679.2,806.9,679.2,244.8,641.1,244.8,641.1,266.2],[225,266.2,363.9,266.2,363.9,440,356.3,440,356.3,273.8,225,273.8],[356.3,505,363.9,505,363.9,513.2,348.4,528.7,348.4,531.1,340.8,531.1,340.8,525.5,356.3,510]],"start":4,"deckName":"лоджию","route":[[600,206],[401,214],[401,462],[313,472],[245,425],[180,443],[51,451],[42,579],[52,652]],"doors":[[511,266,59,22],[348,531,66,11],[440,600,11,60],[506,531,60,11],[356.3,440,7.6,65]],"ceiling":[140,3,460,3,460,95,680,95,680,808,140,808],"vanities":[[537,394,106,"N"],[538,407,112,"S"]],"fronts":"SW","art":[[283,263,83,70,2,"forest"],[309,781,114,66,2,"horse"]],"lights":[[540,210],[400,358],[251,407],[303,615],[543,660],[546,334],[541,475]],"views":[["Прихожая",602,209,282,209,105],["Кухня-столовая",380,114,251,226,91],["Обеденный стол",192,195,349,94,96],["Коридор",402,232,399,560,107],["Детская",313,482,286,320,86],["Стол у окна",264,419,225,304,97],["Кровать и шкаф",194,350,312,455,89],["Спальня родителей",401,573,258,739,83],["Рабочее место родителей",222,697,247,551,80],["Гардеробная",486,575,608,712,103],["Ванная",564,509,487,437,80],["Душевая",558,306,482,359,78],["Лоджия у кухни",46,176,303,223,105],["Лоджия у детской",47,401,272,428,95],["Лоджия у спальни",52,652,105,467,86]],"id":"64736","number":204,"area":"76,2","house":"3-1","section":4,"floorNumber":15,"variant":"family","closetFronts":"SWNN"}</script>
+<script src="walk.js"></script>
+</body></html>
