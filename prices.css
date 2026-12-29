@@ -136,12 +136,12 @@ header .quarter-tab{font-size:15px}
 .prices .lot-map{display:block;width:fit-content;font-size:13px;margin:2px 0 0 54px}
 .prices th:has(.lot-map) .model-link span{margin-bottom:-18px}
 header .quarter-tab:hover,.offer .lot-location:hover{color:#914221}
-@media(max-width:1180px){
+@media(max-width:1240px){
   header:has(.site-tabs) nav:before{display:none}
   header:has(.site-tabs) nav a{padding:6px 9px;font-size:14px}
 }
 @media(max-width:1120px){.prices .lot-map{margin-left:48px}}
-@media(max-width:975px){
+@media(max-width:1030px){
   header:has(.site-tabs){display:grid;grid-template-columns:1fr auto;gap:12px;padding:12px 0}
   header:has(.site-tabs) nav{grid-row:2;grid-column:1/-1;width:100%;gap:4px}
   header:has(.site-tabs) nav a{flex:1;text-align:center;padding:6px 0}
@@ -159,6 +159,6 @@ header .quarter-tab:hover,.offer .lot-location:hover{color:#914221}
   header:has(.site-tabs) .brand svg{width:21px}
 }
 @media(max-width:600px){
-  header:has(.site-tabs) nav{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}
+  header:has(.site-tabs) nav{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:5px}
   header:has(.site-tabs) nav a{padding:7px 0;font-size:14px}
 }
