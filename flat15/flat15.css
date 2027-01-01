@@ -73,10 +73,12 @@ p.fine{font-size:14px;max-width:60em;margin:12px 0 20px}
 
 @media(min-width:821px){
  .rooms.downstairs{grid-template-columns:repeat(4,minmax(0,1fr))}
- .rooms.outdoor{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .rooms.upstairs-views{grid-template-columns:repeat(2,minmax(0,1fr))}
  .rooms a{align-content:start}
  .rooms.downstairs b{font-size:clamp(20px,1.9vw,26px)}
 }
 @media(min-width:600px) and (max-width:970px){
- .rooms.downstairs,.rooms.outdoor{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .rooms.downstairs,.rooms.upstairs-views{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+
+.hero p a,.upstairs p a{text-decoration:underline;text-underline-offset:3px;text-decoration-color:#84644299}
